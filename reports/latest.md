@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-11-28 12:22:11Z UTC
+Updated: 2026-11-28 20:28:29Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6a562b3010c4d945d8647dfb) | Advanced Electric Systems | Birmingham, AL | 11/28/2026 12:16:42 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b079d261c953ffe4a37dbed) | John Crane | Baton Rouge, LA | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Data Center Electrical Engineer, Assistant Consultant](https://jobright.ai/jobs/info/6ada7e304c3adc437cecdba1) | WSP in the U.S. | Herndon, VA | 11/28/2026 11:10:39 | Sponsorship: Not Sure |
 | 37 (Possible) | [Senior Electrical Engineer I](https://jobright.ai/jobs/info/6af699bf80054650a5e7f71c) | New York Power Authority | Astoria, OR | 11/28/2026 10:10:47 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Electrical Engineer – Radar Systems Analysis Entry Level](https://jobright.ai/jobs/info/6b0a5940dd884ad2cc58fda6) | Leidos | Huntsville, AL | 11/28/2026 04:32:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 59 (Good) | [Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e5d6dd5c7e7934c6b10) | Teradyne | North Reading, MA | 11/27/2026 15:12:07 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-11-28 12:22:11Z UTC
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b021c4ebf981a04582278cf) | Dice | United States | 11/21/2026 22:33:50 | Sponsorship: Past Sponsorship |
 | 31 (Possible) | [Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026](https://jobright.ai/jobs/info/6aff5debaea17e3f50eaff6f) | NVIDIA | Santa Clara, CA | 09/23/2026 20:36:41 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b01e78da512f514bbde3f15) | RG&T Solutions | Warroad, MN | 11/21/2026 18:48:45 | Sponsorship: Past Sponsorship |
-| 50 (Good) | [Silicon Engineer](https://jobright.ai/jobs/info/6b0109602ad6cde5ef250c03) | Microsoft | Redmond, WA | 11/21/2026 16:05:04 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Electrical Design Engineer (Starfall Avionics)](https://jobright.ai/jobs/info/6b01e381df73191d2e6b21cd) | SpaceX | Hawthorne, CA | 11/21/2026 10:31:29 | Sponsorship: Not Sure |
-| 50 (Good) | [Associate Electrical Hardware Engineer](https://jobright.ai/jobs/info/6b011a00f6ef85c61a50e873) | Rhoda AI | Mountain View, CA | 11/21/2026 02:30:15 | Sponsorship: Not Sure |
