@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-11-29 01:34:27Z UTC
+Updated: 2026-11-29 09:25:22Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 50 (Good) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6af808b434e2d29dcb752d2b) | General Dynamics Mission Systems | Taunton, MA | 11/29/2026 05:14:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 90 (Strong) | [ASIC DFT Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6aee9f179f8e479a8bcf9e2f) | Cisco | Durham, NC | 11/28/2026 14:34:13 | Sponsorship: Past Sponsorship |
+| 51 (Good) | [Component Test Engineer, Seats](https://jobright.ai/jobs/info/6b0b7a394f5bb7ef3fe173dd) | Tesla | Fremont, CA | 11/28/2026 17:04:57 | Sponsorship: Not Sure |
 | 48 (Possible) | [Electrical Engineer – Entry Level](https://jobright.ai/jobs/info/6b0b67ae35efce80a22a31ca) | General Dynamics | Pittsfield, MA | 11/28/2026 17:53:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 95 (Strong) | [SoC Design Engineer](https://jobright.ai/jobs/info/6ab745dc39fd8792cb73dfb3) | OMNIVISION | Santa Clara, CA | 11/28/2026 11:49:34 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6a562b3010c4d945d8647dfb) | Advanced Electric Systems | Birmingham, AL | 11/28/2026 12:16:42 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-11-29 01:34:27Z UTC
 | 37 (Possible) | [Switchgear Electrical Engineer](https://jobright.ai/jobs/info/6adf92d20a4cc7090f980a8f) | RESA Power | Plant City, FL | 11/22/2026 16:13:04 | Sponsorship: Not Sure |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b026a42bf981a0458228379) | McClure Engineering | St. Louis, MO | 11/21/2026 09:23:33 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b026992505c87ccb3a2f1ec) | McClure Engineering | St. Louis, MO | 11/21/2026 09:23:39 | Sponsorship: Past Sponsorship |
-| 66 (Good) | [ASIC Design Verification Engineer (Santa Clara, CA)](https://careers.qualcomm.com/careers/job/446722250323?domain=qualcomm.com) | Qualcomm | Santa Clara, California, United States of America | 11/20/2026 00:00:00 |  |
-| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b021c4d505c87ccb3a2e76b) | Dice | United States | 11/21/2026 22:33:49 | Sponsorship: Past Sponsorship |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b021c4ebf981a04582278cf) | Dice | United States | 11/21/2026 22:33:50 | Sponsorship: Past Sponsorship |
