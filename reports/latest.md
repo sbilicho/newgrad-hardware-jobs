@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-11-28 20:28:29Z UTC
+Updated: 2026-11-29 01:34:27Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 48 (Possible) | [Electrical Engineer – Entry Level](https://jobright.ai/jobs/info/6b0b67ae35efce80a22a31ca) | General Dynamics | Pittsfield, MA | 11/28/2026 17:53:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 95 (Strong) | [SoC Design Engineer](https://jobright.ai/jobs/info/6ab745dc39fd8792cb73dfb3) | OMNIVISION | Santa Clara, CA | 11/28/2026 11:49:34 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6a562b3010c4d945d8647dfb) | Advanced Electric Systems | Birmingham, AL | 11/28/2026 12:16:42 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b079d261c953ffe4a37dbed) | John Crane | Baton Rouge, LA | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Data Center Electrical Engineer, Assistant Consultant](https://jobright.ai/jobs/info/6ada7e304c3adc437cecdba1) | WSP in the U.S. | Herndon, VA | 11/28/2026 11:10:39 | Sponsorship: Not Sure |
@@ -102,5 +104,3 @@ Updated: 2026-11-28 20:28:29Z UTC
 | 66 (Good) | [ASIC Design Verification Engineer (Santa Clara, CA)](https://careers.qualcomm.com/careers/job/446722250323?domain=qualcomm.com) | Qualcomm | Santa Clara, California, United States of America | 11/20/2026 00:00:00 |  |
 | 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b021c4d505c87ccb3a2e76b) | Dice | United States | 11/21/2026 22:33:49 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b021c4ebf981a04582278cf) | Dice | United States | 11/21/2026 22:33:50 | Sponsorship: Past Sponsorship |
-| 31 (Possible) | [Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026](https://jobright.ai/jobs/info/6aff5debaea17e3f50eaff6f) | NVIDIA | Santa Clara, CA | 09/23/2026 20:36:41 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b01e78da512f514bbde3f15) | RG&T Solutions | Warroad, MN | 11/21/2026 18:48:45 | Sponsorship: Past Sponsorship |
