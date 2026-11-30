@@ -1,6 +1,6 @@
 {
     "version":  1,
-    "researchedOn":  "2026-11-27",
+    "researchedOn":  "2026-11-30",
     "scope":  "Public hiring posts and indexed recruiter activity researched twice daily from this Windows computer using the existing ChatGPT sign-in. Private messages are not accessed. Older leads retain their own last-checked date.",
     "newRoleFamilies":  [
                             "EDA software and applications",
@@ -11,6 +11,20 @@
                             "Hardware verification tools and emulation"
                         ],
     "leads":  [
+                  {
+                      "person":  "SiTime hiring team",
+                      "company":  "SiTime",
+                      "role":  "MEMS Process and Yield Engineer I",
+                      "location":  "Santa Clara, California, United States",
+                      "url":  "https://www.thesemiconhub.com/jobs?country=United+States\u0026earlyCareer=1\u0026pay=1",
+                      "evidence":  "The public Semiconductor Hub U.S. early-career results show a MEMS Process and Yield Engineer I role at SiTime in Santa Clara, classified Graduate / Entry and on-site.",
+                      "observedAge":  "Listed in the last 30 days according to the public aggregator; original publication date unconfirmed.",
+                      "verification":  "Public third-party aggregation of a company careers listing; direct employer posting was not independently verified.",
+                      "caution":  "This is process/yield-focused rather than a direct RTL/physical-design role; confirm fit with the posted qualifications. December 2026 graduation and January 2027 start are not explicitly confirmed.",
+                      "message":  "Hello, I’m completing an M.S. in Electrical Engineering in December 2026 and am exploring early-career semiconductor process and yield roles. My background includes device characterization, CMOS layout, HSPICE, and Python-based analysis. Could you direct me to the MEMS Process and Yield Engineer I recruiting team?",
+                      "sourceKind":  "public_hiring_page",
+                      "lastCheckedUtc":  "2026-11-30T08:48:21.4006963Z"
+                  },
                   {
                       "person":  "Angelo Pereira / Guha Lakshmanan",
                       "company":  "Texas Instruments",
@@ -82,18 +96,18 @@
                       "lastCheckedUtc":  "2026-11-27T00:41:59.2877815Z"
                   },
                   {
-                      "person":  "Hiring team",
-                      "company":  "SiTime",
-                      "role":  "MEMS Process and Yield Engineer I",
-                      "location":  "Santa Clara, California, United States",
-                      "url":  "https://www.thesemiconhub.com/jobs?country=United+States\u0026earlyCareer=1\u0026pay=1",
-                      "evidence":  "Public Semiconductor Hub results list SiTime\u0027s MEMS Process and Yield Engineer I as a United States, Santa Clara, onsite, Graduate/Entry role with compensation shown and an external company application route.",
-                      "observedAge":  "Listed within the past 30 days according to the public results page; exact company publication date unconfirmed",
-                      "verification":  "Verified public employer-announcement aggregator entry; not a direct LinkedIn people post.",
-                      "caution":  "The indexed result does not provide detailed process/yield requirements or a named recruiter. Candidate fit is conditional on the role accepting adjacent device-characterization experience.",
-                      "message":  "Hello—I\u0027m completing an MS in Electrical Engineering in December 2026 with device-characterization and semiconductor-analysis experience. Is the Santa Clara MEMS Process and Yield Engineer I role suitable for a January 2027 graduate with adjacent rather than direct MEMS experience?",
+                      "person":  "Samsung Austin Semiconductor hiring team",
+                      "company":  "Samsung Austin Semiconductor",
+                      "role":  "2027 New Grad SEED Program / Emerging Engineer Development",
+                      "location":  "Taylor, Texas, USA",
+                      "url":  "https://notify.careers/postings/59eb4faf-7fef-4352-89e7-3ae0833cda55",
+                      "evidence":  "Public announcement seeks motivated engineering graduates for a full-time, on-site semiconductor manufacturing development program in Taylor. Electrical Engineering and related majors are explicitly listed; participants transition into a permanent department after orientation and mentorship.",
+                      "observedAge":  "Posted August 4, 2026; date is older than 30 days",
+                      "verification":  "Verified public hiring announcement; older networking lead, not a verified recent LinkedIn post.",
+                      "caution":  "The stated joining window was November 2026, before the candidate’s January 2027 availability; current availability must be confirmed. Program may emphasize manufacturing rather than chip design.",
+                      "message":  "Hello, I’m finishing an M.S. in Electrical Engineering in December 2026 and can start in January 2027. I’m interested in whether the 2027 SEED pathway or a related permanent EE role in Taylor can accommodate that start date.",
                       "sourceKind":  "public_hiring_page",
-                      "lastCheckedUtc":  "2026-11-27T00:41:59.2877815Z"
+                      "lastCheckedUtc":  "2026-11-25T00:01:27.4704072Z"
                   },
                   {
                       "person":  "ElevATE Semiconductor hiring team",
@@ -106,20 +120,6 @@
                       "verification":  "Verified recent public employer-role listing; not a direct LinkedIn-person post.",
                       "caution":  "U.S. work authorization and exact degree requirements were not confirmed in the indexed text. Confirm the live employer application page before applying.",
                       "message":  "Hello, I’m completing an M.S. in Electrical Engineering in December 2026 and am interested in the early-career Applications Engineer role in San Diego. My RTL-to-GDS, hardware-debug, Python automation, and device-characterization projects may align well with the lab and integration work.",
-                      "sourceKind":  "public_hiring_page",
-                      "lastCheckedUtc":  "2026-11-25T00:01:27.4704072Z"
-                  },
-                  {
-                      "person":  "Samsung Austin Semiconductor hiring team",
-                      "company":  "Samsung Austin Semiconductor",
-                      "role":  "2027 New Grad SEED Program / Emerging Engineer Development",
-                      "location":  "Taylor, Texas, USA",
-                      "url":  "https://notify.careers/postings/59eb4faf-7fef-4352-89e7-3ae0833cda55",
-                      "evidence":  "Public announcement seeks motivated engineering graduates for a full-time, on-site semiconductor manufacturing development program in Taylor. Electrical Engineering and related majors are explicitly listed; participants transition into a permanent department after orientation and mentorship.",
-                      "observedAge":  "Posted August 4, 2026; date is older than 30 days",
-                      "verification":  "Verified public hiring announcement; older networking lead, not a verified recent LinkedIn post.",
-                      "caution":  "The stated joining window was November 2026, before the candidate’s January 2027 availability; current availability must be confirmed. Program may emphasize manufacturing rather than chip design.",
-                      "message":  "Hello, I’m finishing an M.S. in Electrical Engineering in December 2026 and can start in January 2027. I’m interested in whether the 2027 SEED pathway or a related permanent EE role in Taylor can accommodate that start date.",
                       "sourceKind":  "public_hiring_page",
                       "lastCheckedUtc":  "2026-11-25T00:01:27.4704072Z"
                   },
@@ -334,6 +334,20 @@
                       "lastCheckedUtc":  "2026-11-13T17:17:18.2369047Z"
                   },
                   {
+                      "person":  "Legrand North America / ZPE Systems hiring team",
+                      "company":  "Legrand, North America",
+                      "role":  "Hardware Engineer — Entry Level to Early in Career",
+                      "location":  "Fremont, CA",
+                      "url":  "https://www.linkedin.com/jobs/view/hardware-engineer-entry-level-to-early-in-career-at-legrand-north-america-4432712354",
+                      "evidence":  "Public LinkedIn listing observed 2 days ago seeks an entry-level-to-early-career Hardware Engineer for ZPE Systems in Fremont. Work includes circuit design, PCB layout review, component selection, manufacturability, and hardware/firmware integration.",
+                      "observedAge":  "2 days",
+                      "verification":  "Verified recent employer job listing; no direct hiring-manager post located.",
+                      "caution":  "The listing does not clearly specify a graduation cutoff or January 2027 start. Confirm semiconductor relevance, exact experience expectations, and authorization/sponsorship policy.",
+                      "message":  "Hello, I’m interested in the Fremont entry-level Hardware Engineer role with ZPE Systems. I complete an M.S. in Electrical Engineering in December 2026 and have CMOS/layout, RTL, and hardware-validation project experience; would January 2027 availability fit?",
+                      "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-11-13T17:17:18.2369047Z"
+                  },
+                  {
                       "person":  "Silicon Labs recruiting team",
                       "company":  "Silicon Labs",
                       "role":  "2027 New College Graduate talent-pool opportunities across firmware, product/test/validation, applications, and systems engineering",
@@ -358,20 +372,6 @@
                       "verification":  "Verified recent employer job listing; not a direct recruiter post.",
                       "caution":  "The stated Summer 2027 start is later than the candidate’s January 2027 availability, so this is a lower-priority networking lead unless the start date is flexible. Defense-related eligibility requirements may apply.",
                       "message":  "Hello, I’m interested in the San Diego entry-level Electrical/Hardware Engineer opportunity and Year One program. I finish my M.S. in Electrical Engineering in December 2026; is an earlier January 2027 start possible, or should I target the Summer 2027 intake?",
-                      "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-11-13T17:17:18.2369047Z"
-                  },
-                  {
-                      "person":  "Legrand North America / ZPE Systems hiring team",
-                      "company":  "Legrand, North America",
-                      "role":  "Hardware Engineer — Entry Level to Early in Career",
-                      "location":  "Fremont, CA",
-                      "url":  "https://www.linkedin.com/jobs/view/hardware-engineer-entry-level-to-early-in-career-at-legrand-north-america-4432712354",
-                      "evidence":  "Public LinkedIn listing observed 2 days ago seeks an entry-level-to-early-career Hardware Engineer for ZPE Systems in Fremont. Work includes circuit design, PCB layout review, component selection, manufacturability, and hardware/firmware integration.",
-                      "observedAge":  "2 days",
-                      "verification":  "Verified recent employer job listing; no direct hiring-manager post located.",
-                      "caution":  "The listing does not clearly specify a graduation cutoff or January 2027 start. Confirm semiconductor relevance, exact experience expectations, and authorization/sponsorship policy.",
-                      "message":  "Hello, I’m interested in the Fremont entry-level Hardware Engineer role with ZPE Systems. I complete an M.S. in Electrical Engineering in December 2026 and have CMOS/layout, RTL, and hardware-validation project experience; would January 2027 availability fit?",
                       "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-11-13T17:17:18.2369047Z"
                   },
@@ -404,20 +404,6 @@
                       "lastCheckedUtc":  "2026-11-13T17:17:18.2369047Z"
                   },
                   {
-                      "person":  "Carissima Hudson / GlobalWafers America hiring team",
-                      "company":  "GlobalWafers America",
-                      "role":  "Entry-level engineering positions at a 300 mm silicon wafer facility",
-                      "location":  "Sherman, Texas, United States",
-                      "url":  "https://www.linkedin.com/in/carissima-hudson-798aa97",
-                      "evidence":  "The public indexed profile describes Carissima Hudson reposting GlobalWafers America’s announcement seeking recent graduates for entry-level engineering positions at its Sherman, Texas facility, with U.S. work authorization required.",
-                      "observedAge":  "date unconfirmed; indexed activity approximately 2 months old",
-                      "verification":  "Indexed-profile evidence of hiring activity; direct original post URL was not surfaced, so this is not treated as a verified direct post.",
-                      "caution":  "The announcement is broad rather than tied to a specific electrical/design role; confirm whether current openings match semiconductor hardware, test, characterization, or process interests and whether January 2027 hiring remains available.",
-                      "message":  "Hello Carissima, I’m completing an MS in Electrical Engineering in December 2026 and am interested in GlobalWafers America’s entry-level engineering opportunities in Sherman. My background includes semiconductor design flow, device characterization, and hardware automation. Could you point me to current roles suitable for a January 2027 start?",
-                      "sourceKind":  "indexed_profile",
-                      "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
-                  },
-                  {
                       "person":  "GlobalFoundries hiring team",
                       "company":  "GlobalFoundries",
                       "role":  "Field Application Engineer – 2027 New College Graduate",
@@ -429,6 +415,20 @@
                       "caution":  "The title specifies 2027 graduate hiring, but the exact start date and eligibility for a December 2026 MS graduate should be confirmed; the search result displayed an inconsistent Santa Clara, TX label while the description says Santa Clara, CA or Austin, TX.",
                       "message":  "Hello GlobalFoundries recruiting team, I’m completing an MS in Electrical Engineering in December 2026 and am interested in the 2027 New College Graduate Field Application Engineer role. My RTL-to-GDSII, characterization, and semiconductor design background may fit technology-support work. Could you confirm January 2027 start eligibility and the correct U.S. location?",
                       "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
+                  },
+                  {
+                      "person":  "Carissima Hudson / GlobalWafers America hiring team",
+                      "company":  "GlobalWafers America",
+                      "role":  "Entry-level engineering positions at a 300 mm silicon wafer facility",
+                      "location":  "Sherman, Texas, United States",
+                      "url":  "https://www.linkedin.com/in/carissima-hudson-798aa97",
+                      "evidence":  "The public indexed profile describes Carissima Hudson reposting GlobalWafers America’s announcement seeking recent graduates for entry-level engineering positions at its Sherman, Texas facility, with U.S. work authorization required.",
+                      "observedAge":  "date unconfirmed; indexed activity approximately 2 months old",
+                      "verification":  "Indexed-profile evidence of hiring activity; direct original post URL was not surfaced, so this is not treated as a verified direct post.",
+                      "caution":  "The announcement is broad rather than tied to a specific electrical/design role; confirm whether current openings match semiconductor hardware, test, characterization, or process interests and whether January 2027 hiring remains available.",
+                      "message":  "Hello Carissima, I’m completing an MS in Electrical Engineering in December 2026 and am interested in GlobalWafers America’s entry-level engineering opportunities in Sherman. My background includes semiconductor design flow, device characterization, and hardware automation. Could you point me to current roles suitable for a January 2027 start?",
+                      "sourceKind":  "indexed_profile",
                       "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
                   },
                   {
@@ -446,20 +446,6 @@
                       "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
                   },
                   {
-                      "person":  "Diodes Incorporated hiring team",
-                      "company":  "Diodes Incorporated",
-                      "role":  "Design Engineer – New College Graduate",
-                      "location":  "Milpitas, California, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/design-engineer-new-college-graduate-at-diodes-incorporated-4467879656",
-                      "evidence":  "Public LinkedIn job listing for a full-time entry-level Design Engineer seeking a recent EE/EECS graduate for analog, digital, and mixed-signal circuit design, layout, simulation, testing, validation, Python automation, and semiconductor projects.",
-                      "observedAge":  "approximately 3 weeks old",
-                      "verification":  "Verified public employer job listing; not a direct recruiter post.",
-                      "caution":  "The saved-URL list includes this exact job, so it is retained only as a materially relevant corroborating lead; confirm January 2027 start timing and sponsorship/work-authorization terms.",
-                      "message":  "Hello Diodes recruiting team, I’m completing an MS in Electrical Engineering in December 2026 and am interested in the Milpitas New College Graduate Design Engineer role. My background includes CMOS layout, HSPICE, RTL-to-GDSII, Python automation, and device characterization. Is a January 2027 start possible?",
-                      "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
-                  },
-                  {
                       "person":  "Hallie Brown / Applied Materials recruiting team",
                       "company":  "Applied Materials",
                       "role":  "Field Service Engineer Development Program – New College Graduate",
@@ -471,6 +457,20 @@
                       "caution":  "The program is equipment/service oriented rather than IC design; location and January 2027 eligibility need confirmation, and the indexed post may no longer represent an active opening.",
                       "message":  "Hello Hallie, I’m finishing an MS in Electrical Engineering in December 2026 and am exploring semiconductor hardware and equipment roles starting January 2027. Could you confirm whether the Field Service Engineer new-graduate program has an opening compatible with my timing and background?",
                       "sourceKind":  "linkedin_post",
+                      "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
+                  },
+                  {
+                      "person":  "Diodes Incorporated hiring team",
+                      "company":  "Diodes Incorporated",
+                      "role":  "Design Engineer – New College Graduate",
+                      "location":  "Milpitas, California, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/design-engineer-new-college-graduate-at-diodes-incorporated-4467879656",
+                      "evidence":  "Public LinkedIn job listing for a full-time entry-level Design Engineer seeking a recent EE/EECS graduate for analog, digital, and mixed-signal circuit design, layout, simulation, testing, validation, Python automation, and semiconductor projects.",
+                      "observedAge":  "approximately 3 weeks old",
+                      "verification":  "Verified public employer job listing; not a direct recruiter post.",
+                      "caution":  "The saved-URL list includes this exact job, so it is retained only as a materially relevant corroborating lead; confirm January 2027 start timing and sponsorship/work-authorization terms.",
+                      "message":  "Hello Diodes recruiting team, I’m completing an MS in Electrical Engineering in December 2026 and am interested in the Milpitas New College Graduate Design Engineer role. My background includes CMOS layout, HSPICE, RTL-to-GDSII, Python automation, and device characterization. Is a January 2027 start possible?",
+                      "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-11-12T15:01:42.8279088Z"
                   },
                   {
@@ -530,20 +530,6 @@
                       "lastCheckedUtc":  "2026-11-08T09:11:45.3424114Z"
                   },
                   {
-                      "person":  "SinA Kim / HOW CONSULTING LLC",
-                      "company":  "Undisclosed semiconductor employer",
-                      "role":  "Semiconductor Engineer",
-                      "location":  "Austin, Texas, United States",
-                      "url":  "https://www.linkedin.com/in/howcareers",
-                      "evidence":  "Public LinkedIn profile activity describes a hiring announcement for an Austin semiconductor engineer role and explicitly says entry-level candidates are welcome; backgrounds listed include electrical/electronics and semiconductor engineering.",
-                      "observedAge":  "1 week at indexing; profile-based post date is not independently confirmed",
-                      "verification":  "Indexed profile with described hiring activity; not a directly verified post URL and employer is undisclosed.",
-                      "caution":  "Korean-language proficiency is required; role scope may include process, equipment, facility, or manufacturing engineering rather than only electrical hardware. Confirm full-time status and January 2027 start fit.",
-                      "message":  "Hello SinA, I saw your public Austin semiconductor-engineer hiring announcement welcoming entry-level candidates. My graduate work spans RTL-to-GDSII, timing analysis, silicon-oriented characterization, and electrical engineering. Could you share the employer and role details if the opening is still active?",
-                      "sourceKind":  "indexed_profile",
-                      "lastCheckedUtc":  "2026-11-04T18:13:05.8842332Z"
-                  },
-                  {
                       "person":  "Hiring team",
                       "company":  "Aquatech",
                       "role":  "Microelectronics Project Engineer — Entry Level",
@@ -559,16 +545,30 @@
                   },
                   {
                       "person":  "Hiring team",
-                      "company":  "GlobalFoundries",
-                      "role":  "Field Application Engineer — 2027 New College Graduate",
-                      "location":  "Austin, Texas, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/field-application-engineer-2027-new-college-graduate-at-globalfoundries-4471288681",
-                      "evidence":  "Public listing is explicitly for 2027 new college graduates and describes full-time semiconductor customer/application engineering involving IC development, EDA tools, circuit design, and semiconductor device physics.",
-                      "observedAge":  "1 week at indexing",
+                      "company":  "Renesas Electronics",
+                      "role":  "Analog Engineer",
+                      "location":  "Morrisville, North Carolina, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/analog-engineer-at-renesas-electronics-4433340381",
+                      "evidence":  "Public listing identifies an entry-level analog IC role for a recent master\u0027s graduate with no experience, supporting analog design, verification, and simulation; CMOS analog and switch-mode-power knowledge are relevant.",
+                      "observedAge":  "1 day at indexing",
                       "verification":  "Verified public LinkedIn job listing; not a recruiter-authored direct post.",
-                      "caution":  "Requires graduating bachelor\u0027s or master\u0027s degree, 3.0 GPA, English fluency, and up to 20% travel. Application/customer-facing work is broader than pure RTL or physical design.",
-                      "message":  "Hello GlobalFoundries recruiting team, I’m finishing an MS in Electrical Engineering in December 2026 and could start in January 2027. My RTL-to-GDSII, STA, EDA-flow, and device-characterization work seems relevant to the Austin 2027 FAE role. Could you confirm the expected start window?",
+                      "caution":  "Requires current U.S. full-time work authorization, offers no visa sponsorship, prefers local candidates, and provides no relocation. Hybrid schedule.",
+                      "message":  "Hello Renesas recruiting team, I’m completing an MS in Electrical Engineering in December 2026 and am interested in the entry-level Analog Engineer opening in Morrisville. My background includes CMOS custom layout, HSPICE, device characterization, and digital implementation. Is a January 2027 start compatible?",
                       "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-11-04T18:13:05.8842332Z"
+                  },
+                  {
+                      "person":  "SinA Kim / HOW CONSULTING LLC",
+                      "company":  "Undisclosed semiconductor employer",
+                      "role":  "Semiconductor Engineer",
+                      "location":  "Austin, Texas, United States",
+                      "url":  "https://www.linkedin.com/in/howcareers",
+                      "evidence":  "Public LinkedIn profile activity describes a hiring announcement for an Austin semiconductor engineer role and explicitly says entry-level candidates are welcome; backgrounds listed include electrical/electronics and semiconductor engineering.",
+                      "observedAge":  "1 week at indexing; profile-based post date is not independently confirmed",
+                      "verification":  "Indexed profile with described hiring activity; not a directly verified post URL and employer is undisclosed.",
+                      "caution":  "Korean-language proficiency is required; role scope may include process, equipment, facility, or manufacturing engineering rather than only electrical hardware. Confirm full-time status and January 2027 start fit.",
+                      "message":  "Hello SinA, I saw your public Austin semiconductor-engineer hiring announcement welcoming entry-level candidates. My graduate work spans RTL-to-GDSII, timing analysis, silicon-oriented characterization, and electrical engineering. Could you share the employer and role details if the opening is still active?",
+                      "sourceKind":  "indexed_profile",
                       "lastCheckedUtc":  "2026-11-04T18:13:05.8842332Z"
                   },
                   {
@@ -587,15 +587,15 @@
                   },
                   {
                       "person":  "Hiring team",
-                      "company":  "Renesas Electronics",
-                      "role":  "Analog Engineer",
-                      "location":  "Morrisville, North Carolina, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/analog-engineer-at-renesas-electronics-4433340381",
-                      "evidence":  "Public listing identifies an entry-level analog IC role for a recent master\u0027s graduate with no experience, supporting analog design, verification, and simulation; CMOS analog and switch-mode-power knowledge are relevant.",
-                      "observedAge":  "1 day at indexing",
+                      "company":  "GlobalFoundries",
+                      "role":  "Field Application Engineer — 2027 New College Graduate",
+                      "location":  "Austin, Texas, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/field-application-engineer-2027-new-college-graduate-at-globalfoundries-4471288681",
+                      "evidence":  "Public listing is explicitly for 2027 new college graduates and describes full-time semiconductor customer/application engineering involving IC development, EDA tools, circuit design, and semiconductor device physics.",
+                      "observedAge":  "1 week at indexing",
                       "verification":  "Verified public LinkedIn job listing; not a recruiter-authored direct post.",
-                      "caution":  "Requires current U.S. full-time work authorization, offers no visa sponsorship, prefers local candidates, and provides no relocation. Hybrid schedule.",
-                      "message":  "Hello Renesas recruiting team, I’m completing an MS in Electrical Engineering in December 2026 and am interested in the entry-level Analog Engineer opening in Morrisville. My background includes CMOS custom layout, HSPICE, device characterization, and digital implementation. Is a January 2027 start compatible?",
+                      "caution":  "Requires graduating bachelor\u0027s or master\u0027s degree, 3.0 GPA, English fluency, and up to 20% travel. Application/customer-facing work is broader than pure RTL or physical design.",
+                      "message":  "Hello GlobalFoundries recruiting team, I’m finishing an MS in Electrical Engineering in December 2026 and could start in January 2027. My RTL-to-GDSII, STA, EDA-flow, and device-characterization work seems relevant to the Austin 2027 FAE role. Could you confirm the expected start window?",
                       "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-11-04T18:13:05.8842332Z"
                   },
@@ -629,20 +629,6 @@
                   },
                   {
                       "person":  "Hiring team",
-                      "company":  "PulseForge, Inc.",
-                      "role":  "Hardware Design Engineer",
-                      "location":  "Austin, TX, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/hardware-design-engineer-at-pulseforge-inc-4466867894",
-                      "evidence":  "Public announcement describes an onsite full-time entry-level hardware/electrical design role involving power delivery, instrumentation, controls, system integration, Altium, LTspice, PSIM, Vivado, and lab validation; strong fundamentals and willingness to learn are emphasized.",
-                      "observedAge":  "About 1 month",
-                      "verification":  "Verified recent public LinkedIn job announcement.",
-                      "caution":  "The posting does not explicitly state a new-graduate graduation window; confirm January 2027 eligibility and whether semiconductor-adjacent manufacturing hardware is suitable.",
-                      "message":  "Hello, I’m completing an MS in Electrical Engineering in December 2026 and have hardware, circuits, Python, and validation experience. I’d like to learn whether the Austin entry-level Hardware Design Engineer role is open to January 2027 graduates.",
-                      "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-11-03T03:01:46.9174194Z"
-                  },
-                  {
-                      "person":  "Hiring team",
                       "company":  "MaximaTek",
                       "role":  "VLSI Design Engineer",
                       "location":  "Austin, TX, United States",
@@ -670,18 +656,18 @@
                       "lastCheckedUtc":  "2026-11-03T03:01:46.9174194Z"
                   },
                   {
-                      "person":  "Movellus hiring team",
-                      "company":  "Movellus Inc.",
-                      "role":  "Junior Post-Silicon Validation Engineer",
-                      "location":  "Ann Arbor, Michigan, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/junior-post-silicon-validation-engineer-at-movellus-inc-4467543634",
-                      "evidence":  "Public LinkedIn listing states entry-level/junior, suitable for a new graduate or approximately 0–2 years, focused on silicon validation, test engineering, embedded systems, and characterization of test chips.",
-                      "observedAge":  "6 days old at search time",
-                      "verification":  "Verified recent public LinkedIn employer listing; not a direct personal post.",
-                      "caution":  "Requires U.S. citizenship or current green-card status; on-site lab with some remote-eligible days. Confirm continued availability and exact start-date flexibility.",
-                      "message":  "Hello Movellus team—my December 2026 M.S. in Electrical Engineering work includes device characterization, HSPICE, CMOS layout, Python automation, and RTL-to-GDSII projects. I’m interested in the Junior Post-Silicon Validation Engineer role and could start in January 2027.",
+                      "person":  "Hiring team",
+                      "company":  "PulseForge, Inc.",
+                      "role":  "Hardware Design Engineer",
+                      "location":  "Austin, TX, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/hardware-design-engineer-at-pulseforge-inc-4466867894",
+                      "evidence":  "Public announcement describes an onsite full-time entry-level hardware/electrical design role involving power delivery, instrumentation, controls, system integration, Altium, LTspice, PSIM, Vivado, and lab validation; strong fundamentals and willingness to learn are emphasized.",
+                      "observedAge":  "About 1 month",
+                      "verification":  "Verified recent public LinkedIn job announcement.",
+                      "caution":  "The posting does not explicitly state a new-graduate graduation window; confirm January 2027 eligibility and whether semiconductor-adjacent manufacturing hardware is suitable.",
+                      "message":  "Hello, I’m completing an MS in Electrical Engineering in December 2026 and have hardware, circuits, Python, and validation experience. I’d like to learn whether the Austin entry-level Hardware Design Engineer role is open to January 2027 graduates.",
                       "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
+                      "lastCheckedUtc":  "2026-11-03T03:01:46.9174194Z"
                   },
                   {
                       "person":  "Micron hiring team",
@@ -694,20 +680,6 @@
                       "verification":  "Verified recent public LinkedIn employer listing.",
                       "caution":  "The listing does not explicitly confirm January 2027 start timing; verify team placement and work authorization requirements.",
                       "message":  "Hello Micron recruiting team—my December 2026 M.S. Electrical Engineering work includes RTL-to-GDSII, SystemVerilog, Innovus, Design Compiler, PrimeTime MMMC/ECO, and Python STA automation. I’d welcome consideration for this new-college-graduate ASIC design role for a January 2027 start.",
-                      "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
-                  },
-                  {
-                      "person":  "Xcelerium hiring team",
-                      "company":  "Xcelerium",
-                      "role":  "ASIC RTL Design Engineer – New Grad, Physical AI Compute",
-                      "location":  "Irvine, California, United States; alternate Santa Clara, California",
-                      "url":  "https://www.linkedin.com/jobs/view/asic-rtl-design-engineer-at-xcelerium-4426460946",
-                      "evidence":  "Public listing describes a full-time new-graduate/entry-level ASIC RTL role covering architecture, RTL, verification, physical-design feedback, performance analysis, SystemVerilog, FPGA, and Python.",
-                      "observedAge":  "About 2 months old at search time",
-                      "verification":  "Verified public LinkedIn employer listing; older than the preferred 30-day window.",
-                      "caution":  "On-site role; requires U.S. work authorization. Treat as an older networking lead and confirm whether the vacancy remains open.",
-                      "message":  "Hello Xcelerium team—I’m completing an M.S. in Electrical Engineering in December 2026, with RTL-to-GDSII, SystemVerilog, Innovus/Design Compiler/PrimeTime, and FPGA-related project experience. I’d appreciate learning whether this new-grad RTL role remains available for January 2027.",
                       "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
                   },
@@ -726,16 +698,16 @@
                       "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
                   },
                   {
-                      "person":  "SpaceX Silicon Engineering hiring team",
-                      "company":  "SpaceX",
-                      "role":  "New Graduate Engineer, Silicon Engineering",
-                      "location":  "Palo Alto, California, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/new-graduate-engineer-silicon-engineering-at-spacex-4454595281",
-                      "evidence":  "Public listing targets students graduating in fall or the upcoming spring/summer for full-time silicon engineering across RF/analog IC, RTL, design verification, physical design, DFT, and validation.",
-                      "observedAge":  "4 days old at search time",
-                      "verification":  "Verified recent public LinkedIn employer listing.",
-                      "caution":  "The posting spans multiple disciplines and does not guarantee a specific PD, STA, RTL, DV, or DFT assignment; confirm the applicable team and January 2027 eligibility.",
-                      "message":  "Hello SpaceX Silicon Engineering team—my December 2026 M.S. Electrical Engineering background includes RTL-to-GDSII, SystemVerilog, physical-design tools, Python STA, CMOS layout, and device characterization. I’m interested in new-graduate silicon roles starting January 2027.",
+                      "person":  "Movellus hiring team",
+                      "company":  "Movellus Inc.",
+                      "role":  "Junior Post-Silicon Validation Engineer",
+                      "location":  "Ann Arbor, Michigan, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/junior-post-silicon-validation-engineer-at-movellus-inc-4467543634",
+                      "evidence":  "Public LinkedIn listing states entry-level/junior, suitable for a new graduate or approximately 0–2 years, focused on silicon validation, test engineering, embedded systems, and characterization of test chips.",
+                      "observedAge":  "6 days old at search time",
+                      "verification":  "Verified recent public LinkedIn employer listing; not a direct personal post.",
+                      "caution":  "Requires U.S. citizenship or current green-card status; on-site lab with some remote-eligible days. Confirm continued availability and exact start-date flexibility.",
+                      "message":  "Hello Movellus team—my December 2026 M.S. in Electrical Engineering work includes device characterization, HSPICE, CMOS layout, Python automation, and RTL-to-GDSII projects. I’m interested in the Junior Post-Silicon Validation Engineer role and could start in January 2027.",
                       "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
                   },
@@ -754,6 +726,34 @@
                       "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
                   },
                   {
+                      "person":  "Xcelerium hiring team",
+                      "company":  "Xcelerium",
+                      "role":  "ASIC RTL Design Engineer – New Grad, Physical AI Compute",
+                      "location":  "Irvine, California, United States; alternate Santa Clara, California",
+                      "url":  "https://www.linkedin.com/jobs/view/asic-rtl-design-engineer-at-xcelerium-4426460946",
+                      "evidence":  "Public listing describes a full-time new-graduate/entry-level ASIC RTL role covering architecture, RTL, verification, physical-design feedback, performance analysis, SystemVerilog, FPGA, and Python.",
+                      "observedAge":  "About 2 months old at search time",
+                      "verification":  "Verified public LinkedIn employer listing; older than the preferred 30-day window.",
+                      "caution":  "On-site role; requires U.S. work authorization. Treat as an older networking lead and confirm whether the vacancy remains open.",
+                      "message":  "Hello Xcelerium team—I’m completing an M.S. in Electrical Engineering in December 2026, with RTL-to-GDSII, SystemVerilog, Innovus/Design Compiler/PrimeTime, and FPGA-related project experience. I’d appreciate learning whether this new-grad RTL role remains available for January 2027.",
+                      "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
+                  },
+                  {
+                      "person":  "SpaceX Silicon Engineering hiring team",
+                      "company":  "SpaceX",
+                      "role":  "New Graduate Engineer, Silicon Engineering",
+                      "location":  "Palo Alto, California, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/new-graduate-engineer-silicon-engineering-at-spacex-4454595281",
+                      "evidence":  "Public listing targets students graduating in fall or the upcoming spring/summer for full-time silicon engineering across RF/analog IC, RTL, design verification, physical design, DFT, and validation.",
+                      "observedAge":  "4 days old at search time",
+                      "verification":  "Verified recent public LinkedIn employer listing.",
+                      "caution":  "The posting spans multiple disciplines and does not guarantee a specific PD, STA, RTL, DV, or DFT assignment; confirm the applicable team and January 2027 eligibility.",
+                      "message":  "Hello SpaceX Silicon Engineering team—my December 2026 M.S. Electrical Engineering background includes RTL-to-GDSII, SystemVerilog, physical-design tools, Python STA, CMOS layout, and device characterization. I’m interested in new-graduate silicon roles starting January 2027.",
+                      "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-10-30T23:08:38.8829859Z"
+                  },
+                  {
                       "person":  "IBM recruiting team",
                       "company":  "IBM",
                       "role":  "Entry-Level Hardware Developer, Austin 2027",
@@ -768,34 +768,6 @@
                       "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
                   },
                   {
-                      "person":  "Rambus hiring team",
-                      "company":  "Rambus",
-                      "role":  "SMTS Verification Engineering",
-                      "location":  "Hillsboro, Oregon, United States",
-                      "url":  "https://www.linkedin.com/jobs/view/smts-verification-engineering-at-rambus-4474097999",
-                      "evidence":  "Full-time role explicitly seeks a junior/recent-college-graduate design-verification engineer for DRAM controller IP, including pre-silicon RTL verification, SystemVerilog/UVM testbenches, and RTL familiarity or project work.",
-                      "observedAge":  "11 hours in the indexed job view",
-                      "verification":  "Verified recent public employer job listing; not a direct individual post.",
-                      "caution":  "The title uses SMTS despite junior/recent-graduate language; confirm level, January 2027 start feasibility, and work authorization.",
-                      "message":  "Hello Rambus recruiting—I’m completing an MS in Electrical Engineering in December 2026 with SystemVerilog, RTL-to-GDSII, cocotb/Verilog automation, and STA projects. I’d like to be considered for the Hillsboro DRAM-controller verification role for a January 2027 start.",
-                      "sourceKind":  "job_listing",
-                      "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
-                  },
-                  {
-                      "person":  "James Mitchell / NVIDIA University Recruiting",
-                      "company":  "NVIDIA",
-                      "role":  "SoC Hardware Engineer, New College Graduate",
-                      "location":  "United States; exact site not stated in the post",
-                      "url":  "https://www.linkedin.com/posts/jamesmitchellhardware_soc-hardware-engineer-new-college-grad-activity-7439669325692743681-YPp-",
-                      "evidence":  "Named recruiting professional announced a recent-college-graduate SoC hardware role involving architecture and design of networking and SoC solutions, seeking computer architecture, digital logic, and chip-design fundamentals.",
-                      "observedAge":  "5 months in the indexed post view",
-                      "verification":  "Verified public direct post by a named recruiting professional, but old networking lead rather than a current vacancy.",
-                      "caution":  "The post does not identify an exact U.S. location or confirm that the requisition remains open; graduation timing and sponsorship are unconfirmed.",
-                      "message":  "Hi James—I’m finishing an MS in Electrical Engineering in December 2026 with RTL, ASIC flow, SystemVerilog, and hardware-validation projects. Is the new-college-grad SoC hardware role, or a similar U.S. opening, still active for a January 2027 start?",
-                      "sourceKind":  "linkedin_post",
-                      "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
-                  },
-                  {
                       "person":  "NXP recruiting team",
                       "company":  "NXP Semiconductors",
                       "role":  "Entry-Level NVM Reliability Lab Engineer",
@@ -806,6 +778,20 @@
                       "verification":  "Verified very recent public employer job listing.",
                       "caution":  "The role is device-reliability/lab focused; the candidate’s device-characterization and Python evidence is relevant, but NVM-specific experience is not claimed.",
                       "message":  "Hello NXP recruiting—I’m completing an MS in Electrical Engineering in December 2026 with device characterization, HSPICE, Python analysis, and hardware-debug experience. I’d be interested in the Austin NVM reliability lab role for a January 2027 start.",
+                      "sourceKind":  "job_listing",
+                      "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
+                  },
+                  {
+                      "person":  "Rambus hiring team",
+                      "company":  "Rambus",
+                      "role":  "SMTS Verification Engineering",
+                      "location":  "Hillsboro, Oregon, United States",
+                      "url":  "https://www.linkedin.com/jobs/view/smts-verification-engineering-at-rambus-4474097999",
+                      "evidence":  "Full-time role explicitly seeks a junior/recent-college-graduate design-verification engineer for DRAM controller IP, including pre-silicon RTL verification, SystemVerilog/UVM testbenches, and RTL familiarity or project work.",
+                      "observedAge":  "11 hours in the indexed job view",
+                      "verification":  "Verified recent public employer job listing; not a direct individual post.",
+                      "caution":  "The title uses SMTS despite junior/recent-graduate language; confirm level, January 2027 start feasibility, and work authorization.",
+                      "message":  "Hello Rambus recruiting—I’m completing an MS in Electrical Engineering in December 2026 with SystemVerilog, RTL-to-GDSII, cocotb/Verilog automation, and STA projects. I’d like to be considered for the Hillsboro DRAM-controller verification role for a January 2027 start.",
                       "sourceKind":  "job_listing",
                       "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
                   },
@@ -838,6 +824,20 @@
                       "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
                   },
                   {
+                      "person":  "James Mitchell / NVIDIA University Recruiting",
+                      "company":  "NVIDIA",
+                      "role":  "SoC Hardware Engineer, New College Graduate",
+                      "location":  "United States; exact site not stated in the post",
+                      "url":  "https://www.linkedin.com/posts/jamesmitchellhardware_soc-hardware-engineer-new-college-grad-activity-7439669325692743681-YPp-",
+                      "evidence":  "Named recruiting professional announced a recent-college-graduate SoC hardware role involving architecture and design of networking and SoC solutions, seeking computer architecture, digital logic, and chip-design fundamentals.",
+                      "observedAge":  "5 months in the indexed post view",
+                      "verification":  "Verified public direct post by a named recruiting professional, but old networking lead rather than a current vacancy.",
+                      "caution":  "The post does not identify an exact U.S. location or confirm that the requisition remains open; graduation timing and sponsorship are unconfirmed.",
+                      "message":  "Hi James—I’m finishing an MS in Electrical Engineering in December 2026 with RTL, ASIC flow, SystemVerilog, and hardware-validation projects. Is the new-college-grad SoC hardware role, or a similar U.S. opening, still active for a January 2027 start?",
+                      "sourceKind":  "linkedin_post",
+                      "lastCheckedUtc":  "2026-10-29T19:30:23.4527467Z"
+                  },
+                  {
                       "person":  "Intel hiring team",
                       "company":  "Intel",
                       "role":  "Junior CPU Verification Engineer",
@@ -856,8 +856,8 @@
                        "status":  "active",
                        "schedule":  "08:00 and 20:00 America/Phoenix",
                        "requiresComputer":  true,
-                       "lastSuccessfulResearchUtc":  "2026-11-27T00:41:59.2877815Z",
-                       "latestLeadCount":  9,
+                       "lastSuccessfulResearchUtc":  "2026-11-30T08:48:21.4006963Z",
+                       "latestLeadCount":  3,
                        "note":  "Uses the existing ChatGPT allowance; runs after missed schedules when the computer is available."
                    }
 }
