@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-11-30 00:11:56Z UTC
+Updated: 2026-11-30 08:40:11Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 64 (Good) | [New College Grad - Product Applications Engineer](https://jobright.ai/jobs/info/6b0cd20dde8d0a95e27db1b6) | Micron Technology | Boise, ID | 11/29/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6af808b434e2d29dcb752d2b) | General Dynamics Mission Systems | Taunton, MA | 11/29/2026 05:14:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 90 (Strong) | [ASIC DFT Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6aee9f179f8e479a8bcf9e2f) | Cisco | Durham, NC | 11/28/2026 14:34:13 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Component Test Engineer, Seats](https://jobright.ai/jobs/info/6b0b7a394f5bb7ef3fe173dd) | Tesla | Fremont, CA | 11/28/2026 17:04:57 | Sponsorship: Not Sure |
@@ -103,4 +104,3 @@ Updated: 2026-11-30 00:11:56Z UTC
 | 37 (Possible) | [Entry Electrical Engineer & Mechanical Engineer](https://jobright.ai/jobs/info/6b0394223482807223d84b4d) | MDP Engineering Group | Denver, CO | 11/23/2026 01:17:22 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Switchgear Electrical Engineer](https://jobright.ai/jobs/info/6adf92d20a4cc7090f980a8f) | RESA Power | Plant City, FL | 11/22/2026 16:13:04 | Sponsorship: Not Sure |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b026a42bf981a0458228379) | McClure Engineering | St. Louis, MO | 11/21/2026 09:23:33 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b026992505c87ccb3a2f1ec) | McClure Engineering | St. Louis, MO | 11/21/2026 09:23:39 | Sponsorship: Past Sponsorship |
