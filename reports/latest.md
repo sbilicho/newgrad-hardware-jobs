@@ -1,9 +1,28 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-01 10:15:03Z UTC
+Updated: 2026-12-02 08:06:08Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 78 (Strong) | [Serdes Failure Analysis Engineer (NCG)](https://job-boards.greenhouse.io/asteralabs/jobs/4695147005) | Astera Labs | San Jose, California, United States; California | 12/01/2026 21:36:51 | Full-time status is inferred from the first-party posting |
+| 48 (Possible) | [Electrical Engineer Entry Level - Pittsfield, MA](https://jobright.ai/jobs/info/6b0ec336bfbd3c7230fb3602) | Eaton | Pittsfield, MA | 12/01/2026 12:53:10 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 48 (Possible) | [Electrical Engineer Entry Level - Pittsfield, MA](https://jobright.ai/jobs/info/6b0ed40d9494bbeafd9adb6a) | Military Spouse Jobs | Pittsfield, MA | 12/01/2026 14:05:01 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry level Electrical Engineer](https://jobright.ai/jobs/info/6b0eecd69494bbeafd9ae811) | Sunrise Systems, Inc. | San Ramon, CA | 12/01/2026 15:50:46 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b0e2b29c5b0bc482624194b) | D&B Engineers and Architects | New York City metropolitan area | 12/01/2026 19:16:18 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer- Entry Level](https://jobright.ai/jobs/info/6b0f35c631395938f8c3f16c) | Mindlance | Juno Beach, FL | 12/01/2026 21:01:58 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Electrical Engineer – Radar Systems Analysis Entry Level](https://jobright.ai/jobs/info/6b0f7c1d30338aab090ab703) | Leidos | Huntsville, AL | 12/02/2026 02:02:05 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Entry-level Electrical Engineer](https://jobright.ai/jobs/info/6b0f18797e6652edfa94ec6e) | Intuitive Research and Technology Corporation | Huntsville, AL | 12/02/2026 02:59:06 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 68 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6af77c71e3d8d612bf42409d) | TSMC | Camas, WA | 12/01/2026 09:13:21 | Sponsorship: Past Sponsorship |
+| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0ef49bb92357529f91f4c6) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b0ef0839494bbeafd9aeb7f) | John Crane | Pasadena, TX | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
+| 51 (Good) | [Product Test Engineer](https://jobright.ai/jobs/info/6b0f008fbfbd3c7230fb52c7) | BAE Systems | Fort Wayne, IN | 12/01/2026 17:59:22 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 72 (Strong) | [Verification and Validation Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b0f9ceea82a4233599bc65e) | NVIDIA | Austin, TX | 11/24/2026 04:21:16 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [Graduate Hardware Design Engineer](https://jobright.ai/jobs/info/6b0fc85c0e58d1ef57a3e148) | TFWireless Inc | Minneapolis, MN | 12/02/2026 07:27:24 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [Graduate- Senior Engineer Digital IC Design](https://jobright.ai/jobs/info/6b0f51ce31395938f8c4033c) | Infineon Technologies | San Jose, CA | 12/01/2026 23:01:34 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [Graduate- Senior Engineer Digital IC Design](https://jobright.ai/jobs/info/6b0f58c51878ab7c82035143) | Infineon Technologies | San Jose, CA | 12/01/2026 23:31:17 | Sponsorship: Past Sponsorship |
+| 72 (Strong) | [New College Grad - Engineer - HBM Design for Test (DFT)](https://jobright.ai/jobs/info/6b0ef09cb92357529f91f29d) | Micron Technology | Richardson, TX | 12/01/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Silicon Design Engineer, New Grad (AI-Driven)](https://jobright.ai/jobs/info/6b0ee765bfbd3c7230fb4363) | Persimmons, Inc. | San Jose, CA | 12/01/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 50 (Good) | [Device Engineer](https://jobright.ai/jobs/info/6b0f688631395938f8c40ed8) | Arrow Electronics | Benton Harbor, MI | 12/01/2026 21:28:09 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de0fec5b0bc482623f8ac) | Garver | Rogers, AR | 11/30/2026 20:47:58 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0b576335efce80a22a2f3e) | Twenty-Six Defense | Roanoke, VA | 11/30/2026 11:15:08 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de122f91499900ee5a6da) | Garver | Tampa, FL | 11/30/2026 20:48:34 | Sponsorship: Past Sponsorship |
@@ -85,22 +104,3 @@ Updated: 2026-12-01 10:15:03Z UTC
 | 40 (Possible) | [Junior Electrical Engineer - GQ JPALS](https://jobright.ai/jobs/info/6b060f650e7eacd1ea645a3f) | DCS Corp | Patuxent River, MD | 11/24/2026 14:49:07 | Sponsorship: No |
 | 31 (Possible) | [GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b056a0c2cb8a4d8561c46f9) | ByteDance | San Jose, CA | 11/24/2026 10:42:20 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b05b9002835ccc63ff541f1) | BAE Systems, Inc. | Saint Inigoes, MD | 11/24/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b056a1063d280053ef8299e) | ByteDance | San Jose, CA | 11/24/2026 10:42:24 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Associate Electrical Engineer - Buildings](https://jobright.ai/jobs/info/6ae22b81de23f466ec8c3928) | WSP in the U.S. | Minneapolis, MN | 11/24/2026 06:08:20 | Sponsorship: No |
-| 37 (Possible) | [Associate Electrical Engineer - Buildings](https://jobright.ai/jobs/info/6ada7e2fe4b94611ab85d4ce) | WSP in the U.S. | Dallas, TX | 11/24/2026 06:08:20 | Sponsorship: No |
-| 37 (Possible) | [Controls Engineer](https://jobright.ai/jobs/info/6ae9164efb2cd420ace6c055) | Daikin Applied Americas | Plymouth, MN | 11/24/2026 06:11:26 | Sponsorship: No |
-| 53 (Good) | [AEGS Pro Electrical Engineer I (On-Site)](https://jobright.ai/jobs/info/6afb6d57be8589f0b74bdacd) | Raytheon | Tucson, AZ | 11/24/2026 06:26:29 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 50 (Good) | [R&D Engineer I](https://jobright.ai/jobs/info/6b05a115707ad7f35053923d) | General Dynamics Ordnance and Tactical Systems | Marion, IL | 11/24/2026 06:37:09 | Sponsorship: Not Sure |
-| 40 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b05af3f707ad7f350539919) | BAE Systems | Saint Inigoes, MD; Upper Jutland, MD, United States | 11/24/2026 07:37:35 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Product Engineer](https://jobright.ai/jobs/info/6b05b019707ad7f350539951) | Yaskawa America, Inc. -  Drives & Motion Division | Waukegan, IL | 11/24/2026 07:41:13 | Sponsorship: Not Sure |
-| 77 (Strong) | [GPU Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/GPU-Design-Verification-Engineer_JR0289249-1) | Intel | US, California, Folsom; US, California, Santa Clara | 11/23/2026 00:00:00 |  |
-| 42 (Possible) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b04bbe62d88b678f11792a4) | ESCO Technologies | Accident, MD | 11/23/2026 22:19:18 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b04ba682d88b678f11791c1) | ETS-Lindgren | Accident, MD | 11/23/2026 22:12:56 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b04e2907bec27df08f951fa) | Freeport-McMoRan | Chino Mine, NM; Green Valley, AZ | 11/24/2026 05:02:47 | Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b04d791b4933fb9f4361d28) | Tetra Tech | Billings, MT | 11/24/2026 00:17:21 | Sponsorship: Past Sponsorship |
-| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b04b4e22d88b678f1178dc7) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I, Life Cycle Engineering](https://jobright.ai/jobs/info/6b045b11c8533c23e3c35031) | General Dynamics - Bath Iron Works | Brunswick, ME | 11/23/2026 15:26:09 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0478e7a72582cade08dd1f) | Honeywell Aerospace | Torrance, CA | 11/23/2026 17:33:27 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b04aa8113646880439e4454) | Advanced Energy | Wilmington, MA | 11/23/2026 18:18:27 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6ae36fedfb2cd420ace50cfd) | Jacobs | Austin, TX | 11/21/2026 04:51:51 | Sponsorship: Past Sponsorship |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b04aeb67bec27df08f935ff) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
