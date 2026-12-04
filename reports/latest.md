@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-04 16:03:36Z UTC
+Updated: 2026-12-04 23:12:20Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 30 (Possible) | [May 2027 New Graduate Engineer, Software](https://jobright.ai/jobs/info/6aa3b3aa5c11cce360365c00) | Mach Industries | San Francisco, CA | 12/04/2026 18:56:42 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b12fb9364a918e3999f706f) | Bechtel Plant Machinery, Inc. (BPMI) | Monroeville, PA | 12/04/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b131e878871bada0e27fae5) | GE Aerospace | Evendale, OH | 12/04/2026 22:07:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 65 (Good) | [Engineering - Hardware Design Engineer 1](https://jobright.ai/jobs/info/6b133fc77a4d7d5d6e91dfad) | Mindlance | Santa Clara, CA | 12/04/2026 22:33:43 | Sponsorship: Past Sponsorship |
+| 88 (Strong) | [ASIC Design Verification Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6b132c967a4d7d5d6e91d47a) | Cisco | Carlsbad, CA | 12/04/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 55 (Good) | [Serdes Failure Analysis Engineer (NCG)](https://jobright.ai/jobs/info/6a527bcc9fbdab22fe13bc2b) | Astera Labs | San Jose, CA | 12/04/2026 12:07:48 | Sponsorship: Not Sure |
 | 30 (Possible) | [R&D Software Engineer](https://jobright.ai/jobs/info/6b11e46f085aa0770a93048a) | Keysight Technologies | Calabasas, CA | 12/04/2026 09:02:33 | Sponsorship: Past Sponsorship |
 | 82 (Strong) | [Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN](https://jobright.ai/jobs/info/6b129f89cb4e76ecee640721) | IBM | Rochester, MN | 12/04/2026 11:10:01 | Sponsorship: Past Sponsorship |
 | 31 (Possible) | [Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026](https://jobright.ai/jobs/info/6b07ab50bdbb485d4ec68d68) | NVIDIA | Santa Clara, CA | 12/04/2026 15:08:04 | Sponsorship: Past Sponsorship |
@@ -98,9 +104,3 @@ Updated: 2026-12-04 16:03:36Z UTC
 | 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b07423608b131a5c6579166) | Amphenol | Santa Clara, CA | 11/25/2026 20:16:54 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b076f026c5083822fdc9a7b) | Amphenol Communications Solutions | Santa Clara, CA | 11/25/2026 23:28:02 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer 1 (Entry-Level) - Mission Critical](https://jobright.ai/jobs/info/6b07979b953742e82620367e) | Sargent & Lundy | Albuquerque, NM | 11/26/2026 02:21:15 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 60 (Good) | [High Speed SerDes Validation Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b0763746c5083822fdc9272) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 36 (Possible) | [Software Engineer, Hardware Tools and Methodology - New College Grad 2026](https://jobright.ai/jobs/info/6b0763372c2b1d2eebe14790) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 90 (Strong) | [FPGA Design Engineer, Entry to Early Career](https://jobright.ai/jobs/info/6b0748fd20135524ca72b82e) | EMCORE LLC | Concord, CA | 11/25/2026 20:45:49 | Sponsorship: Past Sponsorship |
-| 82 (Strong) | [Formal Verification Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073a8bfbcb892eea5e1a0e) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 81 (Strong) | [GPU Verification Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073a6008b131a5c6578e83) | NVIDIA | Westford, MA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [ASIC Design Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073aaf2c2b1d2eebe135ba) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
