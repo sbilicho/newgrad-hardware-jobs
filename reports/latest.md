@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-04 07:11:35Z UTC
+Updated: 2026-12-04 16:03:36Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 30 (Possible) | [R&D Software Engineer](https://jobright.ai/jobs/info/6b11e46f085aa0770a93048a) | Keysight Technologies | Calabasas, CA | 12/04/2026 09:02:33 | Sponsorship: Past Sponsorship |
+| 82 (Strong) | [Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN](https://jobright.ai/jobs/info/6b129f89cb4e76ecee640721) | IBM | Rochester, MN | 12/04/2026 11:10:01 | Sponsorship: Past Sponsorship |
+| 31 (Possible) | [Applied Machine Learning Engineer, AI for VLSI Design - New College Grad 2026](https://jobright.ai/jobs/info/6b07ab50bdbb485d4ec68d68) | NVIDIA | Santa Clara, CA | 12/04/2026 15:08:04 | Sponsorship: Past Sponsorship |
 | 76 (Strong) | [Mixed Signal Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Mixed-Signal-Design-Verification-Engineer_JR0289539) | Intel | US, Oregon, Hillsboro; US, Texas, Austin | 12/03/2026 00:00:00 |  |
 | 77 (Strong) | [GPU Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/GPU-Design-Verification-Engineer_JR0289761) | Intel | US, California, Folsom; US, California, Santa Clara | 12/03/2026 00:00:00 |  |
 | 31 (Possible) | [EDA Tools Software Engineer](https://jobright.ai/jobs/info/6b11db0416fb26a9adf2cfae) | Intel | Hillsboro, OR | 12/03/2026 22:40:18 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-04 07:11:35Z UTC
 | 82 (Strong) | [Formal Verification Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073a8bfbcb892eea5e1a0e) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 81 (Strong) | [GPU Verification Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073a6008b131a5c6578e83) | NVIDIA | Westford, MA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 89 (Strong) | [ASIC Design Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b073aaf2c2b1d2eebe135ba) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 92 (Strong) | [ASIC Design Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b07632d08b131a5c657a07a) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 88 (Strong) | [ASIC Physical Design Engineer, Netlisting - New College Grad 2026](https://jobright.ai/jobs/info/6b0763046c5083822fdc91e6) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 88 (Strong) | [ASIC Clocks Verification Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b0762f46c5083822fdc91ce) | NVIDIA | Santa Clara, CA | 11/25/2026 00:00:00 | Sponsorship: Past Sponsorship |
