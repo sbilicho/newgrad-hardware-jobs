@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-05 04:28:09Z UTC
+Updated: 2026-12-05 13:41:18Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 71 (Strong) | [New College Grad - CAD Engineer](https://jobright.ai/jobs/info/6b1316a3593d8542eff53fb6) | Micron Technology | Richardson, TX | 12/05/2026 12:44:43 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer I, Cement Plant Job Details \| Amrize](https://jobright.ai/jobs/info/6b0630a0460ce5352ae3efa1) | Amrize | Ravena, NY | 12/05/2026 11:26:26 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Power Electronics - Electrical Engineer I](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) | Shield | Seattle, WA | 12/05/2026 10:53:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 61 (Good) | [New College Grad - ENGINEER, SIG ELECTRICAL DESIGN](https://jobright.ai/jobs/info/6b134e5a19a2251d9057ca4c) | Micron Technology | Boise, ID | 12/05/2026 12:50:41 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [GE Vernova- Controls Engineer-](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) | GE Vernova | Schenectady, NY | 12/05/2026 04:12:03 | Sponsorship: No |
+| 42 (Possible) | [GE Vernova Nuclear - Mechanical Design Engineer, Reactor Hardware Design](https://jobright.ai/jobs/info/6ab3f26755e9168cf5ea358e) | GE Vernova | Wilmington, NC | 12/05/2026 04:14:55 | Sponsorship: No |
 | 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b13370127e95e21ac71822e) | ASML | Boise, ID | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
 | 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b133704593d8542eff55621) | ASML | Manassas, VA | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
 | 50 (Good) | [Electrical Engineer I - Production Hardware](https://jobright.ai/jobs/info/6b1325c2593d8542eff54b75) | RTX | Tucson, AZ | 12/04/2026 23:04:45 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -98,9 +104,3 @@ Updated: 2026-12-05 04:28:09Z UTC
 | 47 (Possible) | [Electromechanical Assembly and Test Engineer – Microscope Production](https://jobright.ai/jobs/info/6abe794e372c01f6cd723ba3) | Bruker | Washington, United States | 11/26/2026 13:56:06 | Sponsorship: Not Sure |
 | 47 (Possible) | [Electromechanical Assembly and Test Engineer – Microscope Production](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) | Bruker | Washington, United States | 11/26/2026 10:11:42 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Controls Engineer](https://jobright.ai/jobs/info/6acfc118c0dd9da253cf4506) | enVista | Willowbrook, IL | 11/26/2026 10:15:37 | Sponsorship: Not Sure |
-| 37 (Possible) | [Electrical Engineer 1 (Entry Level) - Energy & Industrial](https://jobright.ai/jobs/info/6af5ec4a79862a378dceedeb) | Sargent & Lundy | San Juan, PR | 11/26/2026 18:42:02 | Sponsorship: Past Sponsorship |
-| 66 (Good) | [New College Graduate, Senior Device Engineer: 3D NAND Flash Memory](https://jobright.ai/jobs/info/6aebc7e5a0b134121d99de26) | Sandisk | Milpitas, CA | 11/26/2026 10:55:03 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b079d05e68b15bbbb560752) | John Crane | Pasadena, TX | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
-| 69 (Good) | [SRAM Circuit Design Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b07aa92c4f040f478a44679) | NVIDIA | Santa Clara, CA | 10/12/2026 03:41:27 | Sponsorship: Past Sponsorship |
-| 55 (Good) | [Rack Test Engineer](https://jobright.ai/jobs/info/6af85da2cb5a5d4a77fcb4de) | Supermicro | San Jose, CA | 11/26/2026 01:58:08 | Sponsorship: Not Sure |
-| 45 (Possible) | [Display Electrical Engineer 1 (Onsite)](https://jobright.ai/jobs/info/6afcf535e8a9612f4e0dd4be) | RTX | Cedar Rapids, IA | 11/26/2026 02:06:27 | Sponsorship: Not Sure |
