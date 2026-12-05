@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-05 13:41:18Z UTC
+Updated: 2026-12-05 21:35:34Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 46 (Possible) | [Combination Product Test Engineer](https://jobright.ai/jobs/info/6b13406827e95e21ac718836) | BD | Branchburg, NJ | 12/05/2026 10:11:01 | Sponsorship: Not Sure |
+| 50 (Good) | [Associate, Electrical Engineer](https://jobright.ai/jobs/info/6b14582db9ba3f5e952ff06d) | L3Harris Technologies | Clifton, NJ | 12/05/2026 10:30:05 | Sponsorship: Not Sure |
+| 37 (Possible) | [Electrical Engineer - Cranberry, PA](https://jobright.ai/jobs/info/6b145b467a738ffbabad5e31) | Eaton | Cranberry Township, PA; Rock Hill, SC | 12/05/2026 10:43:18 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b09ede762c6023db30230ed) | SmithGroup | Pittsburgh, PA | 12/05/2026 15:00:47 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b145847b9ba3f5e952ff07a) | AreOnePath | Warroad, MN | 12/05/2026 18:30:31 | Sponsorship: Past Sponsorship |
 | 71 (Strong) | [New College Grad - CAD Engineer](https://jobright.ai/jobs/info/6b1316a3593d8542eff53fb6) | Micron Technology | Richardson, TX | 12/05/2026 12:44:43 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer I, Cement Plant Job Details \| Amrize](https://jobright.ai/jobs/info/6b0630a0460ce5352ae3efa1) | Amrize | Ravena, NY | 12/05/2026 11:26:26 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Power Electronics - Electrical Engineer I](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) | Shield | Seattle, WA | 12/05/2026 10:53:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -99,8 +104,3 @@ Updated: 2026-12-05 13:41:18Z UTC
 | 37 (Possible) | [Jr. Electrical Engineer](https://jobright.ai/jobs/info/6ae4c79fc3139b475b5b5b34) | INFICON | East Syracuse, NY; Syracuse, NY | 11/27/2026 11:36:27 | Sponsorship: Not Sure |
 | 75 (Strong) | [Hardware Verification Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e4546c5edde42731bd0) | Teradyne | Agoura Hills, CA | 11/18/2026 08:00:00 | Sponsorship: Past Sponsorship |
 | 95 (Strong) | [Engineer, ASIC Physical Design (New Grad, MS/PhD)](https://jobright.ai/jobs/info/6b0941b4610246a6c09755fb) | Alpaca Research | Cambridge, MA | 11/09/2026 18:22:26 | Sponsorship: Past Sponsorship |
-| 87 (Strong) | [Microprocessor Silicon Validation and Optimization Engineer](https://jobright.ai/jobs/info/6b073e91fbcb892eea5e1b7a) | Qualcomm | San Diego, CA | 11/26/2026 16:48:07 | Sponsorship: Past Sponsorship |
-| 60 (Good) | [System Validation Engineer 1](https://jobright.ai/jobs/info/6b0863ff03dd5bd15ba47400) | Wipro | Santa Clara, CA | 11/26/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Electromechanical Assembly and Test Engineer – Microscope Production](https://jobright.ai/jobs/info/6abe794e372c01f6cd723ba3) | Bruker | Washington, United States | 11/26/2026 13:56:06 | Sponsorship: Not Sure |
-| 47 (Possible) | [Electromechanical Assembly and Test Engineer – Microscope Production](https://jobright.ai/jobs/info/6abe722d4ac55253f5d60873) | Bruker | Washington, United States | 11/26/2026 10:11:42 | Sponsorship: Not Sure |
-| 37 (Possible) | [Electrical Controls Engineer](https://jobright.ai/jobs/info/6acfc118c0dd9da253cf4506) | enVista | Willowbrook, IL | 11/26/2026 10:15:37 | Sponsorship: Not Sure |
