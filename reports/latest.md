@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-04 23:12:20Z UTC
+Updated: 2026-12-05 04:28:09Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b13370127e95e21ac71822e) | ASML | Boise, ID | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
+| 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b133704593d8542eff55621) | ASML | Manassas, VA | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
+| 50 (Good) | [Electrical Engineer I - Production Hardware](https://jobright.ai/jobs/info/6b1325c2593d8542eff54b75) | RTX | Tucson, AZ | 12/04/2026 23:04:45 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b1355b077e3753873e1dda3) | Coastal Elite Pro | Warroad, MN | 12/05/2026 00:07:12 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b130ce07a4d7d5d6e91bf16) | Abbott | Plano, TX | 12/04/2026 23:45:21 | Sponsorship: Past Sponsorship |
+| 82 (Strong) | [Design Verification Engineer (Irvine)](https://jobright.ai/jobs/info/6b12fa3827e95e21ac7159b5) | SpaceX | Irvine, CA | 12/04/2026 22:42:47 | Sponsorship: Past Sponsorship |
 | 30 (Possible) | [May 2027 New Graduate Engineer, Software](https://jobright.ai/jobs/info/6aa3b3aa5c11cce360365c00) | Mach Industries | San Francisco, CA | 12/04/2026 18:56:42 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b12fb9364a918e3999f706f) | Bechtel Plant Machinery, Inc. (BPMI) | Monroeville, PA | 12/04/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b131e878871bada0e27fae5) | GE Aerospace | Evendale, OH | 12/04/2026 22:07:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -98,9 +104,3 @@ Updated: 2026-12-04 23:12:20Z UTC
 | 69 (Good) | [SRAM Circuit Design Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b07aa92c4f040f478a44679) | NVIDIA | Santa Clara, CA | 10/12/2026 03:41:27 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Rack Test Engineer](https://jobright.ai/jobs/info/6af85da2cb5a5d4a77fcb4de) | Supermicro | San Jose, CA | 11/26/2026 01:58:08 | Sponsorship: Not Sure |
 | 45 (Possible) | [Display Electrical Engineer 1 (Onsite)](https://jobright.ai/jobs/info/6afcf535e8a9612f4e0dd4be) | RTX | Cedar Rapids, IA | 11/26/2026 02:06:27 | Sponsorship: Not Sure |
-| 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b0742ffb624dcc57de78e49) | Amphenol FCi | Santa Clara, CA | 11/25/2026 20:20:15 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer 1 (Entry-Level) - Mission Critical](https://jobright.ai/jobs/info/6b0797e0e68b15bbbb5605b7) | Sargent & Lundy | Richland, WA | 11/26/2026 02:22:24 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b0742e82c2b1d2eebe138a4) | Amphenol TCS | Santa Clara, CA | 11/25/2026 20:19:52 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b07423608b131a5c6579166) | Amphenol | Santa Clara, CA | 11/25/2026 20:16:54 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Entry Level Electrical Engineer – Class of 2026/2027](https://jobright.ai/jobs/info/6b076f026c5083822fdc9a7b) | Amphenol Communications Solutions | Santa Clara, CA | 11/25/2026 23:28:02 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer 1 (Entry-Level) - Mission Critical](https://jobright.ai/jobs/info/6b07979b953742e82620367e) | Sargent & Lundy | Albuquerque, NM | 11/26/2026 02:21:15 | Security clearance language is present; Sponsorship: Past Sponsorship |
