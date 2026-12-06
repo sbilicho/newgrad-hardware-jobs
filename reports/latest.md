@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-06 10:59:51Z UTC
+Updated: 2026-12-06 19:16:04Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 45 (Possible) | [Electrical Engineer I - New Grad](https://jobright.ai/jobs/info/6afa63c8a68705504bebbacd) | Shield | San Diego, CA | 12/06/2026 11:44:37 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 52 (Good) | [Electrical Engineer I, X-BAT (New Grad)](https://jobright.ai/jobs/info/6afa63da1465de0d45f861ac) | Shield | Seattle, WA | 12/06/2026 11:04:07 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Electrical Engineer I - New Grad (BOS)](https://jobright.ai/jobs/info/6afa63daa68705504bebbafe) | Shield | Boston, MA | 12/06/2026 11:46:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Design Evaluation Engineer - Summer 2027](https://jobright.ai/jobs/info/6b05f6ad460ce5352ae3d04f) | Analog Devices | San Jose, CA | 12/05/2026 18:07:27 | Sponsorship: Past Sponsorship |
+| 48 (Possible) | [RF Engineer](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) | York Space Systems | Greenwood Village, CO | 12/06/2026 08:28:14 | Sponsorship: No |
 | 52 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6abedce14ac55253f5d633ec) | Eaton | Youngsville, NC; Raleigh, NC | 12/06/2026 01:16:23 | Sponsorship: Not Sure |
 | 46 (Possible) | [Combination Product Test Engineer](https://jobright.ai/jobs/info/6b13406827e95e21ac718836) | BD | Branchburg, NJ | 12/05/2026 10:11:01 | Sponsorship: Not Sure |
 | 50 (Good) | [Associate, Electrical Engineer](https://jobright.ai/jobs/info/6b14582db9ba3f5e952ff06d) | L3Harris Technologies | Clifton, NJ | 12/05/2026 10:30:05 | Sponsorship: Not Sure |
@@ -99,8 +104,3 @@ Updated: 2026-12-06 10:59:51Z UTC
 | 44 (Possible) | [Electrical Engineer – Radar Systems Analysis Entry Level](https://jobright.ai/jobs/info/6b0a5940dd884ad2cc58fda6) | Leidos | Huntsville, AL | 11/28/2026 04:32:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 59 (Good) | [Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e5d6dd5c7e7934c6b10) | Teradyne | North Reading, MA | 11/27/2026 15:12:07 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b09d49762c6023db3022bdc) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
-| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b09d5705f0c27a3a3cecf79) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [Low Power ASIC Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b076f0820135524ca72cab7) | NVIDIA | Santa Clara, CA | 11/27/2026 15:29:49 | Sponsorship: Past Sponsorship |
-| 51 (Good) | [Reliability Engineer I](https://jobright.ai/jobs/info/6aed08733a3fa7f03ea8b707) | GAF | Gainesville, TX | 11/27/2026 10:22:58 | Sponsorship: No |
-| 37 (Possible) | [Jr. Electrical Engineer](https://jobright.ai/jobs/info/6ae4c79fc3139b475b5b5b34) | INFICON | East Syracuse, NY; Syracuse, NY | 11/27/2026 11:36:27 | Sponsorship: Not Sure |
-| 75 (Strong) | [Hardware Verification Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e4546c5edde42731bd0) | Teradyne | Agoura Hills, CA | 11/18/2026 08:00:00 | Sponsorship: Past Sponsorship |
