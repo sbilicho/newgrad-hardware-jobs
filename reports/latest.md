@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-06 02:45:48Z UTC
+Updated: 2026-12-06 10:59:51Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 52 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6abedce14ac55253f5d633ec) | Eaton | Youngsville, NC; Raleigh, NC | 12/06/2026 01:16:23 | Sponsorship: Not Sure |
 | 46 (Possible) | [Combination Product Test Engineer](https://jobright.ai/jobs/info/6b13406827e95e21ac718836) | BD | Branchburg, NJ | 12/05/2026 10:11:01 | Sponsorship: Not Sure |
 | 50 (Good) | [Associate, Electrical Engineer](https://jobright.ai/jobs/info/6b14582db9ba3f5e952ff06d) | L3Harris Technologies | Clifton, NJ | 12/05/2026 10:30:05 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer - Cranberry, PA](https://jobright.ai/jobs/info/6b145b467a738ffbabad5e31) | Eaton | Cranberry Township, PA; Rock Hill, SC | 12/05/2026 10:43:18 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-06 02:45:48Z UTC
 | 51 (Good) | [Reliability Engineer I](https://jobright.ai/jobs/info/6aed08733a3fa7f03ea8b707) | GAF | Gainesville, TX | 11/27/2026 10:22:58 | Sponsorship: No |
 | 37 (Possible) | [Jr. Electrical Engineer](https://jobright.ai/jobs/info/6ae4c79fc3139b475b5b5b34) | INFICON | East Syracuse, NY; Syracuse, NY | 11/27/2026 11:36:27 | Sponsorship: Not Sure |
 | 75 (Strong) | [Hardware Verification Engineer, New College Graduate, (Teradyne, Agoura Hills, CA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e4546c5edde42731bd0) | Teradyne | Agoura Hills, CA | 11/18/2026 08:00:00 | Sponsorship: Past Sponsorship |
-| 95 (Strong) | [Engineer, ASIC Physical Design (New Grad, MS/PhD)](https://jobright.ai/jobs/info/6b0941b4610246a6c09755fb) | Alpaca Research | Cambridge, MA | 11/09/2026 18:22:26 | Sponsorship: Past Sponsorship |
