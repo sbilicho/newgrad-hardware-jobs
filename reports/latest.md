@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-07 01:20:37Z UTC
+Updated: 2026-12-07 10:16:49Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b07068020135524ca729090) | Smiths Group plc | Baton Rouge, LA | 11/25/2026 15:51:58 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Controls - Electrical Engineer](https://jobright.ai/jobs/info/6b1638ec9f42096f7bd8cbe1) | Quest Global | Longmont, CO | 12/06/2026 21:58:34 | Sponsorship: No |
+| 47 (Possible) | [Associate Test Engineer Lvl 1-CW](https://jobright.ai/jobs/info/6aedf88fcaf8e660b87d8f96) | ZEISS Group | Dublin, CA | 12/06/2026 23:40:41 | Sponsorship: Not Sure |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b15f7b56bbb371406ba76fe) | Vertical Design Services | Reno, NV | 12/06/2026 22:02:42 | Sponsorship: Past Sponsorship |
 | 80 (Strong) | [Design Application Engineer (2027 New College Grad)](https://jobright.ai/jobs/info/6b15a2cca46132e54641acf5) | GlobalFoundries | Santa Clara, CA | 12/06/2026 23:09:55 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6aec3bedf69ea487dd5d7b85) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
@@ -101,6 +104,3 @@ Updated: 2026-12-07 01:20:37Z UTC
 | 90 (Strong) | [ASIC DFT Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6aee9f179f8e479a8bcf9e2f) | Cisco | Durham, NC | 11/28/2026 14:34:13 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Component Test Engineer, Seats](https://jobright.ai/jobs/info/6b0b7a394f5bb7ef3fe173dd) | Tesla | Fremont, CA | 11/28/2026 17:04:57 | Sponsorship: Not Sure |
 | 48 (Possible) | [Electrical Engineer – Entry Level](https://jobright.ai/jobs/info/6b0b67ae35efce80a22a31ca) | General Dynamics | Pittsfield, MA | 11/28/2026 17:53:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 95 (Strong) | [SoC Design Engineer](https://jobright.ai/jobs/info/6ab745dc39fd8792cb73dfb3) | OMNIVISION | Santa Clara, CA | 11/28/2026 11:49:34 | Sponsorship: Not Sure |
-| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6a562b3010c4d945d8647dfb) | Advanced Electric Systems | Birmingham, AL | 11/28/2026 12:16:42 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b079d261c953ffe4a37dbed) | John Crane | Baton Rouge, LA | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
