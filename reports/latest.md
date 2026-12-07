@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-06 19:16:04Z UTC
+Updated: 2026-12-07 01:20:37Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b15f7b56bbb371406ba76fe) | Vertical Design Services | Reno, NV | 12/06/2026 22:02:42 | Sponsorship: Past Sponsorship |
+| 80 (Strong) | [Design Application Engineer (2027 New College Grad)](https://jobright.ai/jobs/info/6b15a2cca46132e54641acf5) | GlobalFoundries | Santa Clara, CA | 12/06/2026 23:09:55 | Sponsorship: Past Sponsorship |
+| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6aec3bedf69ea487dd5d7b85) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
+| 50 (Good) | [Test Engineer Job Details \| Leonardo DRS, Inc.](https://jobright.ai/jobs/info/6afd3056c9f7ca2bdfb20e89) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
+| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6af8251e42ae65e2c8f3b2bc) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
 | 45 (Possible) | [Electrical Engineer I - New Grad](https://jobright.ai/jobs/info/6afa63c8a68705504bebbacd) | Shield | San Diego, CA | 12/06/2026 11:44:37 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 52 (Good) | [Electrical Engineer I, X-BAT (New Grad)](https://jobright.ai/jobs/info/6afa63da1465de0d45f861ac) | Shield | Seattle, WA | 12/06/2026 11:04:07 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [Electrical Engineer I - New Grad (BOS)](https://jobright.ai/jobs/info/6afa63daa68705504bebbafe) | Shield | Boston, MA | 12/06/2026 11:46:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -99,8 +104,3 @@ Updated: 2026-12-06 19:16:04Z UTC
 | 95 (Strong) | [SoC Design Engineer](https://jobright.ai/jobs/info/6ab745dc39fd8792cb73dfb3) | OMNIVISION | Santa Clara, CA | 11/28/2026 11:49:34 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6a562b3010c4d945d8647dfb) | Advanced Electric Systems | Birmingham, AL | 11/28/2026 12:16:42 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b079d261c953ffe4a37dbed) | John Crane | Baton Rouge, LA | 11/25/2026 09:34:30 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Data Center Electrical Engineer, Assistant Consultant](https://jobright.ai/jobs/info/6ada7e304c3adc437cecdba1) | WSP in the U.S. | Herndon, VA | 11/28/2026 11:10:39 | Sponsorship: Not Sure |
-| 37 (Possible) | [Senior Electrical Engineer I](https://jobright.ai/jobs/info/6af699bf80054650a5e7f71c) | New York Power Authority | Astoria, OR | 11/28/2026 10:10:47 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Electrical Engineer – Radar Systems Analysis Entry Level](https://jobright.ai/jobs/info/6b0a5940dd884ad2cc58fda6) | Leidos | Huntsville, AL | 11/28/2026 04:32:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 59 (Good) | [Hardware Verification Engineer, New College Graduate, (Teradyne, North Reading, MA) Job Details \| Teradyne](https://jobright.ai/jobs/info/6b090e5d6dd5c7e7934c6b10) | Teradyne | North Reading, MA | 11/27/2026 15:12:07 | Sponsorship: Past Sponsorship |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b09d49762c6023db3022bdc) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
