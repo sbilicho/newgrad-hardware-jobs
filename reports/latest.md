@@ -1,9 +1,20 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-07 10:16:49Z UTC
+Updated: 2026-12-07 23:55:06Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16dd5ba0ce988b34cf748b) | Twenty-Six Defense | Roanoke, VA | 12/07/2026 16:22:51 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16f9a0bacfefb9f725adee) | Holden Industries, Inc. | Green Cove Springs, FL | 12/07/2026 18:33:17 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16df490e5f00f17d06836d) | TTM Technologies | Syracuse, NY | 12/07/2026 18:33:21 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Entry-Level Electrical Engineer (Power System Studies) \| Pittsburgh Area](https://jobright.ai/jobs/info/6b16fb6c0e5f00f17d069c48) | Pioneer Power Group | Wexford, PA | 12/07/2026 18:31:08 | Sponsorship: Past Sponsorship |
+| 64 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6b16cc9da0ce988b34cf6aea) | Pi Square Technologies | Michigan State | 12/07/2026 15:11:25 | Sponsorship: Past Sponsorship |
+| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b173004b9f85466568f407e) | BAE Systems, Inc. | Nashua, NH | 12/07/2026 06:00:00 | Sponsorship: Past Sponsorship |
+| 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16eeefe00bdd2555939a4c) | Haag, a Salas O'Brien Company | Schenectady, NY | 12/07/2026 17:37:51 | Sponsorship: Past Sponsorship |
+| 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b170603de7588c096caef14) | BAE Systems | Nashua, NH | 12/07/2026 19:16:19 | Sponsorship: Past Sponsorship |
+| 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16f0c6a0ce988b34cf83fb) | Salas O'Brien | Rochester, NY | 12/07/2026 22:14:31 | Sponsorship: Past Sponsorship |
+| 51 (Good) | [ESE Reliability Engineer](https://jobright.ai/jobs/info/6b1734cb846376c5e53c9742) | Ford Pro | Dearborn, MI | 12/07/2026 14:35:55 | Sponsorship: No |
+| 51 (Good) | [ESE Reliability Engineer](https://jobright.ai/jobs/info/6b173a97de7588c096cb141a) | Ford Motor Company | Dearborn, MI | 12/07/2026 15:00:39 | Sponsorship: No |
 | 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b07068020135524ca729090) | Smiths Group plc | Baton Rouge, LA | 11/25/2026 15:51:58 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Controls - Electrical Engineer](https://jobright.ai/jobs/info/6b1638ec9f42096f7bd8cbe1) | Quest Global | Longmont, CO | 12/06/2026 21:58:34 | Sponsorship: No |
 | 47 (Possible) | [Associate Test Engineer Lvl 1-CW](https://jobright.ai/jobs/info/6aedf88fcaf8e660b87d8f96) | ZEISS Group | Dublin, CA | 12/06/2026 23:40:41 | Sponsorship: Not Sure |
@@ -93,14 +104,3 @@ Updated: 2026-12-07 10:16:49Z UTC
 | 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de0fec5b0bc482623f8ac) | Garver | Rogers, AR | 11/30/2026 20:47:58 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0b576335efce80a22a2f3e) | Twenty-Six Defense | Roanoke, VA | 11/30/2026 11:15:08 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de122f91499900ee5a6da) | Garver | Tampa, FL | 11/30/2026 20:48:34 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Digital Electronics Engineer I - Onsite](https://jobright.ai/jobs/info/6b0de111f91499900ee5a6ce) | RTX | Tewksbury, MA | 11/30/2026 23:14:45 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I - Relocate to Warroad, MN - Located in Warroad, MN](https://jobright.ai/jobs/info/6b0e549500902d857e8afc32) | Marvin | Warroad, MN | 12/01/2026 05:01:09 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de0e0f91499900ee5a6ab) | Garver | Fayetteville, AR | 11/30/2026 20:47:28 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0de1642899ca384738b2fc) | Garver | Tulsa, OK | 11/30/2026 20:49:40 | Sponsorship: Past Sponsorship |
-| 59 (Good) | [Circuit Design Engineer Asc-Early Career](https://jobright.ai/jobs/info/6b0d3690a9b4e3977418db58) | Lockheed Martin | Littleton, CO | 11/30/2026 16:01:19 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b0e045df91499900ee5bb73) | Boeing | El Segundo, CA | 11/30/2026 00:00:00 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
-| 64 (Good) | [New College Grad - Product Applications Engineer](https://jobright.ai/jobs/info/6b0cd20dde8d0a95e27db1b6) | Micron Technology | Boise, ID | 11/29/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 50 (Good) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6af808b434e2d29dcb752d2b) | General Dynamics Mission Systems | Taunton, MA | 11/29/2026 05:14:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 90 (Strong) | [ASIC DFT Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6aee9f179f8e479a8bcf9e2f) | Cisco | Durham, NC | 11/28/2026 14:34:13 | Sponsorship: Past Sponsorship |
-| 51 (Good) | [Component Test Engineer, Seats](https://jobright.ai/jobs/info/6b0b7a394f5bb7ef3fe173dd) | Tesla | Fremont, CA | 11/28/2026 17:04:57 | Sponsorship: Not Sure |
-| 48 (Possible) | [Electrical Engineer – Entry Level](https://jobright.ai/jobs/info/6b0b67ae35efce80a22a31ca) | General Dynamics | Pittsfield, MA | 11/28/2026 17:53:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
