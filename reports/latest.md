@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-09 06:43:18Z UTC
+Updated: 2026-12-09 21:48:06Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 66 (Good) | [Packaging Research and Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Packaging-Research-and-Development-Engineer_JR0289938) | Intel | US, Arizona, Phoenix | 12/09/2026 00:00:00 |  |
+| 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/59fe4991-f584-4f16-8933-bc904b32c362) | MatX | Remote | 12/09/2026 19:48:09 |  |
+| 86 (Strong) | [Design Verification Engineer - Top Level](https://jobs.ashbyhq.com/matx/22800300-6aa8-4ff8-8d35-a884433d8a42) | MatX | Mountain View | 12/09/2026 19:31:38 |  |
+| 86 (Strong) | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/10b3e231-d535-44af-8f43-9447ce5508c2) | MatX | Remote | 12/09/2026 19:27:03 |  |
+| 86 (Strong) | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/8604baea-2860-4c66-ac14-5c26ff100531) | MatX | Mountain View | 12/09/2026 19:26:24 |  |
+| 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/297cbe93-83e1-47f6-8f5b-f14d118bf07b) | MatX | Mountain View | 12/09/2026 19:47:53 |  |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b188cf96e492f1d10aaa9ea) | Confidential Employer | Salt Lake City, UT | 12/08/2026 23:04:25 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Staff Electrical Engineer i](https://jobright.ai/jobs/info/6b188cf7125a56f8b6ca46d6) | Soho Square Solutions | San Diego, CA | 12/08/2026 23:04:23 | Sponsorship: Past Sponsorship |
 | 53 (Good) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b18a0b49ba6f7c1231d6ff5) | Amca | El Segundo, CA | 12/09/2026 00:28:36 | Sponsorship: Past Sponsorship |
@@ -98,9 +104,3 @@ Updated: 2026-12-09 06:43:18Z UTC
 | 48 (Possible) | [Electrical Engineer I- III (eGSE)](https://jobright.ai/jobs/info/6a484d7af9cbb100d1ab25a9) | True Anomaly | Long Beach, CA | 12/02/2026 17:30:13 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Associate Electrical Engineer I - Communications](https://jobright.ai/jobs/info/6b1062c10e58d1ef57a4243c) | OTTO Engineering, Inc. | Carpentersville, IL | 12/02/2026 19:51:42 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Entry-Level Industrial Electrical Engineer - Manufacturing](https://jobright.ai/jobs/info/6b1072cb0e58d1ef57a42e3b) | AreOnePath | Upper Hanover, PA | 12/02/2026 19:34:35 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b1072a16aaa284d4e202442) | AreOnePath | Warroad, MN | 12/02/2026 19:33:53 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer 1 (Entry Level) - Energy & Industrial](https://jobright.ai/jobs/info/6b10e1173cc7346fb0b2a53d) | Sargent & Lundy | Chicago, IL | 12/03/2026 03:25:11 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Entry Level Validation Engineer](https://jobright.ai/jobs/info/6b105fbd9889c880105197d8) | Process Alliance | Indianapolis, IN | 12/02/2026 18:13:17 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Entry-Level Software Test Engineer](https://jobright.ai/jobs/info/6b108f2da32d5866a7ba7fe2) | Boeing | Hazelwood, MO | 12/02/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 68 (Good) | [Electronics Engineer I](https://jobright.ai/jobs/info/6b112f86a82eed946e877545) | Micro Control Company | Arden Hills, MN | 12/03/2026 00:59:50 | Sponsorship: Not Sure |
-| 52 (Good) | [Applications Engineer I - Electrical](https://jobright.ai/jobs/info/6b1131867b95ec2d6bf97ceb) | Sumitomo Drive Technologies USA | Chesapeake, VA | 12/03/2026 01:08:22 | Sponsorship: Past Sponsorship |

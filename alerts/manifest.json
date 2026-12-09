@@ -1,7 +1,7 @@
 {
   "Version": 1,
-  "UpdatedUtc": "2026-12-09T06:43:18.7932342Z",
-  "LatestSequence": 2967,
+  "UpdatedUtc": "2026-12-09T21:48:06.5755131Z",
+  "LatestSequence": 2973,
   "Months": [
     {
       "File": "2026-08.jsonl",
@@ -30,8 +30,8 @@
     {
       "File": "2026-12.jsonl",
       "Minimum": 2840,
-      "Maximum": 2967,
-      "RecordCount": 128
+      "Maximum": 2973,
+      "RecordCount": 134
     }
   ]
 }
