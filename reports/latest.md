@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-08 21:59:46Z UTC
+Updated: 2026-12-09 06:43:18Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b188cf96e492f1d10aaa9ea) | Confidential Employer | Salt Lake City, UT | 12/08/2026 23:04:25 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Staff Electrical Engineer i](https://jobright.ai/jobs/info/6b188cf7125a56f8b6ca46d6) | Soho Square Solutions | San Diego, CA | 12/08/2026 23:04:23 | Sponsorship: Past Sponsorship |
+| 53 (Good) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b18a0b49ba6f7c1231d6ff5) | Amca | El Segundo, CA | 12/09/2026 00:28:36 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer - Facilities (Entry Level)](https://jobright.ai/jobs/info/6b189223cba916cb1a638acd) | General Dynamics Electric Boat | Groton, CT | 12/08/2026 23:27:20 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer-Entry-Level](https://jobright.ai/jobs/info/6b18825ea54f2b9c74e68161) | Abonmarche | Kalamazoo, MI | 12/09/2026 00:07:25 | Sponsorship: Past Sponsorship |
+| 54 (Good) | [Battery Test Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1897f69ba6f7c1231d6b3e) | Teledyne Technologies Incorporated | Sparks, MD | 12/09/2026 00:47:41 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 47 (Possible) | [Associate System Integration and Test Engineer 1](https://jobright.ai/jobs/info/6b18874e9ba6f7c1231d61fc) | PACCAR | Mount Vernon, WA | 12/08/2026 20:33:07 | Sponsorship: No |
 | 90 (Strong) | [Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930) | Intel | US, California, Santa Clara | 12/08/2026 00:00:00 |  |
 | 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b1852eacba916cb1a636240) | Xcel Energy | Monticello, MN | 12/08/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 35 (Possible) | [Digitial Design Engineer](https://jobright.ai/jobs/info/6b1866b0125a56f8b6ca2d2b) | Renesas Electronics | Austin, TX | 12/08/2026 20:28:46 | Sponsorship: Past Sponsorship |
@@ -97,10 +104,3 @@ Updated: 2026-12-08 21:59:46Z UTC
 | 42 (Possible) | [Entry-Level Software Test Engineer](https://jobright.ai/jobs/info/6b108f2da32d5866a7ba7fe2) | Boeing | Hazelwood, MO | 12/02/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 68 (Good) | [Electronics Engineer I](https://jobright.ai/jobs/info/6b112f86a82eed946e877545) | Micro Control Company | Arden Hills, MN | 12/03/2026 00:59:50 | Sponsorship: Not Sure |
 | 52 (Good) | [Applications Engineer I - Electrical](https://jobright.ai/jobs/info/6b1131867b95ec2d6bf97ceb) | Sumitomo Drive Technologies USA | Chesapeake, VA | 12/03/2026 01:08:22 | Sponsorship: Past Sponsorship |
-| 78 (Strong) | [Serdes Failure Analysis Engineer (NCG)](https://job-boards.greenhouse.io/asteralabs/jobs/4695147005) | Astera Labs | San Jose, California, United States; California | 12/01/2026 21:36:51 | Full-time status is inferred from the first-party posting |
-| 48 (Possible) | [Electrical Engineer Entry Level - Pittsfield, MA](https://jobright.ai/jobs/info/6b0ec336bfbd3c7230fb3602) | Eaton | Pittsfield, MA | 12/01/2026 12:53:10 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 48 (Possible) | [Electrical Engineer Entry Level - Pittsfield, MA](https://jobright.ai/jobs/info/6b0ed40d9494bbeafd9adb6a) | Military Spouse Jobs | Pittsfield, MA | 12/01/2026 14:05:01 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry level Electrical Engineer](https://jobright.ai/jobs/info/6b0eecd69494bbeafd9ae811) | Sunrise Systems, Inc. | San Ramon, CA | 12/01/2026 15:50:46 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b0e2b29c5b0bc482624194b) | D&B Engineers and Architects | New York City metropolitan area | 12/01/2026 19:16:18 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer- Entry Level](https://jobright.ai/jobs/info/6b0f35c631395938f8c3f16c) | Mindlance | Juno Beach, FL | 12/01/2026 21:01:58 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Electrical Engineer – Radar Systems Analysis Entry Level](https://jobright.ai/jobs/info/6b0f7c1d30338aab090ab703) | Leidos | Huntsville, AL | 12/02/2026 02:02:05 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
