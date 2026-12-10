@@ -1,9 +1,18 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-09 21:48:06Z UTC
+Updated: 2026-12-10 10:02:07Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Entry Level Computer & Electrical Engineer Software](https://jobright.ai/jobs/info/6b1a2eb518e1c1bd2ce4bfc5) | Naval Nuclear Laboratory (FMP) | West Mifflin, PA | 12/10/2026 00:56:07 | Sponsorship: Past Sponsorship |
+| 57 (Good) | [Electrical Engineer I - ASIC/FPGA (Onsite)](https://jobright.ai/jobs/info/6b1a325db93830dd549360be) | RTX | Cedar Rapids, IA | 12/10/2026 05:15:36 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 85 (Strong) | [ASIC Verification Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b1a4e363f510bd6ac4e907b) | NVIDIA | Santa Clara, CA | 12/10/2026 06:55:04 | Sponsorship: Past Sponsorship |
+| 55 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1a7163e958dcd034883b1e) | Leonardo DRS | Dallas, TX | 12/10/2026 09:31:15 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 68 (Good) | [Entry Level Product/Test Engineer](https://jobright.ai/jobs/info/6b1a0a5235e133e07b9c0471) | NXP Semiconductors | Austin, TX | 12/10/2026 02:11:30 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [Senior Validation and Characterization Engineer - Entry Level / New College Graduate](https://jobright.ai/jobs/info/6b1a251b63a63eb5748ec958) | Cirrus Logic | Austin, TX | 12/09/2026 20:32:03 | Sponsorship: Past Sponsorship |
+| 58 (Good) | [Flight Test Engineer](https://jobright.ai/jobs/info/6a9875f5def18223c854f93f) | Mach Industries | Huntington Beach, CA | 12/09/2026 22:41:41 | Sponsorship: Not Sure |
+| 60 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b07b9068a74e86f75222464) | Keytronic | Spokane Valley, WA | 12/09/2026 22:43:30 | Sponsorship: Past Sponsorship |
+| 84 (Strong) | [Junior ASIC Design Verification Engineer, Amazon Leo](https://jobright.ai/jobs/info/6b1a204e4d6c2f815f48ab84) | Amazon | San Diego, CA | 12/10/2026 00:09:39 | Sponsorship: Past Sponsorship |
 | 66 (Good) | [Packaging Research and Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Packaging-Research-and-Development-Engineer_JR0289938) | Intel | US, Arizona, Phoenix | 12/09/2026 00:00:00 |  |
 | 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/59fe4991-f584-4f16-8933-bc904b32c362) | MatX | Remote | 12/09/2026 19:48:09 |  |
 | 86 (Strong) | [Design Verification Engineer - Top Level](https://jobs.ashbyhq.com/matx/22800300-6aa8-4ff8-8d35-a884433d8a42) | MatX | Mountain View | 12/09/2026 19:31:38 |  |
@@ -95,12 +104,3 @@ Updated: 2026-12-09 21:48:06Z UTC
 | 50 (Good) | [Entry Level QA/Test Engineer-Poughkeepsie-NY](https://jobright.ai/jobs/info/6b12323fd9699dd7c0d9274d) | Hakkōda, an IBM Company | Poughkeepsie, NY | 12/03/2026 19:22:44 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Vision Systems - Test Engineer I](https://jobright.ai/jobs/info/6b120d1816fb26a9adf2f111) | RTX | Goleta, CA | 12/03/2026 21:04:11 | Security clearance language is present; Sponsorship: No |
 | 47 (Possible) | [2027 Associate Engineer Electrical / Engineer Electrical  - Vandenberg AFB CA](https://jobright.ai/jobs/info/6b10c7e9a82eed946e875e18) | Northrop Grumman | Vandenberg Space Force Base, CA | 12/03/2026 21:27:55 | Security clearance language is present; Sponsorship: No |
-| 31 (Possible) | [Applied AI Engineer, Hardware Infrastructure - New College Grad 2027](https://jobright.ai/jobs/info/6b11e90cd9699dd7c0d900ea) | NVIDIA | Santa Clara, CA | 12/04/2026 06:36:01 | Sponsorship: Past Sponsorship |
-| 82 (Strong) | [Design Verification Engineer (Silicon Engineering)](https://jobright.ai/jobs/info/6b11e66ecb4e76ecee63c0af) | SpaceX | Austin, TX | 12/03/2026 22:46:20 | Sponsorship: Past Sponsorship |
-| 82 (Strong) | [Entry Level Analog Circuit Design Engineer 2027 -Rochester, MN](https://jobright.ai/jobs/info/6b1200f3ceef8eadd2d724b8) | IBM | Rochester, MN | 12/03/2026 23:53:23 | Sponsorship: Past Sponsorship |
-| 33 (Possible) | [C++ Software Engineer, Chip Design Tools - New College Grad 2027](https://jobright.ai/jobs/info/6b11e824cb4e76ecee63c25f) | NVIDIA | Santa Clara, CA | 12/04/2026 06:35:56 | Sponsorship: Past Sponsorship |
-| 78 (Strong) | [Circuit Design Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Circuit-Design-Engineer_JR0289627) | Intel | US, Oregon, Hillsboro; US, Texas, Austin; US, Arizona, Phoenix | 12/02/2026 00:00:00 |  |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b0ef0d9b92357529f91f2ea) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
-| 48 (Possible) | [Electrical Engineer I- III (eGSE)](https://jobright.ai/jobs/info/6a484d7af9cbb100d1ab25a9) | True Anomaly | Long Beach, CA | 12/02/2026 17:30:13 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Associate Electrical Engineer I - Communications](https://jobright.ai/jobs/info/6b1062c10e58d1ef57a4243c) | OTTO Engineering, Inc. | Carpentersville, IL | 12/02/2026 19:51:42 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry-Level Industrial Electrical Engineer - Manufacturing](https://jobright.ai/jobs/info/6b1072cb0e58d1ef57a42e3b) | AreOnePath | Upper Hanover, PA | 12/02/2026 19:34:35 | Sponsorship: Past Sponsorship |
