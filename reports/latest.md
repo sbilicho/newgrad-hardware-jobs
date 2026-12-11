@@ -1,9 +1,20 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-11 03:22:28Z UTC
+Updated: 2026-12-11 19:59:27Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b1c3e1675a7562d0085c077) | Tetra Tech | Englewood, CO | 12/11/2026 18:16:54 | Sponsorship: Past Sponsorship |
+| 51 (Good) | [Analog & Power Electronics Engineer I](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) | RTX | Tucson, AZ | 12/11/2026 16:03:29 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 69 (Good) | [LRASM - Electrical Engineer- Level 2 - Orlando, FL](https://jobright.ai/jobs/info/6b1b0687b24cbc6d6832bb65) | Lockheed Martin | Orlando, FL | 12/11/2026 16:02:03 | Sponsorship: Past Sponsorship |
+| 50 (Good) | [Senior Engineer I, Electronics Hardware Design](https://jobright.ai/jobs/info/6b1c1d2a90b92e4d0cd55cef) | Schneider Electric | Lake Forest, CA | 12/11/2026 18:03:26 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Component Electrical Engineer I (Hybrid)](https://jobright.ai/jobs/info/6b16e2ac9f42096f7bd8ff6f) | RTX | McKinney, TX | 12/11/2026 16:41:28 | Sponsorship: Past Sponsorship |
+| 71 (Strong) | [Associate Mixed Signal Design Engineer](https://jobright.ai/jobs/info/6b1b5abb5eb9f35750a9b1ba) | Analog Devices | Wilmington, MA | 12/11/2026 17:55:57 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b1c0311f37a0e9d31bf5871) | Naval Nuclear Laboratory (FMP) | Schenectady, NY | 12/11/2026 12:04:26 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b1c1ec25ce7b69084d9c3ed) | US Tech Solutions | Tucson, AZ | 12/11/2026 16:03:14 | Sponsorship: Past Sponsorship |
+| 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b1c3e1df37a0e9d31bf6923) | Tetra Tech | Englewood, CO | 12/11/2026 18:17:01 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Entry Level Electrical Design Engineer (UIUC Spring 2027)](https://jobright.ai/jobs/info/6b1c40b75ce7b69084d9d06a) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:28:07 | Sponsorship: No |
+| 45 (Possible) | [Entry Level Electrical Design Engineer (WashU Spring 2027)](https://jobright.ai/jobs/info/6b1c434e4818b9566e319467) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:39:10 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ae8f6e958dcd034885aeb) | Honeywell Aerospace | Torrance, CA | 12/10/2026 22:03:00 | Sponsorship: Past Sponsorship |
 | 94 (Strong) | [Digital IC Design Engineer - Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) | Marvell | Westborough, MA | 12/10/2026 00:00:00 |  |
 | 51 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1afba3e958dcd034886685) | Cummins Inc. | Columbus, IN | 12/10/2026 19:21:07 | Sponsorship: Past Sponsorship |
@@ -93,14 +104,3 @@ Updated: 2026-12-11 03:22:28Z UTC
 | 42 (Possible) | [GE Vernova Nuclear - Mechanical Design Engineer, Reactor Hardware Design](https://jobright.ai/jobs/info/6ab3f26755e9168cf5ea358e) | GE Vernova | Wilmington, NC | 12/05/2026 04:14:55 | Sponsorship: No |
 | 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b13370127e95e21ac71822e) | ASML | Boise, ID | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
 | 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b133704593d8542eff55621) | ASML | Manassas, VA | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
-| 50 (Good) | [Electrical Engineer I - Production Hardware](https://jobright.ai/jobs/info/6b1325c2593d8542eff54b75) | RTX | Tucson, AZ | 12/04/2026 23:04:45 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b1355b077e3753873e1dda3) | Coastal Elite Pro | Warroad, MN | 12/05/2026 00:07:12 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b130ce07a4d7d5d6e91bf16) | Abbott | Plano, TX | 12/04/2026 23:45:21 | Sponsorship: Past Sponsorship |
-| 82 (Strong) | [Design Verification Engineer (Irvine)](https://jobright.ai/jobs/info/6b12fa3827e95e21ac7159b5) | SpaceX | Irvine, CA | 12/04/2026 22:42:47 | Sponsorship: Past Sponsorship |
-| 30 (Possible) | [May 2027 New Graduate Engineer, Software](https://jobright.ai/jobs/info/6aa3b3aa5c11cce360365c00) | Mach Industries | San Francisco, CA | 12/04/2026 18:56:42 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b12fb9364a918e3999f706f) | Bechtel Plant Machinery, Inc. (BPMI) | Monroeville, PA | 12/04/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b131e878871bada0e27fae5) | GE Aerospace | Evendale, OH | 12/04/2026 22:07:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 65 (Good) | [Engineering - Hardware Design Engineer 1](https://jobright.ai/jobs/info/6b133fc77a4d7d5d6e91dfad) | Mindlance | Santa Clara, CA | 12/04/2026 22:33:43 | Sponsorship: Past Sponsorship |
-| 88 (Strong) | [ASIC Design Verification Engineer I (Full Time) - United States](https://jobright.ai/jobs/info/6b132c967a4d7d5d6e91d47a) | Cisco | Carlsbad, CA | 12/04/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 55 (Good) | [Serdes Failure Analysis Engineer (NCG)](https://jobright.ai/jobs/info/6a527bcc9fbdab22fe13bc2b) | Astera Labs | San Jose, CA | 12/04/2026 12:07:48 | Sponsorship: Not Sure |
-| 30 (Possible) | [R&D Software Engineer](https://jobright.ai/jobs/info/6b11e46f085aa0770a93048a) | Keysight Technologies | Calabasas, CA | 12/04/2026 09:02:33 | Sponsorship: Past Sponsorship |
