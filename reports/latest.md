@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-11 19:59:27Z UTC
+Updated: 2026-12-12 10:31:33Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 30 (Possible) | [Silicon Packaging Design Engineer](https://jobright.ai/jobs/info/6b1c6a8c90b92e4d0cd57609) | Intel | Santa Clara, CA | 12/11/2026 22:20:22 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1c6124f37a0e9d31bf7475) | Nomad Global Communication Solutions | Libby, MT | 12/12/2026 00:07:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaefca2a1f46a5946379) | Molex | Fremont, CA | 12/11/2026 22:00:00 | Sponsorship: No |
+| 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaf590b92e4d0cd58e78) | Molex | San Francisco, CA | 12/11/2026 22:00:00 | Sponsorship: No |
 | 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b1c3e1675a7562d0085c077) | Tetra Tech | Englewood, CO | 12/11/2026 18:16:54 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Analog & Power Electronics Engineer I](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) | RTX | Tucson, AZ | 12/11/2026 16:03:29 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 69 (Good) | [LRASM - Electrical Engineer- Level 2 - Orlando, FL](https://jobright.ai/jobs/info/6b1b0687b24cbc6d6832bb65) | Lockheed Martin | Orlando, FL | 12/11/2026 16:02:03 | Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-11 19:59:27Z UTC
 | 37 (Possible) | [Electrical Engineer I, Cement Plant Job Details \| Amrize](https://jobright.ai/jobs/info/6b0630a0460ce5352ae3efa1) | Amrize | Ravena, NY | 12/05/2026 11:26:26 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Power Electronics - Electrical Engineer I](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) | Shield | Seattle, WA | 12/05/2026 10:53:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 61 (Good) | [New College Grad - ENGINEER, SIG ELECTRICAL DESIGN](https://jobright.ai/jobs/info/6b134e5a19a2251d9057ca4c) | Micron Technology | Boise, ID | 12/05/2026 12:50:41 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [GE Vernova- Controls Engineer-](https://jobright.ai/jobs/info/6a7a1a8867a1ad0bc53d1948) | GE Vernova | Schenectady, NY | 12/05/2026 04:12:03 | Sponsorship: No |
-| 42 (Possible) | [GE Vernova Nuclear - Mechanical Design Engineer, Reactor Hardware Design](https://jobright.ai/jobs/info/6ab3f26755e9168cf5ea358e) | GE Vernova | Wilmington, NC | 12/05/2026 04:14:55 | Sponsorship: No |
-| 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b13370127e95e21ac71822e) | ASML | Boise, ID | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
-| 55 (Good) | [Field Applications Engineer](https://jobright.ai/jobs/info/6b133704593d8542eff55621) | ASML | Manassas, VA | 12/04/2026 16:56:40 | Sponsorship: Not Sure |
