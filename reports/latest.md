@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-12 10:31:33Z UTC
+Updated: 2026-12-13 02:18:38Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Electrical Engineer I, II, III or Principal](https://jobright.ai/jobs/info/6ac7f429fcdafb60c6a46c5b) | PPL | Louisville, KY | 12/12/2026 10:27:02 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
 | 30 (Possible) | [Silicon Packaging Design Engineer](https://jobright.ai/jobs/info/6b1c6a8c90b92e4d0cd57609) | Intel | Santa Clara, CA | 12/11/2026 22:20:22 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1c6124f37a0e9d31bf7475) | Nomad Global Communication Solutions | Libby, MT | 12/12/2026 00:07:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaefca2a1f46a5946379) | Molex | Fremont, CA | 12/11/2026 22:00:00 | Sponsorship: No |
@@ -102,5 +104,3 @@ Updated: 2026-12-12 10:31:33Z UTC
 | 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b145847b9ba3f5e952ff07a) | AreOnePath | Warroad, MN | 12/05/2026 18:30:31 | Sponsorship: Past Sponsorship |
 | 71 (Strong) | [New College Grad - CAD Engineer](https://jobright.ai/jobs/info/6b1316a3593d8542eff53fb6) | Micron Technology | Richardson, TX | 12/05/2026 12:44:43 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer I, Cement Plant Job Details \| Amrize](https://jobright.ai/jobs/info/6b0630a0460ce5352ae3efa1) | Amrize | Ravena, NY | 12/05/2026 11:26:26 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Power Electronics - Electrical Engineer I](https://jobright.ai/jobs/info/6afa63cd5c0a9086f3616854) | Shield | Seattle, WA | 12/05/2026 10:53:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 61 (Good) | [New College Grad - ENGINEER, SIG ELECTRICAL DESIGN](https://jobright.ai/jobs/info/6b134e5a19a2251d9057ca4c) | Micron Technology | Boise, ID | 12/05/2026 12:50:41 | Sponsorship: Past Sponsorship |
