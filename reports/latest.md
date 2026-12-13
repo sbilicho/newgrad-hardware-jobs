@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-13 02:18:38Z UTC
+Updated: 2026-12-13 16:16:10Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer level 1/2](https://jobright.ai/jobs/info/6b1c26ad49b4975ff6bdd5ad) | Northrop Grumman | Rocket Center, WV | 12/13/2026 05:46:22 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I, II, III or Principal](https://jobright.ai/jobs/info/6ac7f429fcdafb60c6a46c5b) | PPL | Louisville, KY | 12/12/2026 10:27:02 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
 | 30 (Possible) | [Silicon Packaging Design Engineer](https://jobright.ai/jobs/info/6b1c6a8c90b92e4d0cd57609) | Intel | Santa Clara, CA | 12/11/2026 22:20:22 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-13 02:18:38Z UTC
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b09ede762c6023db30230ed) | SmithGroup | Pittsburgh, PA | 12/05/2026 15:00:47 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b145847b9ba3f5e952ff07a) | AreOnePath | Warroad, MN | 12/05/2026 18:30:31 | Sponsorship: Past Sponsorship |
 | 71 (Strong) | [New College Grad - CAD Engineer](https://jobright.ai/jobs/info/6b1316a3593d8542eff53fb6) | Micron Technology | Richardson, TX | 12/05/2026 12:44:43 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I, Cement Plant Job Details \| Amrize](https://jobright.ai/jobs/info/6b0630a0460ce5352ae3efa1) | Amrize | Ravena, NY | 12/05/2026 11:26:26 | Sponsorship: Past Sponsorship |
