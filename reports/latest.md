@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-13 16:16:10Z UTC
+Updated: 2026-12-14 06:34:07Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 50 (Good) | [Propulsion Test Engineer I](https://jobright.ai/jobs/info/6a9d396c75edfa11b470f193) | Relativity Space | John C. Stennis Space Center, MS | 12/13/2026 13:06:09 | Sponsorship: Not Sure |
+| 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b1ee6d82e69ff207dfbefd4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/13/2026 16:04:59 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Power/Electrical Engineer (EIT - Wichita, KS)](https://jobright.ai/jobs/info/6b1f4ba6be37db81c2bcbe85) | Guidant Power | United States | 12/13/2026 17:51:34 | Sponsorship: Not Sure |
+| 58 (Good) | [Hardware Verification Engineer (Defense & Aerospace, North Reading, MA)](https://jobright.ai/jobs/info/6af822d435427cce9bb2bbc1) | Teradyne | North Reading, MA | 12/13/2026 17:42:09 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer level 1/2](https://jobright.ai/jobs/info/6b1c26ad49b4975ff6bdd5ad) | Northrop Grumman | Rocket Center, WV | 12/13/2026 05:46:22 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I, II, III or Principal](https://jobright.ai/jobs/info/6ac7f429fcdafb60c6a46c5b) | PPL | Louisville, KY | 12/12/2026 10:27:02 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
@@ -100,7 +104,3 @@ Updated: 2026-12-13 16:16:10Z UTC
 | 52 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6abedce14ac55253f5d633ec) | Eaton | Youngsville, NC; Raleigh, NC | 12/06/2026 01:16:23 | Sponsorship: Not Sure |
 | 46 (Possible) | [Combination Product Test Engineer](https://jobright.ai/jobs/info/6b13406827e95e21ac718836) | BD | Branchburg, NJ | 12/05/2026 10:11:01 | Sponsorship: Not Sure |
 | 50 (Good) | [Associate, Electrical Engineer](https://jobright.ai/jobs/info/6b14582db9ba3f5e952ff06d) | L3Harris Technologies | Clifton, NJ | 12/05/2026 10:30:05 | Sponsorship: Not Sure |
-| 37 (Possible) | [Electrical Engineer - Cranberry, PA](https://jobright.ai/jobs/info/6b145b467a738ffbabad5e31) | Eaton | Cranberry Township, PA; Rock Hill, SC | 12/05/2026 10:43:18 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b09ede762c6023db30230ed) | SmithGroup | Pittsburgh, PA | 12/05/2026 15:00:47 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry-Level Manufacturing Electrical Engineer](https://jobright.ai/jobs/info/6b145847b9ba3f5e952ff07a) | AreOnePath | Warroad, MN | 12/05/2026 18:30:31 | Sponsorship: Past Sponsorship |
-| 71 (Strong) | [New College Grad - CAD Engineer](https://jobright.ai/jobs/info/6b1316a3593d8542eff53fb6) | Micron Technology | Richardson, TX | 12/05/2026 12:44:43 | Sponsorship: Past Sponsorship |
