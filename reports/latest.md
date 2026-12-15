@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-15 02:39:39Z UTC
+Updated: 2026-12-15 22:14:27Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b0c1f0bde8d0a95e27da2b2) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 60 (Good) | [Electrical Hardware Validation Engineer, Optimus](https://jobright.ai/jobs/info/6b21a4e3232bf49fe2e74193) | Tesla | Palo Alto, CA | 12/15/2026 12:36:51 | Sponsorship: Not Sure |
+| 54 (Good) | [Build Reliability Engineer (Starship Structures)](https://jobright.ai/jobs/info/6b21aba03313803f2057ff23) | SpaceX | Hawthorne, CA | 12/15/2026 13:05:36 | Sponsorship: Not Sure |
+| 47 (Possible) | [Entry Level Communications Systems Test Engineer - Ship Control](https://jobright.ai/jobs/info/6b217d6a1622c669628fb023) | General Dynamics Electric Boat | New London, CT | 12/15/2026 17:48:26 | Sponsorship: Past Sponsorship |
+| 42 (Possible) | [Entry Level Electrical Design Engineer](https://jobright.ai/jobs/info/6b219b457f1a1669054d1519) | INA Solution | Peachtree City, GA | 12/15/2026 19:55:49 | Sponsorship: Past Sponsorship |
+| 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b21b7b53313803f205804fd) | Boeing | Huntington Beach, CA | 12/15/2026 00:00:00 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Hardware Engineer Next-Gen Tech Accelerator Program](https://jobright.ai/jobs/info/6b215da57f1a1669054ce678) | Hewlett Packard Enterprise | Aguadilla, PR | 12/15/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Test Engineer I, Structures Test](https://jobright.ai/jobs/info/6b2084dbcc9b43b09beb5fe0) | Vast | Long Beach, CA | 12/14/2026 16:48:38 | Sponsorship: Not Sure |
 | 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b20677fa3e8a71b2c7e03c4) | Teledyne Technologies Incorporated | Woodridge, IL | 12/14/2026 16:48:44 | Sponsorship: No |
 | 46 (Possible) | [Hardware Engineer Junior](https://jobright.ai/jobs/info/6b2022f7b60c288f0739b53b) | Amentum | Vandenberg Village, CA | 12/14/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -97,10 +104,3 @@ Updated: 2026-12-15 02:39:39Z UTC
 | 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16eeefe00bdd2555939a4c) | Haag, a Salas O'Brien Company | Schenectady, NY | 12/07/2026 17:37:51 | Sponsorship: Past Sponsorship |
 | 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b170603de7588c096caef14) | BAE Systems | Nashua, NH | 12/07/2026 19:16:19 | Sponsorship: Past Sponsorship |
 | 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16f0c6a0ce988b34cf83fb) | Salas O'Brien | Rochester, NY | 12/07/2026 22:14:31 | Sponsorship: Past Sponsorship |
-| 51 (Good) | [ESE Reliability Engineer](https://jobright.ai/jobs/info/6b1734cb846376c5e53c9742) | Ford Pro | Dearborn, MI | 12/07/2026 14:35:55 | Sponsorship: No |
-| 51 (Good) | [ESE Reliability Engineer](https://jobright.ai/jobs/info/6b173a97de7588c096cb141a) | Ford Motor Company | Dearborn, MI | 12/07/2026 15:00:39 | Sponsorship: No |
-| 46 (Possible) | [Customer Reliability Engineer (Entry level)](https://jobright.ai/jobs/info/6b07068020135524ca729090) | Smiths Group plc | Baton Rouge, LA | 11/25/2026 15:51:58 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Controls - Electrical Engineer](https://jobright.ai/jobs/info/6b1638ec9f42096f7bd8cbe1) | Quest Global | Longmont, CO | 12/06/2026 21:58:34 | Sponsorship: No |
-| 47 (Possible) | [Associate Test Engineer Lvl 1-CW](https://jobright.ai/jobs/info/6aedf88fcaf8e660b87d8f96) | ZEISS Group | Dublin, CA | 12/06/2026 23:40:41 | Sponsorship: Not Sure |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b15f7b56bbb371406ba76fe) | Vertical Design Services | Reno, NV | 12/06/2026 22:02:42 | Sponsorship: Past Sponsorship |
-| 80 (Strong) | [Design Application Engineer (2027 New College Grad)](https://jobright.ai/jobs/info/6b15a2cca46132e54641acf5) | GlobalFoundries | Santa Clara, CA | 12/06/2026 23:09:55 | Sponsorship: Past Sponsorship |
