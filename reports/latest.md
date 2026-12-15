@@ -1,9 +1,20 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-14 06:34:07Z UTC
+Updated: 2026-12-15 02:39:39Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 50 (Good) | [Test Engineer I, Structures Test](https://jobright.ai/jobs/info/6b2084dbcc9b43b09beb5fe0) | Vast | Long Beach, CA | 12/14/2026 16:48:38 | Sponsorship: Not Sure |
+| 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b20677fa3e8a71b2c7e03c4) | Teledyne Technologies Incorporated | Woodridge, IL | 12/14/2026 16:48:44 | Sponsorship: No |
+| 46 (Possible) | [Hardware Engineer Junior](https://jobright.ai/jobs/info/6b2022f7b60c288f0739b53b) | Amentum | Vandenberg Village, CA | 12/14/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b2059c222255db1d5b2b33e) | Pratt Miller | New Hudson, MI | 12/14/2026 06:00:00 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b202e178c0267a494462f91) | Naval Nuclear Laboratory (FMP) | West Milton, NY | 12/14/2026 17:57:43 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b204fe5cc9b43b09beb4d43) | Brown and Caldwell | Phoenix, AZ | 12/14/2026 20:09:40 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b2071938c0267a4944646f8) | Industrial Systems, Inc. | Anchor Point, AK | 12/14/2026 22:45:39 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b205d6e8c0267a4944640a9) | Pierce Manufacturing | New Hudson, MI | 12/15/2026 00:12:57 | Sponsorship: Past Sponsorship |
+| 59 (Good) | [Product Test Engineer](https://jobright.ai/jobs/info/6b206ca8a3e8a71b2c7e05e2) | Emerge | Fort Collins, CO | 12/14/2026 22:24:40 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [Graduate Hardware Design Engineer](https://jobright.ai/jobs/info/6b1fe6500f54700d3388c94d) | TFWireless Inc | Minneapolis, MN | 12/13/2026 18:50:53 | Sponsorship: Past Sponsorship |
+| 90 (Strong) | [New College Grad - Mixed Signal Design Engineer, HBM](https://jobright.ai/jobs/info/6b20440d4ae9a950287bc707) | Micron Technology | Richardson, TX | 12/14/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Propulsion Test Engineer I](https://jobright.ai/jobs/info/6a9d396c75edfa11b470f193) | Relativity Space | John C. Stennis Space Center, MS | 12/13/2026 13:06:09 | Sponsorship: Not Sure |
 | 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b1ee6d82e69ff207dfbefd4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/13/2026 16:04:59 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Power/Electrical Engineer (EIT - Wichita, KS)](https://jobright.ai/jobs/info/6b1f4ba6be37db81c2bcbe85) | Guidant Power | United States | 12/13/2026 17:51:34 | Sponsorship: Not Sure |
@@ -93,14 +104,3 @@ Updated: 2026-12-14 06:34:07Z UTC
 | 47 (Possible) | [Associate Test Engineer Lvl 1-CW](https://jobright.ai/jobs/info/6aedf88fcaf8e660b87d8f96) | ZEISS Group | Dublin, CA | 12/06/2026 23:40:41 | Sponsorship: Not Sure |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b15f7b56bbb371406ba76fe) | Vertical Design Services | Reno, NV | 12/06/2026 22:02:42 | Sponsorship: Past Sponsorship |
 | 80 (Strong) | [Design Application Engineer (2027 New College Grad)](https://jobright.ai/jobs/info/6b15a2cca46132e54641acf5) | GlobalFoundries | Santa Clara, CA | 12/06/2026 23:09:55 | Sponsorship: Past Sponsorship |
-| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6aec3bedf69ea487dd5d7b85) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
-| 50 (Good) | [Test Engineer Job Details \| Leonardo DRS, Inc.](https://jobright.ai/jobs/info/6afd3056c9f7ca2bdfb20e89) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
-| 50 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6af8251e42ae65e2c8f3b2bc) | Leonardo DRS | Danbury, CT | 12/06/2026 15:31:14 | Sponsorship: No |
-| 45 (Possible) | [Electrical Engineer I - New Grad](https://jobright.ai/jobs/info/6afa63c8a68705504bebbacd) | Shield | San Diego, CA | 12/06/2026 11:44:37 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 52 (Good) | [Electrical Engineer I, X-BAT (New Grad)](https://jobright.ai/jobs/info/6afa63da1465de0d45f861ac) | Shield | Seattle, WA | 12/06/2026 11:04:07 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Electrical Engineer I - New Grad (BOS)](https://jobright.ai/jobs/info/6afa63daa68705504bebbafe) | Shield | Boston, MA | 12/06/2026 11:46:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Design Evaluation Engineer - Summer 2027](https://jobright.ai/jobs/info/6b05f6ad460ce5352ae3d04f) | Analog Devices | San Jose, CA | 12/05/2026 18:07:27 | Sponsorship: Past Sponsorship |
-| 48 (Possible) | [RF Engineer](https://jobright.ai/jobs/info/6ac01b8dd9621c5b283965fa) | York Space Systems | Greenwood Village, CO | 12/06/2026 08:28:14 | Sponsorship: No |
-| 52 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6abedce14ac55253f5d633ec) | Eaton | Youngsville, NC; Raleigh, NC | 12/06/2026 01:16:23 | Sponsorship: Not Sure |
-| 46 (Possible) | [Combination Product Test Engineer](https://jobright.ai/jobs/info/6b13406827e95e21ac718836) | BD | Branchburg, NJ | 12/05/2026 10:11:01 | Sponsorship: Not Sure |
-| 50 (Good) | [Associate, Electrical Engineer](https://jobright.ai/jobs/info/6b14582db9ba3f5e952ff06d) | L3Harris Technologies | Clifton, NJ | 12/05/2026 10:30:05 | Sponsorship: Not Sure |
