@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-15 22:14:27Z UTC
+Updated: 2026-12-16 09:54:26Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 39 (Possible) | [Electrical Design and Analysis Engineer (Associate or Mid-Level)](https://jobright.ai/jobs/info/6b2070c4b60c288f0739d01f) | Boeing | El Segundo, CA | 12/15/2026 17:28:43 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 43 (Possible) | [Electrical Engineer I, Marine Small Craft](https://jobright.ai/jobs/info/6b218fc97f1a1669054d0ef6) | Birdon Group | Denver, CO | 12/15/2026 19:06:49 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [RF Engineer I (Entry-Level)](https://jobright.ai/jobs/info/6b21d0ee7f1a1669054d38ed) | Inversion | Los Angeles, CA | 12/16/2026 00:43:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b21e886232bf49fe2e76970) | JSG (Johnson Service Group, Inc.) | Cypress, CA | 12/15/2026 10:04:54 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b221d5c133f06fbbf4db87a) | Twenty-Six Defense | Roanoke, VA | 12/15/2026 23:28:48 | Sponsorship: No |
+| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ac63862673928271b9e89) | Twenty-Six Defense | Roanoke, VA | 12/15/2026 23:28:48 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b0c1f0bde8d0a95e27da2b2) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 60 (Good) | [Electrical Hardware Validation Engineer, Optimus](https://jobright.ai/jobs/info/6b21a4e3232bf49fe2e74193) | Tesla | Palo Alto, CA | 12/15/2026 12:36:51 | Sponsorship: Not Sure |
 | 54 (Good) | [Build Reliability Engineer (Starship Structures)](https://jobright.ai/jobs/info/6b21aba03313803f2057ff23) | SpaceX | Hawthorne, CA | 12/15/2026 13:05:36 | Sponsorship: Not Sure |
@@ -98,9 +104,3 @@ Updated: 2026-12-15 22:14:27Z UTC
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16dd5ba0ce988b34cf748b) | Twenty-Six Defense | Roanoke, VA | 12/07/2026 16:22:51 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16f9a0bacfefb9f725adee) | Holden Industries, Inc. | Green Cove Springs, FL | 12/07/2026 18:33:17 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16df490e5f00f17d06836d) | TTM Technologies | Syracuse, NY | 12/07/2026 18:33:21 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry-Level Electrical Engineer (Power System Studies) \| Pittsburgh Area](https://jobright.ai/jobs/info/6b16fb6c0e5f00f17d069c48) | Pioneer Power Group | Wexford, PA | 12/07/2026 18:31:08 | Sponsorship: Past Sponsorship |
-| 64 (Good) | [Validation Engineer](https://jobright.ai/jobs/info/6b16cc9da0ce988b34cf6aea) | Pi Square Technologies | Michigan State | 12/07/2026 15:11:25 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b173004b9f85466568f407e) | BAE Systems, Inc. | Nashua, NH | 12/07/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16eeefe00bdd2555939a4c) | Haag, a Salas O'Brien Company | Schenectady, NY | 12/07/2026 17:37:51 | Sponsorship: Past Sponsorship |
-| 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b170603de7588c096caef14) | BAE Systems | Nashua, NH | 12/07/2026 19:16:19 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Entry-level Electrical Design Engineer](https://jobright.ai/jobs/info/6b16f0c6a0ce988b34cf83fb) | Salas O'Brien | Rochester, NY | 12/07/2026 22:14:31 | Sponsorship: Past Sponsorship |
