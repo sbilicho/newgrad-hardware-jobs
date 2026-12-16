@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-16 09:54:26Z UTC
+Updated: 2026-12-16 19:49:54Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 68 (Good) | [Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)](https://jobright.ai/jobs/info/6b22c1c0665b591caac3c190) | Teradyne | North Reading, MA | 12/16/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [R&D Engineer I](https://jobright.ai/jobs/info/6b22d45b665b591caac3cc02) | Abbott | Plymouth, MN | 12/16/2026 09:57:10 | Sponsorship: Not Sure |
 | 39 (Possible) | [Electrical Design and Analysis Engineer (Associate or Mid-Level)](https://jobright.ai/jobs/info/6b2070c4b60c288f0739d01f) | Boeing | El Segundo, CA | 12/15/2026 17:28:43 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 43 (Possible) | [Electrical Engineer I, Marine Small Craft](https://jobright.ai/jobs/info/6b218fc97f1a1669054d0ef6) | Birdon Group | Denver, CO | 12/15/2026 19:06:49 | Sponsorship: Past Sponsorship |
 | 52 (Good) | [RF Engineer I (Entry-Level)](https://jobright.ai/jobs/info/6b21d0ee7f1a1669054d38ed) | Inversion | Los Angeles, CA | 12/16/2026 00:43:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-16 09:54:26Z UTC
 | 37 (Possible) | [Electrical Engineer - Allen Bradley & PLC - (Entry Level)](https://jobright.ai/jobs/info/6b179e2cd3076a5cf9a9d1e7) | V R Della Infotech INC- V R Della group | Plainfield, IL | 12/07/2026 11:03:39 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [GNC Hardware Engineer](https://jobright.ai/jobs/info/6b17ba69f28a70c9094937b6) | Climactic | Mountain View, CA; San Jose, CA | 12/08/2026 00:06:01 | Sponsorship: Not Sure |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16dd5ba0ce988b34cf748b) | Twenty-Six Defense | Roanoke, VA | 12/07/2026 16:22:51 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16f9a0bacfefb9f725adee) | Holden Industries, Inc. | Green Cove Springs, FL | 12/07/2026 18:33:17 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b16df490e5f00f17d06836d) | TTM Technologies | Syracuse, NY | 12/07/2026 18:33:21 | Sponsorship: Past Sponsorship |
