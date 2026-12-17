@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-17 07:26:32Z UTC
+Updated: 2026-12-17 14:34:43Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b23ea6b426e3652083225f7) | SoundOff Signal | Hudsonville, MI | 12/17/2026 07:28:34 | Sponsorship: Past Sponsorship |
+| 77 (Strong) | [ASIC Engineer, Performance Architecture and Modeling (University Grad)](https://jobright.ai/jobs/info/6b10969efb61782b6f9d0ef2) | Meta | Austin, TX | 12/17/2026 11:38:41 | Sponsorship: Past Sponsorship |
+| 80 (Strong) | [Graduate ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b23ca37155d4348d2e2a0a0) | Oho Group | San Francisco Bay Area | 12/17/2026 11:40:39 | Sponsorship: Past Sponsorship |
+| 60 (Good) | [Customer Engagement Applications Engineer - SFS](https://jobright.ai/jobs/info/6b054c738bbd2d7c0a8cd034) | KLA | Austin, TX; Hillsboro, OR | 12/17/2026 04:37:03 | Sponsorship: Not Sure |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b22dc6ba6f00505d4e639d8) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b233235a6f00505d4e66e00) | Freeport-McMoRan | Chino Mine, NM; Morenci, AZ | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Engineer I Job Details \| Freeport McMoRan](https://jobright.ai/jobs/info/6b10bfd654b2ba99e32cccf6) | Freeport-McMoRan | Bayard, NM | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
@@ -100,7 +104,3 @@ Updated: 2026-12-17 07:26:32Z UTC
 | 86 (Strong) | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/8604baea-2860-4c66-ac14-5c26ff100531) | MatX | Mountain View | 12/09/2026 19:26:24 |  |
 | 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/297cbe93-83e1-47f6-8f5b-f14d118bf07b) | MatX | Mountain View | 12/09/2026 19:47:53 |  |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b188cf96e492f1d10aaa9ea) | Confidential Employer | Salt Lake City, UT | 12/08/2026 23:04:25 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Staff Electrical Engineer i](https://jobright.ai/jobs/info/6b188cf7125a56f8b6ca46d6) | Soho Square Solutions | San Diego, CA | 12/08/2026 23:04:23 | Sponsorship: Past Sponsorship |
-| 53 (Good) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b18a0b49ba6f7c1231d6ff5) | Amca | El Segundo, CA | 12/09/2026 00:28:36 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer - Facilities (Entry Level)](https://jobright.ai/jobs/info/6b189223cba916cb1a638acd) | General Dynamics Electric Boat | Groton, CT | 12/08/2026 23:27:20 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer-Entry-Level](https://jobright.ai/jobs/info/6b18825ea54f2b9c74e68161) | Abonmarche | Kalamazoo, MI | 12/09/2026 00:07:25 | Sponsorship: Past Sponsorship |
