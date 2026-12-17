@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-17 01:18:28Z UTC
+Updated: 2026-12-17 07:26:32Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b22dc6ba6f00505d4e639d8) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b233235a6f00505d4e66e00) | Freeport-McMoRan | Chino Mine, NM; Morenci, AZ | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
+| 37 (Possible) | [Electrical Engineer I Job Details \| Freeport McMoRan](https://jobright.ai/jobs/info/6b10bfd654b2ba99e32cccf6) | Freeport-McMoRan | Bayard, NM | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
+| 44 (Possible) | [Associate Electrical/Electrical Engineer - 20884 & 20885](https://jobright.ai/jobs/info/6b21fe0a133f06fbbf4dafb1) | Northrop Grumman | Roy, UT; Manhattan Beach, CA | 12/16/2026 21:43:03 | U.S. citizenship language is present; Sponsorship: No |
 | 87 (Strong) | [SoC Emulation & Prototyping Engineer](https://jobright.ai/jobs/info/6b2171e93e9ec7da8310a656) | AMD | California State | 12/15/2026 22:58:12 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b2303fe1088b4cc18e465cd) | Wold Architects and Engineers | Palatine, IL | 12/16/2026 21:34:54 | Sponsorship: Past Sponsorship |
 | 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b22d802665b591caac3d23c) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-17 01:18:28Z UTC
 | 53 (Good) | [Electrical Design Engineer I](https://jobright.ai/jobs/info/6b18a0b49ba6f7c1231d6ff5) | Amca | El Segundo, CA | 12/09/2026 00:28:36 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Facilities (Entry Level)](https://jobright.ai/jobs/info/6b189223cba916cb1a638acd) | General Dynamics Electric Boat | Groton, CT | 12/08/2026 23:27:20 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer-Entry-Level](https://jobright.ai/jobs/info/6b18825ea54f2b9c74e68161) | Abonmarche | Kalamazoo, MI | 12/09/2026 00:07:25 | Sponsorship: Past Sponsorship |
-| 54 (Good) | [Battery Test Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1897f69ba6f7c1231d6b3e) | Teledyne Technologies Incorporated | Sparks, MD | 12/09/2026 00:47:41 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Associate System Integration and Test Engineer 1](https://jobright.ai/jobs/info/6b18874e9ba6f7c1231d61fc) | PACCAR | Mount Vernon, WA | 12/08/2026 20:33:07 | Sponsorship: No |
-| 90 (Strong) | [Design Verification Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Design-Verification-Engineer_JR0288930) | Intel | US, California, Santa Clara | 12/08/2026 00:00:00 |  |
-| 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b1852eacba916cb1a636240) | Xcel Energy | Monticello, MN | 12/08/2026 06:00:00 | Sponsorship: Past Sponsorship |
