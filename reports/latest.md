@@ -1,9 +1,17 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-17 14:34:43Z UTC
+Updated: 2026-12-17 19:19:41Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 79 (Strong) | [Design Verification Engineer - Power Management](https://jobs.lever.co/velaura/b50f067b-eb37-49dd-8f32-6f923553bba1) | Velaura | Santa Clara, CA | 12/17/2026 03:31:58 |  |
+| 79 (Strong) | [Design Verification Engineer - Multimedia Subsystem](https://jobs.lever.co/velaura/f4d5f101-2948-4639-aea0-6c7dd74f5b5f) | Velaura | Santa Clara, CA | 12/17/2026 03:35:07 |  |
+| 79 (Strong) | [Design Verification Engineer - IO Subsystem](https://jobs.lever.co/velaura/01d6d7fd-57b7-4208-b822-5631ff382a61) | Velaura | Santa Clara, CA | 12/17/2026 01:17:02 |  |
+| 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b23fb2f79cb96bfd8bef2d8) | Ford Motor Company | Long Beach, CA | 12/17/2026 15:09:35 | Sponsorship: Explicit |
+| 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b240fadd32cd76f641e5668) | Ford Motor Company | Long Beach, CA | 12/17/2026 09:56:05 | Sponsorship: Yes |
+| 94 (Strong) | [Formal Verification Engineer](https://jobright.ai/jobs/info/6b24259879cb96bfd8bf0b8f) | Amazon | Cupertino, CA | 12/17/2026 10:10:32 | Sponsorship: Not Sure |
+| 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6afef7a0c1c02a9acd807a58) | BAE Systems | Rockville, MD | 12/17/2026 14:49:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 86 (Strong) | [Digital Verification Engineer](https://jobright.ai/jobs/info/6b2402d6e1324869ae9fc0d9) | Ambiq | Austin, TX | 12/17/2026 15:51:42 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b23ea6b426e3652083225f7) | SoundOff Signal | Hudsonville, MI | 12/17/2026 07:28:34 | Sponsorship: Past Sponsorship |
 | 77 (Strong) | [ASIC Engineer, Performance Architecture and Modeling (University Grad)](https://jobright.ai/jobs/info/6b10969efb61782b6f9d0ef2) | Meta | Austin, TX | 12/17/2026 11:38:41 | Sponsorship: Past Sponsorship |
 | 80 (Strong) | [Graduate ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b23ca37155d4348d2e2a0a0) | Oho Group | San Francisco Bay Area | 12/17/2026 11:40:39 | Sponsorship: Past Sponsorship |
@@ -96,11 +104,3 @@ Updated: 2026-12-17 14:34:43Z UTC
 | 75 (Strong) | [Senior Validation and Characterization Engineer - Entry Level / New College Graduate](https://jobright.ai/jobs/info/6b1a251b63a63eb5748ec958) | Cirrus Logic | Austin, TX | 12/09/2026 20:32:03 | Sponsorship: Past Sponsorship |
 | 58 (Good) | [Flight Test Engineer](https://jobright.ai/jobs/info/6a9875f5def18223c854f93f) | Mach Industries | Huntington Beach, CA | 12/09/2026 22:41:41 | Sponsorship: Not Sure |
 | 60 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b07b9068a74e86f75222464) | Keytronic | Spokane Valley, WA | 12/09/2026 22:43:30 | Sponsorship: Past Sponsorship |
-| 84 (Strong) | [Junior ASIC Design Verification Engineer, Amazon Leo](https://jobright.ai/jobs/info/6b1a204e4d6c2f815f48ab84) | Amazon | San Diego, CA | 12/10/2026 00:09:39 | Sponsorship: Past Sponsorship |
-| 66 (Good) | [Packaging Research and Development Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-Arizona-Phoenix/Packaging-Research-and-Development-Engineer_JR0289938) | Intel | US, Arizona, Phoenix | 12/09/2026 00:00:00 |  |
-| 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/59fe4991-f584-4f16-8933-bc904b32c362) | MatX | Remote | 12/09/2026 19:48:09 |  |
-| 86 (Strong) | [Design Verification Engineer - Top Level](https://jobs.ashbyhq.com/matx/22800300-6aa8-4ff8-8d35-a884433d8a42) | MatX | Mountain View | 12/09/2026 19:31:38 |  |
-| 86 (Strong) | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/10b3e231-d535-44af-8f43-9447ce5508c2) | MatX | Remote | 12/09/2026 19:27:03 |  |
-| 86 (Strong) | [Design Verification Engineer - SoC](https://jobs.ashbyhq.com/matx/8604baea-2860-4c66-ac14-5c26ff100531) | MatX | Mountain View | 12/09/2026 19:26:24 |  |
-| 67 (Good) | [Technical Product Engineer](https://jobs.ashbyhq.com/matx/297cbe93-83e1-47f6-8f5b-f14d118bf07b) | MatX | Mountain View | 12/09/2026 19:47:53 |  |
-| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b188cf96e492f1d10aaa9ea) | Confidential Employer | Salt Lake City, UT | 12/08/2026 23:04:25 | Sponsorship: Past Sponsorship |
