@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-17 19:19:41Z UTC
+Updated: 2026-12-17 22:59:15Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b240fede1324869ae9fc868) | Specialty Coating Systems, Inc. | Indianapolis, IN | 12/17/2026 16:38:05 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Electrical Engineer I - Test](https://jobright.ai/jobs/info/6afcb65e2ac165125e4cbaac) | RTX | Tucson, AZ | 12/17/2026 17:11:23 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 88 (Strong) | [ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b24617ed32cd76f641e8405) | Momentum | Austin, TX | 12/17/2026 22:26:06 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b24382c4f423626a864d622) | General Atomics Aeronautical Systems | Poway, CA | 12/17/2026 11:29:48 | Sponsorship: No |
+| 50 (Good) | [Drone Test Engineer I or II](https://jobright.ai/jobs/info/6b243d84e1324869ae9fe32d) | Leonardo DRS | Germantown, MD | 12/17/2026 12:12:17 | Sponsorship: No |
+| 37 (Possible) | [Controls Engineer (Associate-Level)](https://jobright.ai/jobs/info/6b244bd2155d4348d2e2de59) | Dubak Electrical Group | La Grange Park, IL | 12/17/2026 12:53:38 | Sponsorship: Not Sure |
+| 49 (Possible) | [Rapid Prototype Electrical Engineer](https://jobright.ai/jobs/info/6b11d850085aa0770a92fdfe) | BAE Systems | Endicott, NY | 12/17/2026 13:36:02 | Sponsorship: Not Sure |
 | 79 (Strong) | [Design Verification Engineer - Power Management](https://jobs.lever.co/velaura/b50f067b-eb37-49dd-8f32-6f923553bba1) | Velaura | Santa Clara, CA | 12/17/2026 03:31:58 |  |
 | 79 (Strong) | [Design Verification Engineer - Multimedia Subsystem](https://jobs.lever.co/velaura/f4d5f101-2948-4639-aea0-6c7dd74f5b5f) | Velaura | Santa Clara, CA | 12/17/2026 03:35:07 |  |
 | 79 (Strong) | [Design Verification Engineer - IO Subsystem](https://jobs.lever.co/velaura/01d6d7fd-57b7-4208-b822-5631ff382a61) | Velaura | Santa Clara, CA | 12/17/2026 01:17:02 |  |
@@ -97,10 +104,3 @@ Updated: 2026-12-17 19:19:41Z UTC
 | 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b1b27d54bab701e690cc26d) | ByteDance | San Jose, CA | 12/09/2026 12:41:30 | Sponsorship: Past Sponsorship |
 | 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b1a9e0e4bab701e690c75e2) | ByteDance | San Jose, CA | 12/10/2026 12:41:50 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Entry Level Computer & Electrical Engineer Software](https://jobright.ai/jobs/info/6b1a2eb518e1c1bd2ce4bfc5) | Naval Nuclear Laboratory (FMP) | West Mifflin, PA | 12/10/2026 00:56:07 | Sponsorship: Past Sponsorship |
-| 57 (Good) | [Electrical Engineer I - ASIC/FPGA (Onsite)](https://jobright.ai/jobs/info/6b1a325db93830dd549360be) | RTX | Cedar Rapids, IA | 12/10/2026 05:15:36 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 85 (Strong) | [ASIC Verification Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b1a4e363f510bd6ac4e907b) | NVIDIA | Santa Clara, CA | 12/10/2026 06:55:04 | Sponsorship: Past Sponsorship |
-| 55 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1a7163e958dcd034883b1e) | Leonardo DRS | Dallas, TX | 12/10/2026 09:31:15 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 68 (Good) | [Entry Level Product/Test Engineer](https://jobright.ai/jobs/info/6b1a0a5235e133e07b9c0471) | NXP Semiconductors | Austin, TX | 12/10/2026 02:11:30 | Sponsorship: Past Sponsorship |
-| 75 (Strong) | [Senior Validation and Characterization Engineer - Entry Level / New College Graduate](https://jobright.ai/jobs/info/6b1a251b63a63eb5748ec958) | Cirrus Logic | Austin, TX | 12/09/2026 20:32:03 | Sponsorship: Past Sponsorship |
-| 58 (Good) | [Flight Test Engineer](https://jobright.ai/jobs/info/6a9875f5def18223c854f93f) | Mach Industries | Huntington Beach, CA | 12/09/2026 22:41:41 | Sponsorship: Not Sure |
-| 60 (Good) | [Test Engineer](https://jobright.ai/jobs/info/6b07b9068a74e86f75222464) | Keytronic | Spokane Valley, WA | 12/09/2026 22:43:30 | Sponsorship: Past Sponsorship |
