@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-18 02:05:55Z UTC
+Updated: 2026-12-18 08:09:14Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer I (For 2026 Interns Only)](https://jobright.ai/jobs/info/6ac421c4372c01f6cd73424d) | Sierra Nevada Corporation | Colorado Springs, CO | 12/17/2026 22:10:09 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b244c6a4f423626a864e2e4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/18/2026 00:06:38 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b2471e6d32cd76f641e8cc4) | RTX | Fort Wayne, IN | 12/17/2026 21:35:14 | Security clearance language is present; Sponsorship: No |
+| 54 (Good) | [Associate Integration & Test Engineer](https://jobright.ai/jobs/info/6b2471d8155d4348d2e2f008) | Saab, Inc. | Grayling, MI; East Syracuse, NY | 12/17/2026 22:26:32 | Sponsorship: No |
 | 37 (Possible) | [Entry Level Electrical Engineer (Open to Recent Graduates / Class of 2026)](https://jobright.ai/jobs/info/6b22ebb81088b4cc18e45704) | Detroit Engineered Products | Toledo, OH | 12/16/2026 20:04:21 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6b11ee57ceef8eadd2d7167a) | BAE Systems | Clearfield, UT | 12/17/2026 23:14:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 66 (Good) | [RF Technology Development Device Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b2462b54f423626a864ebfb) | GlobalFoundries | Essex Junction, VT | 12/17/2026 23:09:33 | Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-18 02:05:55Z UTC
 | 37 (Possible) | [Entry Level Controls Engineer Job Details \| Lincoln Electric](https://jobright.ai/jobs/info/6b1adb07e958dcd03488549a) | Lincoln Electric | Shelby Township, MI | 12/09/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1b5f87cff1146cbfb4b90d) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
 | 81 (Strong) | [CPU Physical Design Engineer](https://jobright.ai/jobs/info/6b1af5cdcff1146cbfb48bab) | Intel | Austin, TX | 12/10/2026 22:20:32 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Hardware Developer Engineer (Tape Analog ASIC Designer)](https://jobright.ai/jobs/info/6b1b616b8bc4b81ca05a0bba) | Hakkōda, an IBM Company | Tucson, AZ | 12/10/2026 18:35:00 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Hardware Developer Engineer (Tape Analog ASIC Designer)](https://jobright.ai/jobs/info/6b1ae9b68bc4b81ca059d829) | IBM | Tucson, AZ | 12/10/2026 18:04:38 | Sponsorship: Past Sponsorship |
-| 94 (Strong) | [Digital IC Design Engineer - Early Career](https://jobright.ai/jobs/info/6b1af63dcff1146cbfb48c0a) | Marvell Technology | Westborough, MA | 12/10/2026 23:21:20 | Sponsorship: Past Sponsorship |
-| 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1a8004b24cbc6d68328816) | Formlabs | Somerville, MA | 12/09/2026 18:23:49 | Sponsorship: Past Sponsorship |
