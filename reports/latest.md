@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-18 19:46:13Z UTC
+Updated: 2026-12-18 23:11:16Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25afc1b389ac6326ac2c83) | Architecture49 Inc. | Lawrence Township, NJ | 12/18/2026 14:12:17 | Sponsorship: Not Sure |
+| 41 (Possible) | [Electrical Engineer 1](https://jobright.ai/jobs/info/6ad780f93dc655658d8ece20) | Systems, LLC - Poweramp \| DLM | Germantown, WI | 12/18/2026 14:20:48 | Sponsorship: Not Sure |
+| 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25b1c78adab3bec560b5c3) | WSP in the U.S. | Lawrence Township, NJ | 12/18/2026 14:20:55 | Sponsorship: Not Sure |
 | 63 (Good) | [Hardware Verification Engineer (Teradyne, Deer Park, IL)](https://jobright.ai/jobs/info/6b2564a714df4cb6e63c3ee3) | Teradyne | Deer Park, IL | 12/18/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [RF Electrical Engineer](https://jobright.ai/jobs/info/6b241329426e365208323b67) | Teledyne Technologies Incorporated | Rancho Cordova, CA | 12/18/2026 10:49:08 | Security clearance language is present; Sponsorship: No |
 | 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-18 19:46:13Z UTC
 | 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b1c3e1df37a0e9d31bf6923) | Tetra Tech | Englewood, CO | 12/11/2026 18:17:01 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [Entry Level Electrical Design Engineer (UIUC Spring 2027)](https://jobright.ai/jobs/info/6b1c40b75ce7b69084d9d06a) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:28:07 | Sponsorship: No |
 | 45 (Possible) | [Entry Level Electrical Design Engineer (WashU Spring 2027)](https://jobright.ai/jobs/info/6b1c434e4818b9566e319467) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:39:10 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ae8f6e958dcd034885aeb) | Honeywell Aerospace | Torrance, CA | 12/10/2026 22:03:00 | Sponsorship: Past Sponsorship |
-| 94 (Strong) | [Digital IC Design Engineer - Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) | Marvell | Westborough, MA | 12/10/2026 00:00:00 |  |
-| 51 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1afba3e958dcd034886685) | Cummins Inc. | Columbus, IN | 12/10/2026 19:21:07 | Sponsorship: Past Sponsorship |
