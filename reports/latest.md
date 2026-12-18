@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-18 08:09:14Z UTC
+Updated: 2026-12-18 15:07:25Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
+| 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1b5e874bab701e690cdc16) | Formlabs | Somerville, MA | 12/09/2026 17:27:11 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2511ff14df4cb6e63c24cb) | John Crane | Pasadena, TX | 12/17/2026 18:16:56 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I (For 2026 Interns Only)](https://jobright.ai/jobs/info/6ac421c4372c01f6cd73424d) | Sierra Nevada Corporation | Colorado Springs, CO | 12/17/2026 22:10:09 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b244c6a4f423626a864e2e4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/18/2026 00:06:38 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b2471e6d32cd76f641e8cc4) | RTX | Fort Wayne, IN | 12/17/2026 21:35:14 | Security clearance language is present; Sponsorship: No |
@@ -101,6 +104,3 @@ Updated: 2026-12-18 08:09:14Z UTC
 | 51 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1afba3e958dcd034886685) | Cummins Inc. | Columbus, IN | 12/10/2026 19:21:07 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1af5f162673928271bb32c) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Entry Level Computer & Electrical Engineer Software](https://jobright.ai/jobs/info/6b1a2519acbb325ef7207e6b) | Naval Nuclear Laboratory (FMP) | West Mifflin, PA | 12/09/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Controls Engineer Job Details \| Lincoln Electric](https://jobright.ai/jobs/info/6b1adb07e958dcd03488549a) | Lincoln Electric | Shelby Township, MI | 12/09/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1b5f87cff1146cbfb4b90d) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
-| 81 (Strong) | [CPU Physical Design Engineer](https://jobright.ai/jobs/info/6b1af5cdcff1146cbfb48bab) | Intel | Austin, TX | 12/10/2026 22:20:32 | Sponsorship: Past Sponsorship |
