@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-17 22:59:15Z UTC
+Updated: 2026-12-18 02:05:55Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Entry Level Electrical Engineer (Open to Recent Graduates / Class of 2026)](https://jobright.ai/jobs/info/6b22ebb81088b4cc18e45704) | Detroit Engineered Products | Toledo, OH | 12/16/2026 20:04:21 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6b11ee57ceef8eadd2d7167a) | BAE Systems | Clearfield, UT | 12/17/2026 23:14:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 66 (Good) | [RF Technology Development Device Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b2462b54f423626a864ebfb) | GlobalFoundries | Essex Junction, VT | 12/17/2026 23:09:33 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b240fede1324869ae9fc868) | Specialty Coating Systems, Inc. | Indianapolis, IN | 12/17/2026 16:38:05 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Electrical Engineer I - Test](https://jobright.ai/jobs/info/6afcb65e2ac165125e4cbaac) | RTX | Tucson, AZ | 12/17/2026 17:11:23 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 88 (Strong) | [ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b24617ed32cd76f641e8405) | Momentum | Austin, TX | 12/17/2026 22:26:06 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-17 22:59:15Z UTC
 | 45 (Possible) | [Hardware Developer Engineer (Tape Analog ASIC Designer)](https://jobright.ai/jobs/info/6b1ae9b68bc4b81ca059d829) | IBM | Tucson, AZ | 12/10/2026 18:04:38 | Sponsorship: Past Sponsorship |
 | 94 (Strong) | [Digital IC Design Engineer - Early Career](https://jobright.ai/jobs/info/6b1af63dcff1146cbfb48c0a) | Marvell Technology | Westborough, MA | 12/10/2026 23:21:20 | Sponsorship: Past Sponsorship |
 | 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1a8004b24cbc6d68328816) | Formlabs | Somerville, MA | 12/09/2026 18:23:49 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b1b27d54bab701e690cc26d) | ByteDance | San Jose, CA | 12/09/2026 12:41:30 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b1a9e0e4bab701e690c75e2) | ByteDance | San Jose, CA | 12/10/2026 12:41:50 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry Level Computer & Electrical Engineer Software](https://jobright.ai/jobs/info/6b1a2eb518e1c1bd2ce4bfc5) | Naval Nuclear Laboratory (FMP) | West Mifflin, PA | 12/10/2026 00:56:07 | Sponsorship: Past Sponsorship |
