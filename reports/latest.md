@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-18 15:07:25Z UTC
+Updated: 2026-12-18 19:46:13Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 63 (Good) | [Hardware Verification Engineer (Teradyne, Deer Park, IL)](https://jobright.ai/jobs/info/6b2564a714df4cb6e63c3ee3) | Teradyne | Deer Park, IL | 12/18/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [RF Electrical Engineer](https://jobright.ai/jobs/info/6b241329426e365208323b67) | Teledyne Technologies Incorporated | Rancho Cordova, CA | 12/18/2026 10:49:08 | Security clearance language is present; Sponsorship: No |
 | 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
 | 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1b5e874bab701e690cdc16) | Formlabs | Somerville, MA | 12/09/2026 17:27:11 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2511ff14df4cb6e63c24cb) | John Crane | Pasadena, TX | 12/17/2026 18:16:56 | Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-18 15:07:25Z UTC
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ae8f6e958dcd034885aeb) | Honeywell Aerospace | Torrance, CA | 12/10/2026 22:03:00 | Sponsorship: Past Sponsorship |
 | 94 (Strong) | [Digital IC Design Engineer - Early Career](https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Westborough-MA/Digital-IC-Design-Engineer---Early-Career_2605497) | Marvell | Westborough, MA | 12/10/2026 00:00:00 |  |
 | 51 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b1afba3e958dcd034886685) | Cummins Inc. | Columbus, IN | 12/10/2026 19:21:07 | Sponsorship: Past Sponsorship |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1af5f162673928271bb32c) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Entry Level Computer & Electrical Engineer Software](https://jobright.ai/jobs/info/6b1a2519acbb325ef7207e6b) | Naval Nuclear Laboratory (FMP) | West Mifflin, PA | 12/09/2026 06:00:00 | Sponsorship: Past Sponsorship |
