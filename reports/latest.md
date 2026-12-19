@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-19 02:19:45Z UTC
+Updated: 2026-12-19 08:21:11Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Associate CPLM SME Electrical/ CPLM SME Electrical Engineer - 20942 &](https://jobright.ai/jobs/info/6b25b0c38c05d77f412670a0) | Northrop Grumman | Roy, UT | 12/18/2026 21:28:44 | Sponsorship: Not Sure |
 | 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b25b7c76b78cb6383707998) | Abbott | Plano, TX | 12/18/2026 15:43:53 | Sponsorship: Not Sure |
 | 40 (Possible) | [Associate Electrical Engineer](https://jobright.ai/jobs/info/6b22f864665b591caac3ecda) | Naval Nuclear Laboratory (FMP) | Niskayuna, NY | 12/18/2026 15:58:12 | Sponsorship: No |
 | 47 (Possible) | [Test Engineer](https://jobright.ai/jobs/info/6b2590feb389ac6326ac1d9f) | Hyve Solutions | Fremont, CA | 12/18/2026 16:23:56 | Sponsorship: Not Sure |
@@ -103,4 +104,3 @@ Updated: 2026-12-19 02:19:45Z UTC
 | 51 (Good) | [Analog & Power Electronics Engineer I](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) | RTX | Tucson, AZ | 12/11/2026 16:03:29 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 69 (Good) | [LRASM - Electrical Engineer- Level 2 - Orlando, FL](https://jobright.ai/jobs/info/6b1b0687b24cbc6d6832bb65) | Lockheed Martin | Orlando, FL | 12/11/2026 16:02:03 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Senior Engineer I, Electronics Hardware Design](https://jobright.ai/jobs/info/6b1c1d2a90b92e4d0cd55cef) | Schneider Electric | Lake Forest, CA | 12/11/2026 18:03:26 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Component Electrical Engineer I (Hybrid)](https://jobright.ai/jobs/info/6b16e2ac9f42096f7bd8ff6f) | RTX | McKinney, TX | 12/11/2026 16:41:28 | Sponsorship: Past Sponsorship |
