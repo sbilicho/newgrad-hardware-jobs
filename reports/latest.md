@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-19 18:48:43Z UTC
+Updated: 2026-12-19 21:47:47Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 55 (Good) | [Electronics Test Engineer I](https://jobright.ai/jobs/info/6b26d3756b78cb638370a884) | Micro Control Company | Arden Hills, MN | 12/19/2026 10:56:53 | Sponsorship: Past Sponsorship |
+| 54 (Good) | [Hardware Test Engineer I / II](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) | BAE Systems | Saint Inigoes, MD | 12/19/2026 11:53:35 | U.S. citizenship language is present; Sponsorship: No |
 | 95 (Strong) | [ASIC Physical Design Engineer — New Graduate (MS/PhD)](https://jobright.ai/jobs/info/6b26a4278adab3bec560e50d) | Alpaca Research | Cambridge, MA | 12/05/2026 15:34:39 | Sponsorship: Past Sponsorship |
 | 91 (Strong) | [Entry Level- FPGA Engineer (Onsite- Aberdeen, Maryland)](https://jobright.ai/jobs/info/6b12737cceef8eadd2d74d9f) | Fairwinds Technologies | Aberdeen, MD | 12/19/2026 11:07:50 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential**](https://jobright.ai/jobs/info/6b26745db389ac6326ac5785) | Boeing | Mascoutah, IL | 12/19/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-19 18:48:43Z UTC
 | 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
 | 30 (Possible) | [Silicon Packaging Design Engineer](https://jobright.ai/jobs/info/6b1c6a8c90b92e4d0cd57609) | Intel | Santa Clara, CA | 12/11/2026 22:20:22 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1c6124f37a0e9d31bf7475) | Nomad Global Communication Solutions | Libby, MT | 12/12/2026 00:07:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaefca2a1f46a5946379) | Molex | Fremont, CA | 12/11/2026 22:00:00 | Sponsorship: No |
-| 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaf590b92e4d0cd58e78) | Molex | San Francisco, CA | 12/11/2026 22:00:00 | Sponsorship: No |
-| 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b1c3e1675a7562d0085c077) | Tetra Tech | Englewood, CO | 12/11/2026 18:16:54 | Sponsorship: Past Sponsorship |
