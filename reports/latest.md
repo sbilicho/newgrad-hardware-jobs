@@ -1,9 +1,15 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-18 23:11:16Z UTC
+Updated: 2026-12-19 02:19:45Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b25b7c76b78cb6383707998) | Abbott | Plano, TX | 12/18/2026 15:43:53 | Sponsorship: Not Sure |
+| 40 (Possible) | [Associate Electrical Engineer](https://jobright.ai/jobs/info/6b22f864665b591caac3ecda) | Naval Nuclear Laboratory (FMP) | Niskayuna, NY | 12/18/2026 15:58:12 | Sponsorship: No |
+| 47 (Possible) | [Test Engineer](https://jobright.ai/jobs/info/6b2590feb389ac6326ac1d9f) | Hyve Solutions | Fremont, CA | 12/18/2026 16:23:56 | Sponsorship: Not Sure |
+| 44 (Possible) | [Electrical Engineer - Product Design](https://jobright.ai/jobs/info/6b25d33b6b78cb638370843c) | General Atomics Aeronautical Systems | Poway, CA | 12/18/2026 16:43:39 | Sponsorship: No |
+| 40 (Possible) | [Electronic and Electrical Systems Design and Test Engineer Level 1 & 2](https://jobright.ai/jobs/info/6b25d920095adb91852885a2) | Dice | Berkeley, MO | 12/19/2026 01:08:48 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [New College Grad, SSD Firmware Engineer](https://jobright.ai/jobs/info/6b25c6dc095adb9185287e45) | Sandisk | Milpitas, CA | 12/18/2026 23:50:52 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25afc1b389ac6326ac2c83) | Architecture49 Inc. | Lawrence Township, NJ | 12/18/2026 14:12:17 | Sponsorship: Not Sure |
 | 41 (Possible) | [Electrical Engineer 1](https://jobright.ai/jobs/info/6ad780f93dc655658d8ece20) | Systems, LLC - Poweramp \| DLM | Germantown, WI | 12/18/2026 14:20:48 | Sponsorship: Not Sure |
 | 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25b1c78adab3bec560b5c3) | WSP in the U.S. | Lawrence Township, NJ | 12/18/2026 14:20:55 | Sponsorship: Not Sure |
@@ -98,9 +104,3 @@ Updated: 2026-12-18 23:11:16Z UTC
 | 69 (Good) | [LRASM - Electrical Engineer- Level 2 - Orlando, FL](https://jobright.ai/jobs/info/6b1b0687b24cbc6d6832bb65) | Lockheed Martin | Orlando, FL | 12/11/2026 16:02:03 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Senior Engineer I, Electronics Hardware Design](https://jobright.ai/jobs/info/6b1c1d2a90b92e4d0cd55cef) | Schneider Electric | Lake Forest, CA | 12/11/2026 18:03:26 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Component Electrical Engineer I (Hybrid)](https://jobright.ai/jobs/info/6b16e2ac9f42096f7bd8ff6f) | RTX | McKinney, TX | 12/11/2026 16:41:28 | Sponsorship: Past Sponsorship |
-| 71 (Strong) | [Associate Mixed Signal Design Engineer](https://jobright.ai/jobs/info/6b1b5abb5eb9f35750a9b1ba) | Analog Devices | Wilmington, MA | 12/11/2026 17:55:57 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b1c0311f37a0e9d31bf5871) | Naval Nuclear Laboratory (FMP) | Schenectady, NY | 12/11/2026 12:04:26 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b1c1ec25ce7b69084d9c3ed) | US Tech Solutions | Tucson, AZ | 12/11/2026 16:03:14 | Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b1c3e1df37a0e9d31bf6923) | Tetra Tech | Englewood, CO | 12/11/2026 18:17:01 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Entry Level Electrical Design Engineer (UIUC Spring 2027)](https://jobright.ai/jobs/info/6b1c40b75ce7b69084d9d06a) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:28:07 | Sponsorship: No |
-| 45 (Possible) | [Entry Level Electrical Design Engineer (WashU Spring 2027)](https://jobright.ai/jobs/info/6b1c434e4818b9566e319467) | DMC Engineering | Chicago, IL; Cincinnati, OH | 12/11/2026 10:39:10 | Sponsorship: Past Sponsorship |
