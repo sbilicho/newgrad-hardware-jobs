@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-19 08:21:11Z UTC
+Updated: 2026-12-19 14:29:09Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 91 (Strong) | [Entry Level- FPGA Engineer (Onsite- Aberdeen, Maryland)](https://jobright.ai/jobs/info/6b12737cceef8eadd2d74d9f) | Fairwinds Technologies | Aberdeen, MD | 12/19/2026 11:07:50 | Sponsorship: Past Sponsorship |
+| 50 (Good) | [Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential**](https://jobright.ai/jobs/info/6b26745db389ac6326ac5785) | Boeing | Mascoutah, IL | 12/19/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Associate CPLM SME Electrical/ CPLM SME Electrical Engineer - 20942 &](https://jobright.ai/jobs/info/6b25b0c38c05d77f412670a0) | Northrop Grumman | Roy, UT | 12/18/2026 21:28:44 | Sponsorship: Not Sure |
 | 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b25b7c76b78cb6383707998) | Abbott | Plano, TX | 12/18/2026 15:43:53 | Sponsorship: Not Sure |
 | 40 (Possible) | [Associate Electrical Engineer](https://jobright.ai/jobs/info/6b22f864665b591caac3ecda) | Naval Nuclear Laboratory (FMP) | Niskayuna, NY | 12/18/2026 15:58:12 | Sponsorship: No |
@@ -102,5 +104,3 @@ Updated: 2026-12-19 08:21:11Z UTC
 | 64 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1cfaf590b92e4d0cd58e78) | Molex | San Francisco, CA | 12/11/2026 22:00:00 | Sponsorship: No |
 | 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b1c3e1675a7562d0085c077) | Tetra Tech | Englewood, CO | 12/11/2026 18:16:54 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Analog & Power Electronics Engineer I](https://jobright.ai/jobs/info/6aff6712b88323bd981bea5b) | RTX | Tucson, AZ | 12/11/2026 16:03:29 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 69 (Good) | [LRASM - Electrical Engineer- Level 2 - Orlando, FL](https://jobright.ai/jobs/info/6b1b0687b24cbc6d6832bb65) | Lockheed Martin | Orlando, FL | 12/11/2026 16:02:03 | Sponsorship: Past Sponsorship |
-| 50 (Good) | [Senior Engineer I, Electronics Hardware Design](https://jobright.ai/jobs/info/6b1c1d2a90b92e4d0cd55cef) | Schneider Electric | Lake Forest, CA | 12/11/2026 18:03:26 | Sponsorship: Past Sponsorship |
