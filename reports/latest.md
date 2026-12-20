@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-20 16:04:10Z UTC
+Updated: 2026-12-20 20:00:12Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 47 (Possible) | [RTL Power Optimization Engineer – New College Grad 2026](https://jobright.ai/jobs/info/6b1c5420ca2a1f46a59442b6) | NVIDIA | Santa Clara, CA | 12/20/2026 17:23:06 | Sponsorship: Past Sponsorship |
+| 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b28045eb389ac6326ac8af8) | Dice | San Jose, CA | 11/14/2026 16:37:20 | Sponsorship: Past Sponsorship |
+| 32 (Possible) | [Controls Engineer I (Nights)](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) | Baxter International Inc. | Marion, NC | 12/20/2026 08:16:39 | Sponsorship: No |
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b27c2c98c05d77f4126be3b) | Smiths Group plc | Pasadena, TX | 12/20/2026 11:58:01 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Hardware Test Engineer](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) | Anton Paar | Ashland, VA | 12/20/2026 06:28:53 | Sponsorship: Not Sure |
 | 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-20 16:04:10Z UTC
 | 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b1ee6d82e69ff207dfbefd4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/13/2026 16:04:59 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Power/Electrical Engineer (EIT - Wichita, KS)](https://jobright.ai/jobs/info/6b1f4ba6be37db81c2bcbe85) | Guidant Power | United States | 12/13/2026 17:51:34 | Sponsorship: Not Sure |
 | 58 (Good) | [Hardware Verification Engineer (Defense & Aerospace, North Reading, MA)](https://jobright.ai/jobs/info/6af822d435427cce9bb2bbc1) | Teradyne | North Reading, MA | 12/13/2026 17:42:09 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Electrical Engineer level 1/2](https://jobright.ai/jobs/info/6b1c26ad49b4975ff6bdd5ad) | Northrop Grumman | Rocket Center, WV | 12/13/2026 05:46:22 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I, II, III or Principal](https://jobright.ai/jobs/info/6ac7f429fcdafb60c6a46c5b) | PPL | Louisville, KY | 12/12/2026 10:27:02 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
