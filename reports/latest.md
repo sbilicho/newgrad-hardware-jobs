@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-20 20:00:12Z UTC
+Updated: 2026-12-20 23:28:35Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 51 (Good) | [Electrical Engineer](https://jobright.ai/jobs/info/6aa49e1c1d92e2d05d11581c) | MACOM | Lowell, MA | 12/20/2026 14:15:02 | Sponsorship: Not Sure |
+| 50 (Good) | [Test Engineer 1](https://jobright.ai/jobs/info/6b2858e1b389ac6326ac958f) | MACOM | Morgan Hill, CA | 12/20/2026 14:16:01 | Sponsorship: Not Sure |
+| 61 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b281a89b389ac6326ac8ea1) | MACOM | Lowell, MA | 12/20/2026 14:27:05 | Sponsorship: No |
 | 47 (Possible) | [RTL Power Optimization Engineer – New College Grad 2026](https://jobright.ai/jobs/info/6b1c5420ca2a1f46a59442b6) | NVIDIA | Santa Clara, CA | 12/20/2026 17:23:06 | Sponsorship: Past Sponsorship |
 | 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b28045eb389ac6326ac8af8) | Dice | San Jose, CA | 11/14/2026 16:37:20 | Sponsorship: Past Sponsorship |
 | 32 (Possible) | [Controls Engineer I (Nights)](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) | Baxter International Inc. | Marion, NC | 12/20/2026 08:16:39 | Sponsorship: No |
@@ -101,6 +104,3 @@ Updated: 2026-12-20 20:00:12Z UTC
 | 75 (Strong) | [Graduate Hardware Design Engineer](https://jobright.ai/jobs/info/6b1fe6500f54700d3388c94d) | TFWireless Inc | Minneapolis, MN | 12/13/2026 18:50:53 | Sponsorship: Past Sponsorship |
 | 90 (Strong) | [New College Grad - Mixed Signal Design Engineer, HBM](https://jobright.ai/jobs/info/6b20440d4ae9a950287bc707) | Micron Technology | Richardson, TX | 12/14/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Propulsion Test Engineer I](https://jobright.ai/jobs/info/6a9d396c75edfa11b470f193) | Relativity Space | John C. Stennis Space Center, MS | 12/13/2026 13:06:09 | Sponsorship: Not Sure |
-| 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b1ee6d82e69ff207dfbefd4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/13/2026 16:04:59 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Power/Electrical Engineer (EIT - Wichita, KS)](https://jobright.ai/jobs/info/6b1f4ba6be37db81c2bcbe85) | Guidant Power | United States | 12/13/2026 17:51:34 | Sponsorship: Not Sure |
-| 58 (Good) | [Hardware Verification Engineer (Defense & Aerospace, North Reading, MA)](https://jobright.ai/jobs/info/6af822d435427cce9bb2bbc1) | Teradyne | North Reading, MA | 12/13/2026 17:42:09 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
