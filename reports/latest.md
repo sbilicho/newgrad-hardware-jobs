@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-20 10:57:54Z UTC
+Updated: 2026-12-20 16:04:10Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b27c2c98c05d77f4126be3b) | Smiths Group plc | Pasadena, TX | 12/20/2026 11:58:01 | Sponsorship: Past Sponsorship |
+| 55 (Good) | [Hardware Test Engineer](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) | Anton Paar | Ashland, VA | 12/20/2026 06:28:53 | Sponsorship: Not Sure |
 | 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 55 (Good) | [Electronics Test Engineer I](https://jobright.ai/jobs/info/6b26d3756b78cb638370a884) | Micro Control Company | Arden Hills, MN | 12/19/2026 10:56:53 | Sponsorship: Past Sponsorship |
 | 54 (Good) | [Hardware Test Engineer I / II](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) | BAE Systems | Saint Inigoes, MD | 12/19/2026 11:53:35 | U.S. citizenship language is present; Sponsorship: No |
@@ -102,5 +104,3 @@ Updated: 2026-12-20 10:57:54Z UTC
 | 40 (Possible) | [Electrical Engineer level 1/2](https://jobright.ai/jobs/info/6b1c26ad49b4975ff6bdd5ad) | Northrop Grumman | Rocket Center, WV | 12/13/2026 05:46:22 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I, II, III or Principal](https://jobright.ai/jobs/info/6ac7f429fcdafb60c6a46c5b) | PPL | Louisville, KY | 12/12/2026 10:27:02 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Associate Renewable Energy Electrical Engineer](https://jobright.ai/jobs/info/6ac831130e573df8adc767cf) | WSP in the U.S. | Irvine, CA | 12/12/2026 10:56:59 | Sponsorship: No |
-| 30 (Possible) | [Silicon Packaging Design Engineer](https://jobright.ai/jobs/info/6b1c6a8c90b92e4d0cd57609) | Intel | Santa Clara, CA | 12/11/2026 22:20:22 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1c6124f37a0e9d31bf7475) | Nomad Global Communication Solutions | Libby, MT | 12/12/2026 00:07:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
