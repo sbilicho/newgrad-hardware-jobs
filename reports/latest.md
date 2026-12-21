@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-21 02:35:07Z UTC
+Updated: 2026-12-21 09:39:29Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 54 (Good) | [Test Engineer II - Digital Module](https://jobright.ai/jobs/info/6b039b846300701fae1ae14c) | BAE Systems | Fort Wayne, IN | 12/20/2026 18:21:32 | Sponsorship: No |
+| 48 (Possible) | [Robotics Controls Engineer](https://jobright.ai/jobs/info/6b28899f8adab3bec56121cd) | Symbotic | Wilmington, MA | 12/20/2026 21:50:03 | Sponsorship: Not Sure |
 | 45 (Possible) | [Electrical Engineer I-IV (Tactical Navigation Systems)](https://jobright.ai/jobs/info/6aa3ecde8275e3a21175df79) | SEACORP | Norfolk, VA | 12/21/2026 00:05:53 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Test Engineer I](https://jobright.ai/jobs/info/6b27c5fc095adb918528c06f) | Ducommun Incorporated | Carson, CA | 12/20/2026 16:33:41 | Sponsorship: Not Sure |
 | 51 (Good) | [Electrical Engineer](https://jobright.ai/jobs/info/6aa49e1c1d92e2d05d11581c) | MACOM | Lowell, MA | 12/20/2026 14:15:02 | Sponsorship: Not Sure |
@@ -102,5 +104,3 @@ Updated: 2026-12-21 02:35:07Z UTC
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b204fe5cc9b43b09beb4d43) | Brown and Caldwell | Phoenix, AZ | 12/14/2026 20:09:40 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b2071938c0267a4944646f8) | Industrial Systems, Inc. | Anchor Point, AK | 12/14/2026 22:45:39 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b205d6e8c0267a4944640a9) | Pierce Manufacturing | New Hudson, MI | 12/15/2026 00:12:57 | Sponsorship: Past Sponsorship |
-| 59 (Good) | [Product Test Engineer](https://jobright.ai/jobs/info/6b206ca8a3e8a71b2c7e05e2) | Emerge | Fort Collins, CO | 12/14/2026 22:24:40 | Sponsorship: Past Sponsorship |
-| 75 (Strong) | [Graduate Hardware Design Engineer](https://jobright.ai/jobs/info/6b1fe6500f54700d3388c94d) | TFWireless Inc | Minneapolis, MN | 12/13/2026 18:50:53 | Sponsorship: Past Sponsorship |
