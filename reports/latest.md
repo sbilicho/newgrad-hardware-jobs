@@ -1,9 +1,18 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-21 09:39:29Z UTC
+Updated: 2026-12-21 19:32:57Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Electrical Engineer Level I](https://jobright.ai/jobs/info/6b2955b814df4cb6e63cff3e) | Worley | Charleston, WV | 12/21/2026 10:35:12 | Sponsorship: Past Sponsorship |
+| 58 (Good) | [Electrical Integration and Test Engineer I](https://jobright.ai/jobs/info/6b29698f095adb91852913e0) | Voyager Technologies | Pittsburgh, PA | 12/21/2026 18:01:51 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16e74ee00bdd2555939688) | BAE Systems | Nashua, NH | 12/21/2026 17:31:15 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ed0ea0ce988b34cf8112) | BAE Systems | Nashua, NH | 12/21/2026 17:47:13 | Sponsorship: Past Sponsorship |
+| 76 (Strong) | [New Product Development Test Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6ac8cf69d4a5a0370740f5e0) | GlobalFoundries | Richardson, TX | 12/21/2026 18:44:24 | Sponsorship: Past Sponsorship |
+| 32 (Possible) | [Device Compact Modeling Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b29373414df4cb6e63cf0d1) | GlobalFoundries | Malta, NY | 12/21/2026 16:44:56 | Sponsorship: Past Sponsorship |
+| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ed08e00bdd2555939959) | BAE Systems | Nashua, NH | 12/21/2026 18:01:33 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b12868cceef8eadd2d751bd) | Micron Technology | San Jose, CA | 12/07/2026 10:02:44 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Electrical Engineer - RC Systems](https://jobright.ai/jobs/info/6b05c35d2835ccc63ff54a5c) | Horizon Hobby | Champaign, IL | 12/21/2026 10:16:17 | Sponsorship: Not Sure |
 | 54 (Good) | [Test Engineer II - Digital Module](https://jobright.ai/jobs/info/6b039b846300701fae1ae14c) | BAE Systems | Fort Wayne, IN | 12/20/2026 18:21:32 | Sponsorship: No |
 | 48 (Possible) | [Robotics Controls Engineer](https://jobright.ai/jobs/info/6b28899f8adab3bec56121cd) | Symbotic | Wilmington, MA | 12/20/2026 21:50:03 | Sponsorship: Not Sure |
 | 45 (Possible) | [Electrical Engineer I-IV (Tactical Navigation Systems)](https://jobright.ai/jobs/info/6aa3ecde8275e3a21175df79) | SEACORP | Norfolk, VA | 12/21/2026 00:05:53 | Sponsorship: Past Sponsorship |
@@ -95,12 +104,3 @@ Updated: 2026-12-21 09:39:29Z UTC
 | 47 (Possible) | [Entry Level Communications Systems Test Engineer - Ship Control](https://jobright.ai/jobs/info/6b217d6a1622c669628fb023) | General Dynamics Electric Boat | New London, CT | 12/15/2026 17:48:26 | Sponsorship: Past Sponsorship |
 | 42 (Possible) | [Entry Level Electrical Design Engineer](https://jobright.ai/jobs/info/6b219b457f1a1669054d1519) | INA Solution | Peachtree City, GA | 12/15/2026 19:55:49 | Sponsorship: Past Sponsorship |
 | 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b21b7b53313803f205804fd) | Boeing | Huntington Beach, CA | 12/15/2026 00:00:00 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Hardware Engineer Next-Gen Tech Accelerator Program](https://jobright.ai/jobs/info/6b215da57f1a1669054ce678) | Hewlett Packard Enterprise | Aguadilla, PR | 12/15/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 50 (Good) | [Test Engineer I, Structures Test](https://jobright.ai/jobs/info/6b2084dbcc9b43b09beb5fe0) | Vast | Long Beach, CA | 12/14/2026 16:48:38 | Sponsorship: Not Sure |
-| 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b20677fa3e8a71b2c7e03c4) | Teledyne Technologies Incorporated | Woodridge, IL | 12/14/2026 16:48:44 | Sponsorship: No |
-| 46 (Possible) | [Hardware Engineer Junior](https://jobright.ai/jobs/info/6b2022f7b60c288f0739b53b) | Amentum | Vandenberg Village, CA | 12/14/2026 06:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b2059c222255db1d5b2b33e) | Pratt Miller | New Hudson, MI | 12/14/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b202e178c0267a494462f91) | Naval Nuclear Laboratory (FMP) | West Milton, NY | 12/14/2026 17:57:43 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b204fe5cc9b43b09beb4d43) | Brown and Caldwell | Phoenix, AZ | 12/14/2026 20:09:40 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b2071938c0267a4944646f8) | Industrial Systems, Inc. | Anchor Point, AK | 12/14/2026 22:45:39 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b205d6e8c0267a4944640a9) | Pierce Manufacturing | New Hudson, MI | 12/15/2026 00:12:57 | Sponsorship: Past Sponsorship |
