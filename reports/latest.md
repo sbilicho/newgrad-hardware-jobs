@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-22 01:52:47Z UTC
+Updated: 2026-12-22 08:30:43Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8b08adab3bec5619015) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8c18c05d77f41274c7e) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [R&D Associate Electrical Test Engineer - 2nd shift](https://jobright.ai/jobs/info/6b29d1438adab3bec5618ea1) | ABB | Bloomfield, CT | 12/21/2026 20:25:54 | Sponsorship: Not Sure |
+| 40 (Possible) | [Systems Engineer I - Processing, Guidance, and Controls Engineer](https://jobright.ai/jobs/info/6b29939c8adab3bec5616f03) | RTX | Tucson, AZ | 12/21/2026 21:19:21 | Security clearance language is present; Sponsorship: No |
+| 73 (Strong) | [CPU Server Physical Design Engineer](https://jobright.ai/jobs/info/6b29e6b114df4cb6e63d4a5f) | Qualcomm | Santa Clara, CA | 12/21/2026 21:38:59 | Sponsorship: Not Sure |
 | 41 (Possible) | [Entry Level Radio Frequency/Electrical Engineer](https://jobright.ai/jobs/info/6b29836bb389ac6326acdd9f) | Amentum | Dahlgren, VA | 12/21/2026 23:05:17 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ecdf1b008128d0cd3dea) | BAE Systems | New Hampshire State | 12/21/2026 20:56:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 53 (Good) | [Electrical Design Engineer (Entry Level)](https://jobright.ai/jobs/info/6af1d70d8cbcfef4a59d5dcb) | Space Kinetic Corp. | El Segundo, CA | 12/21/2026 20:14:56 | Sponsorship: Past Sponsorship |
@@ -99,8 +104,3 @@ Updated: 2026-12-22 01:52:47Z UTC
 | 39 (Possible) | [Electrical Design and Analysis Engineer (Associate or Mid-Level)](https://jobright.ai/jobs/info/6b2070c4b60c288f0739d01f) | Boeing | El Segundo, CA | 12/15/2026 17:28:43 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 43 (Possible) | [Electrical Engineer I, Marine Small Craft](https://jobright.ai/jobs/info/6b218fc97f1a1669054d0ef6) | Birdon Group | Denver, CO | 12/15/2026 19:06:49 | Sponsorship: Past Sponsorship |
 | 52 (Good) | [RF Engineer I (Entry-Level)](https://jobright.ai/jobs/info/6b21d0ee7f1a1669054d38ed) | Inversion | Los Angeles, CA | 12/16/2026 00:43:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b21e886232bf49fe2e76970) | JSG (Johnson Service Group, Inc.) | Cypress, CA | 12/15/2026 10:04:54 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b221d5c133f06fbbf4db87a) | Twenty-Six Defense | Roanoke, VA | 12/15/2026 23:28:48 | Sponsorship: No |
-| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ac63862673928271b9e89) | Twenty-Six Defense | Roanoke, VA | 12/15/2026 23:28:48 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b0c1f0bde8d0a95e27da2b2) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 60 (Good) | [Electrical Hardware Validation Engineer, Optimus](https://jobright.ai/jobs/info/6b21a4e3232bf49fe2e74193) | Tesla | Palo Alto, CA | 12/15/2026 12:36:51 | Sponsorship: Not Sure |
