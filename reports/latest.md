@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-22 08:30:43Z UTC
+Updated: 2026-12-22 16:09:27Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 81 (Strong) | [FPGA Engineer (New Grad Summer 2027)](https://jobright.ai/jobs/info/6b29a9428adab3bec56178b2) | Dice | Hawthorne, CA | 12/21/2026 22:33:38 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Engineer I - Electrical Design](https://jobright.ai/jobs/info/6b2a9bed2c400b47be4a1908) | BAE Systems | Westminster, CO | 12/22/2026 15:49:01 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1820f7f28a70c90949573b) | BAE Systems | Saint Inigoes, MD | 12/22/2026 15:49:02 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [Application Engineer Grid Code Compliance and Testing](https://jobright.ai/jobs/info/6b0dd4c0c5b0bc482623ef22) | GE Vernova | United States | 12/22/2026 06:27:55 | Sponsorship: No |
+| 40 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182246b018f2dbc216af50) | BAE Systems | St. Mary's County, MD, United States | 12/22/2026 07:41:11 | U.S. citizenship language is present; Sponsorship: No |
 | 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8b08adab3bec5619015) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8c18c05d77f41274c7e) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [R&D Associate Electrical Test Engineer - 2nd shift](https://jobright.ai/jobs/info/6b29d1438adab3bec5618ea1) | ABB | Bloomfield, CT | 12/21/2026 20:25:54 | Sponsorship: Not Sure |
@@ -99,8 +104,3 @@ Updated: 2026-12-22 08:30:43Z UTC
 | 89 (Strong) | [ASIC Engineer, Performance Architecture and Modeling (University Grad)](https://jobright.ai/jobs/info/6b232750a6f00505d4e665e3) | Meta | Sunnyvale, CA | 12/17/2026 00:05:36 | Sponsorship: Past Sponsorship |
 | 90 (Strong) | [ASIC Design Engineer](https://jobright.ai/jobs/info/6b230b3b665b591caac3f616) | Meta | Sunnyvale, CA; Austin, TX | 12/16/2026 15:57:20 | Sponsorship: Not Sure |
 | 62 (Good) | [FPGA Engineer](https://jobright.ai/jobs/info/6b23218293b485be54344d1e) | York Space Systems | Greenwood Village, CO | 12/16/2026 16:15:24 | Sponsorship: No |
-| 68 (Good) | [Factory Applications Engineer, New College Graduate, (Teradyne, North Reading, MA)](https://jobright.ai/jobs/info/6b22c1c0665b591caac3c190) | Teradyne | North Reading, MA | 12/16/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 52 (Good) | [R&D Engineer I](https://jobright.ai/jobs/info/6b22d45b665b591caac3cc02) | Abbott | Plymouth, MN | 12/16/2026 09:57:10 | Sponsorship: Not Sure |
-| 39 (Possible) | [Electrical Design and Analysis Engineer (Associate or Mid-Level)](https://jobright.ai/jobs/info/6b2070c4b60c288f0739d01f) | Boeing | El Segundo, CA | 12/15/2026 17:28:43 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Electrical Engineer I, Marine Small Craft](https://jobright.ai/jobs/info/6b218fc97f1a1669054d0ef6) | Birdon Group | Denver, CO | 12/15/2026 19:06:49 | Sponsorship: Past Sponsorship |
-| 52 (Good) | [RF Engineer I (Entry-Level)](https://jobright.ai/jobs/info/6b21d0ee7f1a1669054d38ed) | Inversion | Los Angeles, CA | 12/16/2026 00:43:14 | Security clearance language is present; Sponsorship: Past Sponsorship |
