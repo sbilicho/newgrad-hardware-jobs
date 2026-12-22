@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-21 19:32:57Z UTC
+Updated: 2026-12-22 01:52:47Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Entry Level Radio Frequency/Electrical Engineer](https://jobright.ai/jobs/info/6b29836bb389ac6326acdd9f) | Amentum | Dahlgren, VA | 12/21/2026 23:05:17 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ecdf1b008128d0cd3dea) | BAE Systems | New Hampshire State | 12/21/2026 20:56:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 53 (Good) | [Electrical Design Engineer (Entry Level)](https://jobright.ai/jobs/info/6af1d70d8cbcfef4a59d5dcb) | Space Kinetic Corp. | El Segundo, CA | 12/21/2026 20:14:56 | Sponsorship: Past Sponsorship |
+| 62 (Good) | [Electrical Test Engineer I](https://jobright.ai/jobs/info/6b2999b114df4cb6e63d284b) | Amca | El Segundo, CA | 12/21/2026 16:20:54 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer Level I](https://jobright.ai/jobs/info/6b2955b814df4cb6e63cff3e) | Worley | Charleston, WV | 12/21/2026 10:35:12 | Sponsorship: Past Sponsorship |
 | 58 (Good) | [Electrical Integration and Test Engineer I](https://jobright.ai/jobs/info/6b29698f095adb91852913e0) | Voyager Technologies | Pittsburgh, PA | 12/21/2026 18:01:51 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16e74ee00bdd2555939688) | BAE Systems | Nashua, NH | 12/21/2026 17:31:15 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-21 19:32:57Z UTC
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b1ac63862673928271b9e89) | Twenty-Six Defense | Roanoke, VA | 12/15/2026 23:28:48 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b0c1f0bde8d0a95e27da2b2) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 60 (Good) | [Electrical Hardware Validation Engineer, Optimus](https://jobright.ai/jobs/info/6b21a4e3232bf49fe2e74193) | Tesla | Palo Alto, CA | 12/15/2026 12:36:51 | Sponsorship: Not Sure |
-| 54 (Good) | [Build Reliability Engineer (Starship Structures)](https://jobright.ai/jobs/info/6b21aba03313803f2057ff23) | SpaceX | Hawthorne, CA | 12/15/2026 13:05:36 | Sponsorship: Not Sure |
-| 47 (Possible) | [Entry Level Communications Systems Test Engineer - Ship Control](https://jobright.ai/jobs/info/6b217d6a1622c669628fb023) | General Dynamics Electric Boat | New London, CT | 12/15/2026 17:48:26 | Sponsorship: Past Sponsorship |
-| 42 (Possible) | [Entry Level Electrical Design Engineer](https://jobright.ai/jobs/info/6b219b457f1a1669054d1519) | INA Solution | Peachtree City, GA | 12/15/2026 19:55:49 | Sponsorship: Past Sponsorship |
-| 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b21b7b53313803f205804fd) | Boeing | Huntington Beach, CA | 12/15/2026 00:00:00 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
