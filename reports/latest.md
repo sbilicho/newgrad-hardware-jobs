@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-23 07:56:42Z UTC
+Updated: 2026-12-23 15:40:28Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 44 (Possible) | [ELECTRICAL ENGINEER](https://jobright.ai/jobs/info/6b05d24d2cb8a4d8561c70da) | EPS Corporation | Panama City Beach, FL | 12/22/2026 22:18:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b2af6d72c400b47be4a4914) | Tetra Tech | Englewood, CO | 12/23/2026 00:03:35 | Sponsorship: Past Sponsorship |
+| 43 (Possible) | [Substation Electrical Engineer (Entry-level)](https://jobright.ai/jobs/info/6b2b9e70b9c5ea21ace08683) | M&S Engineering | Spring Branch, TX | 12/23/2026 10:12:00 | Sponsorship: Past Sponsorship |
+| 58 (Good) | [Entry Level Radiation Test Engineer](https://jobright.ai/jobs/info/6b2bd42f8933287d373359ac) | Amentum | Crane, IN | 12/23/2026 00:00:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 56 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1b6937c431073053256504) | Foxconn Interconnect Technology (FIT) | Irvine, CA | 12/23/2026 02:07:54 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Associate Test Engineer](https://jobright.ai/jobs/info/6b186ef86e492f1d10aa97e1) | KLA | Milpitas, CA | 12/22/2026 20:55:59 | Sponsorship: Not Sure |
 | 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18439fcba916cb1a63551b) | BAE Systems | Nashua, NH | 12/22/2026 18:31:32 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-23 07:56:42Z UTC
 | 49 (Possible) | [Rapid Prototype Electrical Engineer](https://jobright.ai/jobs/info/6b11d850085aa0770a92fdfe) | BAE Systems | Endicott, NY | 12/17/2026 13:36:02 | Sponsorship: Not Sure |
 | 79 (Strong) | [Design Verification Engineer - Power Management](https://jobs.lever.co/velaura/b50f067b-eb37-49dd-8f32-6f923553bba1) | Velaura | Santa Clara, CA | 12/17/2026 03:31:58 |  |
 | 79 (Strong) | [Design Verification Engineer - Multimedia Subsystem](https://jobs.lever.co/velaura/f4d5f101-2948-4639-aea0-6c7dd74f5b5f) | Velaura | Santa Clara, CA | 12/17/2026 03:35:07 |  |
-| 79 (Strong) | [Design Verification Engineer - IO Subsystem](https://jobs.lever.co/velaura/01d6d7fd-57b7-4208-b822-5631ff382a61) | Velaura | Santa Clara, CA | 12/17/2026 01:17:02 |  |
-| 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b23fb2f79cb96bfd8bef2d8) | Ford Motor Company | Long Beach, CA | 12/17/2026 15:09:35 | Sponsorship: Explicit |
-| 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b240fadd32cd76f641e5668) | Ford Motor Company | Long Beach, CA | 12/17/2026 09:56:05 | Sponsorship: Yes |
-| 94 (Strong) | [Formal Verification Engineer](https://jobright.ai/jobs/info/6b24259879cb96bfd8bf0b8f) | Amazon | Cupertino, CA | 12/17/2026 10:10:32 | Sponsorship: Not Sure |
