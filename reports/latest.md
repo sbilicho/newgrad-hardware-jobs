@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-23 01:44:59Z UTC
+Updated: 2026-12-23 07:56:42Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 56 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1b6937c431073053256504) | Foxconn Interconnect Technology (FIT) | Irvine, CA | 12/23/2026 02:07:54 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [Associate Test Engineer](https://jobright.ai/jobs/info/6b186ef86e492f1d10aa97e1) | KLA | Milpitas, CA | 12/22/2026 20:55:59 | Sponsorship: Not Sure |
 | 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18439fcba916cb1a63551b) | BAE Systems | Nashua, NH | 12/22/2026 18:31:32 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b2af6c982ee6486b0b54d98) | Tetra Tech | Englewood, CO | 12/22/2026 22:49:35 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182116b018f2dbc216aed4) | BAE Systems | Saint Inigoes, MD | 12/22/2026 17:54:40 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-23 01:44:59Z UTC
 | 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b23fb2f79cb96bfd8bef2d8) | Ford Motor Company | Long Beach, CA | 12/17/2026 15:09:35 | Sponsorship: Explicit |
 | 46 (Possible) | [Electronics Hardware Engineer – Failure Analysis](https://jobright.ai/jobs/info/6b240fadd32cd76f641e5668) | Ford Motor Company | Long Beach, CA | 12/17/2026 09:56:05 | Sponsorship: Yes |
 | 94 (Strong) | [Formal Verification Engineer](https://jobright.ai/jobs/info/6b24259879cb96bfd8bf0b8f) | Amazon | Cupertino, CA | 12/17/2026 10:10:32 | Sponsorship: Not Sure |
-| 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6afef7a0c1c02a9acd807a58) | BAE Systems | Rockville, MD | 12/17/2026 14:49:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 86 (Strong) | [Digital Verification Engineer](https://jobright.ai/jobs/info/6b2402d6e1324869ae9fc0d9) | Ambiq | Austin, TX | 12/17/2026 15:51:42 | Sponsorship: Past Sponsorship |
