@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-22 21:34:08Z UTC
+Updated: 2026-12-23 01:44:59Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18439fcba916cb1a63551b) | BAE Systems | Nashua, NH | 12/22/2026 18:31:32 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b2af6c982ee6486b0b54d98) | Tetra Tech | Englewood, CO | 12/22/2026 22:49:35 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182116b018f2dbc216aed4) | BAE Systems | Saint Inigoes, MD | 12/22/2026 17:54:40 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [C5ISR Electrical Engineer I](https://jobright.ai/jobs/info/6b18793dcba916cb1a637d29) | BAE Systems | St. Mary's County, Maryland | 12/22/2026 22:25:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [ELECTRICAL ENGINEER I - CO](https://jobright.ai/jobs/info/6b2b15df0ca95bbbff87fa29) | City Light & Power, Inc. | Denver, CO | 12/23/2026 00:29:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 47 (Possible) | [Entry Level Electrical Engineer/Test Engineer](https://jobright.ai/jobs/info/6b2af9672c400b47be4a4b15) | INA Solution | Milpitas, CA | 12/22/2026 22:27:51 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2b046e2c400b47be4a5036) | Infosoft, Inc. | Draper, UT | 12/22/2026 23:14:54 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b2ad2bffa9450e2fd07c199) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b2ae47a82ee6486b0b543b8) | Xcel Energy | Monticello, MN | 12/22/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Senior Electrical Engineer I - Sustaining Engineer](https://jobright.ai/jobs/info/6b2abc71fa9450e2fd07b6aa) | Rocket Lab | Long Beach, CA | 12/22/2026 18:13:11 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -97,10 +104,3 @@ Updated: 2026-12-22 21:34:08Z UTC
 | 94 (Strong) | [Formal Verification Engineer](https://jobright.ai/jobs/info/6b24259879cb96bfd8bf0b8f) | Amazon | Cupertino, CA | 12/17/2026 10:10:32 | Sponsorship: Not Sure |
 | 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6afef7a0c1c02a9acd807a58) | BAE Systems | Rockville, MD | 12/17/2026 14:49:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 86 (Strong) | [Digital Verification Engineer](https://jobright.ai/jobs/info/6b2402d6e1324869ae9fc0d9) | Ambiq | Austin, TX | 12/17/2026 15:51:42 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b23ea6b426e3652083225f7) | SoundOff Signal | Hudsonville, MI | 12/17/2026 07:28:34 | Sponsorship: Past Sponsorship |
-| 77 (Strong) | [ASIC Engineer, Performance Architecture and Modeling (University Grad)](https://jobright.ai/jobs/info/6b10969efb61782b6f9d0ef2) | Meta | Austin, TX | 12/17/2026 11:38:41 | Sponsorship: Past Sponsorship |
-| 80 (Strong) | [Graduate ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b23ca37155d4348d2e2a0a0) | Oho Group | San Francisco Bay Area | 12/17/2026 11:40:39 | Sponsorship: Past Sponsorship |
-| 60 (Good) | [Customer Engagement Applications Engineer - SFS](https://jobright.ai/jobs/info/6b054c738bbd2d7c0a8cd034) | KLA | Austin, TX; Hillsboro, OR | 12/17/2026 04:37:03 | Sponsorship: Not Sure |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b22dc6ba6f00505d4e639d8) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b233235a6f00505d4e66e00) | Freeport-McMoRan | Chino Mine, NM; Morenci, AZ | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
-| 37 (Possible) | [Electrical Engineer I Job Details \| Freeport McMoRan](https://jobright.ai/jobs/info/6b10bfd654b2ba99e32cccf6) | Freeport-McMoRan | Bayard, NM | 12/16/2026 20:56:01 | Sponsorship: Not Sure |
