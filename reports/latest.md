@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-23 15:40:28Z UTC
+Updated: 2026-12-23 20:57:37Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b2bedee7906d2159fe473de) | US Tech Solutions | Tucson, AZ | 12/23/2026 15:51:10 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [R&D Engineer I](https://jobright.ai/jobs/info/6b2c26247906d2159fe494f5) | Imperative Care | Campbell, CA | 12/23/2026 11:51:00 | Sponsorship: Not Sure |
 | 44 (Possible) | [ELECTRICAL ENGINEER](https://jobright.ai/jobs/info/6b05d24d2cb8a4d8561c70da) | EPS Corporation | Panama City Beach, FL | 12/22/2026 22:18:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b2af6d72c400b47be4a4914) | Tetra Tech | Englewood, CO | 12/23/2026 00:03:35 | Sponsorship: Past Sponsorship |
 | 43 (Possible) | [Substation Electrical Engineer (Entry-level)](https://jobright.ai/jobs/info/6b2b9e70b9c5ea21ace08683) | M&S Engineering | Spring Branch, TX | 12/23/2026 10:12:00 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-23 15:40:28Z UTC
 | 49 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b24382c4f423626a864d622) | General Atomics Aeronautical Systems | Poway, CA | 12/17/2026 11:29:48 | Sponsorship: No |
 | 50 (Good) | [Drone Test Engineer I or II](https://jobright.ai/jobs/info/6b243d84e1324869ae9fe32d) | Leonardo DRS | Germantown, MD | 12/17/2026 12:12:17 | Sponsorship: No |
 | 37 (Possible) | [Controls Engineer (Associate-Level)](https://jobright.ai/jobs/info/6b244bd2155d4348d2e2de59) | Dubak Electrical Group | La Grange Park, IL | 12/17/2026 12:53:38 | Sponsorship: Not Sure |
-| 49 (Possible) | [Rapid Prototype Electrical Engineer](https://jobright.ai/jobs/info/6b11d850085aa0770a92fdfe) | BAE Systems | Endicott, NY | 12/17/2026 13:36:02 | Sponsorship: Not Sure |
-| 79 (Strong) | [Design Verification Engineer - Power Management](https://jobs.lever.co/velaura/b50f067b-eb37-49dd-8f32-6f923553bba1) | Velaura | Santa Clara, CA | 12/17/2026 03:31:58 |  |
-| 79 (Strong) | [Design Verification Engineer - Multimedia Subsystem](https://jobs.lever.co/velaura/f4d5f101-2948-4639-aea0-6c7dd74f5b5f) | Velaura | Santa Clara, CA | 12/17/2026 03:35:07 |  |
