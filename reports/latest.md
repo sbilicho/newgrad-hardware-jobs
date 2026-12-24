@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-23 20:57:37Z UTC
+Updated: 2026-12-24 01:19:51Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 51 (Good) | [I&C Hardware Engineer - New Grad](https://jobright.ai/jobs/info/6b2c44d7c59bb841665fcbf4) | Westinghouse Electric Company | New Stanton, PA | 12/23/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b2bedee7906d2159fe473de) | US Tech Solutions | Tucson, AZ | 12/23/2026 15:51:10 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [R&D Engineer I](https://jobright.ai/jobs/info/6b2c26247906d2159fe494f5) | Imperative Care | Campbell, CA | 12/23/2026 11:51:00 | Sponsorship: Not Sure |
@@ -103,4 +104,3 @@ Updated: 2026-12-23 20:57:37Z UTC
 | 88 (Strong) | [ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b24617ed32cd76f641e8405) | Momentum | Austin, TX | 12/17/2026 22:26:06 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b24382c4f423626a864d622) | General Atomics Aeronautical Systems | Poway, CA | 12/17/2026 11:29:48 | Sponsorship: No |
 | 50 (Good) | [Drone Test Engineer I or II](https://jobright.ai/jobs/info/6b243d84e1324869ae9fe32d) | Leonardo DRS | Germantown, MD | 12/17/2026 12:12:17 | Sponsorship: No |
-| 37 (Possible) | [Controls Engineer (Associate-Level)](https://jobright.ai/jobs/info/6b244bd2155d4348d2e2de59) | Dubak Electrical Group | La Grange Park, IL | 12/17/2026 12:53:38 | Sponsorship: Not Sure |
