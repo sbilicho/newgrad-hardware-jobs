@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-24 15:09:30Z UTC
+Updated: 2026-12-24 20:43:58Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b2d5c807dc005e5d75754cd) | Boeing | Huntington Beach, CA | 12/24/2026 17:55:12 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0f0cc29494bbeafd9afcfd) | AMPS | Downers Grove, IL | 12/24/2026 10:00:40 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Applications Engineer, Associate](https://jobright.ai/jobs/info/6b2344c4a6f00505d4e6729b) | Curtiss-Wright Corporation | Newtown, PA | 12/24/2026 04:58:24 | Sponsorship: No |
 | 88 (Strong) | [ASIC Design Verification Engineer (Security Group)](https://careers.qualcomm.com/careers/job/446722927735?domain=qualcomm.com) | Qualcomm | Santa Clara, California, United States of America | 12/23/2026 00:00:00 |  |
 | 88 (Strong) | [ASIC Design Verification Engineer (Security Group)](https://careers.qualcomm.com/careers/job/446722914992?domain=qualcomm.com) | Qualcomm | San Diego, California, United States of America; Santa Clara, California, United States of America | 12/23/2026 00:00:00 |  |
@@ -102,5 +104,3 @@ Updated: 2026-12-24 15:09:30Z UTC
 | 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1b5e874bab701e690cdc16) | Formlabs | Somerville, MA | 12/09/2026 17:27:11 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2511ff14df4cb6e63c24cb) | John Crane | Pasadena, TX | 12/17/2026 18:16:56 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I (For 2026 Interns Only)](https://jobright.ai/jobs/info/6ac421c4372c01f6cd73424d) | Sierra Nevada Corporation | Colorado Springs, CO | 12/17/2026 22:10:09 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b244c6a4f423626a864e2e4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/18/2026 00:06:38 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b2471e6d32cd76f641e8cc4) | RTX | Fort Wayne, IN | 12/17/2026 21:35:14 | Security clearance language is present; Sponsorship: No |
