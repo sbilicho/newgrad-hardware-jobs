@@ -1,9 +1,17 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-24 01:19:51Z UTC
+Updated: 2026-12-24 07:44:00Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 88 (Strong) | [ASIC Design Verification Engineer (Security Group)](https://careers.qualcomm.com/careers/job/446722927735?domain=qualcomm.com) | Qualcomm | Santa Clara, California, United States of America | 12/23/2026 00:00:00 |  |
+| 88 (Strong) | [ASIC Design Verification Engineer (Security Group)](https://careers.qualcomm.com/careers/job/446722914992?domain=qualcomm.com) | Qualcomm | San Diego, California, United States of America; Santa Clara, California, United States of America | 12/23/2026 00:00:00 |  |
+| 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c437c3e6a59afa76cccc8) | NextPort.AI | Long Beach, CA | 12/23/2026 23:23:51 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b2c5eed8933287d37339b40) | Kratos Defense and Security Solutions | Libby, MT | 12/23/2026 23:53:17 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b2c1f62b9c5ea21ace0b578) | McClure Engineering-St. Louis (MEP) | St. Louis, MO | 12/23/2026 13:21:00 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3df57906d2159fe49e23) | NextPort.AI | Long Beach, CA | 12/23/2026 21:32:37 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2cb7608933287d3733b271) | John Crane | Pasadena, TX | 12/23/2026 14:50:09 | Sponsorship: Past Sponsorship |
+| 94 (Strong) | [Junior Digital IC Design Engineer](https://jobright.ai/jobs/info/6b2c7f8e3e6a59afa76ce375) | Magnolia Electronics Inc | Los Angeles metropolitan area | 12/23/2026 16:11:25 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [I&C Hardware Engineer - New Grad](https://jobright.ai/jobs/info/6b2c44d7c59bb841665fcbf4) | Westinghouse Electric Company | New Stanton, PA | 12/23/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b2bedee7906d2159fe473de) | US Tech Solutions | Tucson, AZ | 12/23/2026 15:51:10 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
@@ -96,11 +104,3 @@ Updated: 2026-12-24 01:19:51Z UTC
 | 46 (Possible) | [Electrical Hardware Engineer I - 0T1011](https://jobright.ai/jobs/info/6b244c6a4f423626a864e2e4) | Hewlett Packard Enterprise | Sunnyvale, CA | 12/18/2026 00:06:38 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b2471e6d32cd76f641e8cc4) | RTX | Fort Wayne, IN | 12/17/2026 21:35:14 | Security clearance language is present; Sponsorship: No |
 | 54 (Good) | [Associate Integration & Test Engineer](https://jobright.ai/jobs/info/6b2471d8155d4348d2e2f008) | Saab, Inc. | Grayling, MI; East Syracuse, NY | 12/17/2026 22:26:32 | Sponsorship: No |
-| 37 (Possible) | [Entry Level Electrical Engineer (Open to Recent Graduates / Class of 2026)](https://jobright.ai/jobs/info/6b22ebb81088b4cc18e45704) | Detroit Engineered Products | Toledo, OH | 12/16/2026 20:04:21 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Missile Test Engineer - Entry Level](https://jobright.ai/jobs/info/6b11ee57ceef8eadd2d7167a) | BAE Systems | Clearfield, UT | 12/17/2026 23:14:22 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 66 (Good) | [RF Technology Development Device Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b2462b54f423626a864ebfb) | GlobalFoundries | Essex Junction, VT | 12/17/2026 23:09:33 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b240fede1324869ae9fc868) | Specialty Coating Systems, Inc. | Indianapolis, IN | 12/17/2026 16:38:05 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Electrical Engineer I - Test](https://jobright.ai/jobs/info/6afcb65e2ac165125e4cbaac) | RTX | Tucson, AZ | 12/17/2026 17:11:23 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 88 (Strong) | [ASIC Design Verification Engineer](https://jobright.ai/jobs/info/6b24617ed32cd76f641e8405) | Momentum | Austin, TX | 12/17/2026 22:26:06 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b24382c4f423626a864d622) | General Atomics Aeronautical Systems | Poway, CA | 12/17/2026 11:29:48 | Sponsorship: No |
-| 50 (Good) | [Drone Test Engineer I or II](https://jobright.ai/jobs/info/6b243d84e1324869ae9fe32d) | Leonardo DRS | Germantown, MD | 12/17/2026 12:12:17 | Sponsorship: No |
