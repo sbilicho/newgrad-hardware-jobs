@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-25 00:53:49Z UTC
+Updated: 2026-12-25 07:26:19Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 51 (Good) | [Product Test Engineer - Air Transport Engineering](https://jobright.ai/jobs/info/6ae39747fb2cd420ace52546) | BAE Systems | Fort Wayne, IN | 12/24/2026 15:37:00 | Sponsorship: No |
 | 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2db32201d02c0be7f13412) | Infosoft, Inc. | Draper, UT | 12/24/2026 21:04:37 | Sponsorship: Past Sponsorship |
 | 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b2d5c807dc005e5d75754cd) | Boeing | Huntington Beach, CA | 12/24/2026 17:55:12 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0f0cc29494bbeafd9afcfd) | AMPS | Downers Grove, IL | 12/24/2026 10:00:40 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-25 00:53:49Z UTC
 | 44 (Possible) | [RF Electrical Engineer](https://jobright.ai/jobs/info/6b241329426e365208323b67) | Teledyne Technologies Incorporated | Rancho Cordova, CA | 12/18/2026 10:49:08 | Security clearance language is present; Sponsorship: No |
 | 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
 | 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1b5e874bab701e690cdc16) | Formlabs | Somerville, MA | 12/09/2026 17:27:11 | Sponsorship: Past Sponsorship |
-| 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2511ff14df4cb6e63c24cb) | John Crane | Pasadena, TX | 12/17/2026 18:16:56 | Sponsorship: Past Sponsorship |
