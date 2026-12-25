@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-25 15:03:51Z UTC
+Updated: 2026-12-25 20:32:03Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 50 (Good) | [Associate Electrical & Test Engineer](https://jobright.ai/jobs/info/6b0f1742bfbd3c7230fb64b0) | Boeing | Huntsville, AL | 12/25/2026 09:31:17 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
+| 50 (Good) | [Mechanical Test Engineer](https://jobright.ai/jobs/info/6b2ab9a50ca95bbbff87cc25) | General Atomics Aeronautical Systems | Poway, CA | 12/25/2026 10:09:47 | Sponsorship: No |
 | 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6af531ca1b2c5dcbbcd6705d) | Micron Technology | San Jose, CA | 12/25/2026 09:05:19 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Product Test Engineer - Air Transport Engineering](https://jobright.ai/jobs/info/6ae39747fb2cd420ace52546) | BAE Systems | Fort Wayne, IN | 12/24/2026 15:37:00 | Sponsorship: No |
 | 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2db32201d02c0be7f13412) | Infosoft, Inc. | Draper, UT | 12/24/2026 21:04:37 | Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-25 15:03:51Z UTC
 | 41 (Possible) | [Electrical Engineer 1](https://jobright.ai/jobs/info/6ad780f93dc655658d8ece20) | Systems, LLC - Poweramp \| DLM | Germantown, WI | 12/18/2026 14:20:48 | Sponsorship: Not Sure |
 | 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25b1c78adab3bec560b5c3) | WSP in the U.S. | Lawrence Township, NJ | 12/18/2026 14:20:55 | Sponsorship: Not Sure |
 | 63 (Good) | [Hardware Verification Engineer (Teradyne, Deer Park, IL)](https://jobright.ai/jobs/info/6b2564a714df4cb6e63c3ee3) | Teradyne | Deer Park, IL | 12/18/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [RF Electrical Engineer](https://jobright.ai/jobs/info/6b241329426e365208323b67) | Teledyne Technologies Incorporated | Rancho Cordova, CA | 12/18/2026 10:49:08 | Security clearance language is present; Sponsorship: No |
-| 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
