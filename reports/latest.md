@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-24 20:43:58Z UTC
+Updated: 2026-12-25 00:53:49Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2db32201d02c0be7f13412) | Infosoft, Inc. | Draper, UT | 12/24/2026 21:04:37 | Sponsorship: Past Sponsorship |
 | 77 (Strong) | [ASIC / FPGA Design Verification Engineer - (Associate or Experienced)](https://jobright.ai/jobs/info/6b2d5c807dc005e5d75754cd) | Boeing | Huntington Beach, CA | 12/24/2026 17:55:12 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0f0cc29494bbeafd9afcfd) | AMPS | Downers Grove, IL | 12/24/2026 10:00:40 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Applications Engineer, Associate](https://jobright.ai/jobs/info/6b2344c4a6f00505d4e6729b) | Curtiss-Wright Corporation | Newtown, PA | 12/24/2026 04:58:24 | Sponsorship: No |
@@ -103,4 +104,3 @@ Updated: 2026-12-24 20:43:58Z UTC
 | 92 (Strong) | [GPU Design Verification Engineer](https://jobright.ai/jobs/info/6aebac3da0b134121d99cffe) | Qualcomm | Santa Clara, CA | 12/18/2026 11:56:14 | Sponsorship: Past Sponsorship |
 | 59 (Good) | [R+D Reliability/Test Engineer - Entry level](https://jobright.ai/jobs/info/6b1b5e874bab701e690cdc16) | Formlabs | Somerville, MA | 12/09/2026 17:27:11 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2511ff14df4cb6e63c24cb) | John Crane | Pasadena, TX | 12/17/2026 18:16:56 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Electrical Engineer I (For 2026 Interns Only)](https://jobright.ai/jobs/info/6ac421c4372c01f6cd73424d) | Sierra Nevada Corporation | Colorado Springs, CO | 12/17/2026 22:10:09 | Security clearance language is present; Sponsorship: Past Sponsorship |
