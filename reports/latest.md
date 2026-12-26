@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-26 00:34:22Z UTC
+Updated: 2026-12-26 06:38:48Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b185ccecba916cb1a636a7f) | Naval Nuclear Laboratory (FMP) | West Milton, NY | 12/26/2026 05:53:28 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Controls Engineer I (PLC) – Entry Level](https://jobright.ai/jobs/info/6b2f2a9f4eb7c84abdda92bc) | Autotech Services & Technical Solutions | Blythewood, SC | 12/25/2026 18:46:55 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer System Design](https://jobright.ai/jobs/info/6a9b14f813883870605968b7) | General Atomics Aeronautical Systems | Poway, CA | 12/25/2026 14:34:49 | Sponsorship: No |
 | 40 (Possible) | [Electrical Engineer - Manufacturing Test](https://jobright.ai/jobs/info/6b0a09afaaf0c31c7c970eaa) | BAE Systems | Fort Wayne, IN | 12/25/2026 15:20:54 | U.S. citizenship language is present; Sponsorship: No |
 | 40 (Possible) | [Electrical Engineer System Design](https://jobright.ai/jobs/info/6b0a0c7b5f0c27a3a3cedb99) | General Atomics | Poway, CA | 12/25/2026 15:49:10 | Sponsorship: No |
@@ -102,5 +104,3 @@ Updated: 2026-12-26 00:34:22Z UTC
 | 47 (Possible) | [Test Engineer](https://jobright.ai/jobs/info/6b2590feb389ac6326ac1d9f) | Hyve Solutions | Fremont, CA | 12/18/2026 16:23:56 | Sponsorship: Not Sure |
 | 44 (Possible) | [Electrical Engineer - Product Design](https://jobright.ai/jobs/info/6b25d33b6b78cb638370843c) | General Atomics Aeronautical Systems | Poway, CA | 12/18/2026 16:43:39 | Sponsorship: No |
 | 40 (Possible) | [Electronic and Electrical Systems Design and Test Engineer Level 1 & 2](https://jobright.ai/jobs/info/6b25d920095adb91852885a2) | Dice | Berkeley, MO | 12/19/2026 01:08:48 | Sponsorship: Past Sponsorship |
-| 52 (Good) | [New College Grad, SSD Firmware Engineer](https://jobright.ai/jobs/info/6b25c6dc095adb9185287e45) | Sandisk | Milpitas, CA | 12/18/2026 23:50:52 | Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25afc1b389ac6326ac2c83) | Architecture49 Inc. | Lawrence Township, NJ | 12/18/2026 14:12:17 | Sponsorship: Not Sure |
