@@ -1,9 +1,12 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-25 20:32:03Z UTC
+Updated: 2026-12-26 00:34:22Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer System Design](https://jobright.ai/jobs/info/6a9b14f813883870605968b7) | General Atomics Aeronautical Systems | Poway, CA | 12/25/2026 14:34:49 | Sponsorship: No |
+| 40 (Possible) | [Electrical Engineer - Manufacturing Test](https://jobright.ai/jobs/info/6b0a09afaaf0c31c7c970eaa) | BAE Systems | Fort Wayne, IN | 12/25/2026 15:20:54 | U.S. citizenship language is present; Sponsorship: No |
+| 40 (Possible) | [Electrical Engineer System Design](https://jobright.ai/jobs/info/6b0a0c7b5f0c27a3a3cedb99) | General Atomics | Poway, CA | 12/25/2026 15:49:10 | Sponsorship: No |
 | 50 (Good) | [Associate Electrical & Test Engineer](https://jobright.ai/jobs/info/6b0f1742bfbd3c7230fb64b0) | Boeing | Huntsville, AL | 12/25/2026 09:31:17 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
 | 50 (Good) | [Mechanical Test Engineer](https://jobright.ai/jobs/info/6b2ab9a50ca95bbbff87cc25) | General Atomics Aeronautical Systems | Poway, CA | 12/25/2026 10:09:47 | Sponsorship: No |
 | 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6af531ca1b2c5dcbbcd6705d) | Micron Technology | San Jose, CA | 12/25/2026 09:05:19 | Sponsorship: Past Sponsorship |
@@ -101,6 +104,3 @@ Updated: 2026-12-25 20:32:03Z UTC
 | 40 (Possible) | [Electronic and Electrical Systems Design and Test Engineer Level 1 & 2](https://jobright.ai/jobs/info/6b25d920095adb91852885a2) | Dice | Berkeley, MO | 12/19/2026 01:08:48 | Sponsorship: Past Sponsorship |
 | 52 (Good) | [New College Grad, SSD Firmware Engineer](https://jobright.ai/jobs/info/6b25c6dc095adb9185287e45) | Sandisk | Milpitas, CA | 12/18/2026 23:50:52 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25afc1b389ac6326ac2c83) | Architecture49 Inc. | Lawrence Township, NJ | 12/18/2026 14:12:17 | Sponsorship: Not Sure |
-| 41 (Possible) | [Electrical Engineer 1](https://jobright.ai/jobs/info/6ad780f93dc655658d8ece20) | Systems, LLC - Poweramp \| DLM | Germantown, WI | 12/18/2026 14:20:48 | Sponsorship: Not Sure |
-| 40 (Possible) | [Early Career Electrical Engineer- Summer 2027](https://jobright.ai/jobs/info/6b25b1c78adab3bec560b5c3) | WSP in the U.S. | Lawrence Township, NJ | 12/18/2026 14:20:55 | Sponsorship: Not Sure |
-| 63 (Good) | [Hardware Verification Engineer (Teradyne, Deer Park, IL)](https://jobright.ai/jobs/info/6b2564a714df4cb6e63c3ee3) | Teradyne | Deer Park, IL | 12/18/2026 00:00:00 | Sponsorship: Past Sponsorship |
