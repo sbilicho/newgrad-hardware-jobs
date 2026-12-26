@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-26 06:38:48Z UTC
+Updated: 2026-12-26 13:46:12Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2ee046a1c613142a3b266e) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b2ee1eca1c613142a3b275f) | 0 Base Design, LLC | Raleigh, NC | 10/10/2026 05:02:28 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 75 (Strong) | [New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout](https://jobright.ai/jobs/info/6b2f894f76ff64cd1eb491c1) | Micron Technology | Boise, ID | 12/26/2026 09:30:55 | Sponsorship: Past Sponsorship |
+| 47 (Possible) | [6589 - Deviation Investigator / Validation Engineer](https://jobright.ai/jobs/info/6ada174903d2da752891197c) | Verista | Indianapolis, IN | 12/26/2026 03:41:17 | Sponsorship: Not Sure |
 | 41 (Possible) | [Electrical Engineer, Associate (Entry Level)](https://jobright.ai/jobs/info/6b185ccecba916cb1a636a7f) | Naval Nuclear Laboratory (FMP) | West Milton, NY | 12/26/2026 05:53:28 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Controls Engineer I (PLC) – Entry Level](https://jobright.ai/jobs/info/6b2f2a9f4eb7c84abdda92bc) | Autotech Services & Technical Solutions | Blythewood, SC | 12/25/2026 18:46:55 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer System Design](https://jobright.ai/jobs/info/6a9b14f813883870605968b7) | General Atomics Aeronautical Systems | Poway, CA | 12/25/2026 14:34:49 | Sponsorship: No |
@@ -100,7 +104,3 @@ Updated: 2026-12-26 06:38:48Z UTC
 | 50 (Good) | [Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential**](https://jobright.ai/jobs/info/6b26745db389ac6326ac5785) | Boeing | Mascoutah, IL | 12/19/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Associate CPLM SME Electrical/ CPLM SME Electrical Engineer - 20942 &](https://jobright.ai/jobs/info/6b25b0c38c05d77f412670a0) | Northrop Grumman | Roy, UT | 12/18/2026 21:28:44 | Sponsorship: Not Sure |
 | 41 (Possible) | [Electrical Engineer I Neuromodulation](https://jobright.ai/jobs/info/6b25b7c76b78cb6383707998) | Abbott | Plano, TX | 12/18/2026 15:43:53 | Sponsorship: Not Sure |
-| 40 (Possible) | [Associate Electrical Engineer](https://jobright.ai/jobs/info/6b22f864665b591caac3ecda) | Naval Nuclear Laboratory (FMP) | Niskayuna, NY | 12/18/2026 15:58:12 | Sponsorship: No |
-| 47 (Possible) | [Test Engineer](https://jobright.ai/jobs/info/6b2590feb389ac6326ac1d9f) | Hyve Solutions | Fremont, CA | 12/18/2026 16:23:56 | Sponsorship: Not Sure |
-| 44 (Possible) | [Electrical Engineer - Product Design](https://jobright.ai/jobs/info/6b25d33b6b78cb638370843c) | General Atomics Aeronautical Systems | Poway, CA | 12/18/2026 16:43:39 | Sponsorship: No |
-| 40 (Possible) | [Electronic and Electrical Systems Design and Test Engineer Level 1 & 2](https://jobright.ai/jobs/info/6b25d920095adb91852885a2) | Dice | Berkeley, MO | 12/19/2026 01:08:48 | Sponsorship: Past Sponsorship |
