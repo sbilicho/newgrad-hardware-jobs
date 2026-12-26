@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-26 18:30:15Z UTC
+Updated: 2026-12-26 22:25:27Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Electrical Engineer - International Falls](https://jobright.ai/jobs/info/6ad0444c52a37835d5e3f7da) | Packaging Corporation of America | International Falls, MN | 12/26/2026 09:40:24 | Sponsorship: No |
 | 48 (Possible) | [Controls Engineer I / Electrical Engineer I](https://jobright.ai/jobs/info/6b2df23a1ed0bb0535072440) | Dice | Plano, TX | 12/25/2026 04:34:02 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2ee046a1c613142a3b266e) | General Dynamics Mission Systems | Pittsfield, MA | 11/28/2026 15:34:20 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Entry-Level Electrical Engineer](https://jobright.ai/jobs/info/6b2ee1eca1c613142a3b275f) | 0 Base Design, LLC | Raleigh, NC | 10/10/2026 05:02:28 | Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-26 18:30:15Z UTC
 | 95 (Strong) | [ASIC Physical Design Engineer — New Graduate (MS/PhD)](https://jobright.ai/jobs/info/6b26a4278adab3bec560e50d) | Alpaca Research | Cambridge, MA | 12/05/2026 15:34:39 | Sponsorship: Past Sponsorship |
 | 91 (Strong) | [Entry Level- FPGA Engineer (Onsite- Aberdeen, Maryland)](https://jobright.ai/jobs/info/6b12737cceef8eadd2d74d9f) | Fairwinds Technologies | Aberdeen, MD | 12/19/2026 11:07:50 | Sponsorship: Past Sponsorship |
 | 50 (Good) | [Associate/Entry Level Design, Analysis and Test Engineer **Sign on Bonus Potential**](https://jobright.ai/jobs/info/6b26745db389ac6326ac5785) | Boeing | Mascoutah, IL | 12/19/2026 00:00:00 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 40 (Possible) | [Associate CPLM SME Electrical/ CPLM SME Electrical Engineer - 20942 &](https://jobright.ai/jobs/info/6b25b0c38c05d77f412670a0) | Northrop Grumman | Roy, UT | 12/18/2026 21:28:44 | Sponsorship: Not Sure |
