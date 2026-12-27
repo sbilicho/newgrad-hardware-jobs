@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-27 15:05:43Z UTC
+Updated: 2026-12-27 19:43:06Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Antenna and Microwave Engineer I - Onsite](https://jobright.ai/jobs/info/6abe1f918ff3fb9b3bc72ce8) | Raytheon | Tewksbury, MA | 12/27/2026 07:55:54 | Security clearance language is present; Sponsorship: No |
 | 37 (Possible) | [Electrical Engineer I, Cement Plant](https://jobright.ai/jobs/info/6b20c6a65db7d5b78193d709) | Amrize | Ravena, NY | 12/27/2026 10:31:04 | Sponsorship: Past Sponsorship |
 | 34 (Possible) | [New College Grad - ENG, HIG HBM PSE Design Validation](https://jobright.ai/jobs/info/6b30d5d5253dbcd7bb0244db) | Micron Technology | Boise, ID | 12/27/2026 09:09:41 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - International Falls](https://jobright.ai/jobs/info/6ad0444c52a37835d5e3f7da) | Packaging Corporation of America | International Falls, MN | 12/26/2026 09:40:24 | Sponsorship: No |
@@ -103,4 +104,3 @@ Updated: 2026-12-27 15:05:43Z UTC
 | 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 55 (Good) | [Electronics Test Engineer I](https://jobright.ai/jobs/info/6b26d3756b78cb638370a884) | Micro Control Company | Arden Hills, MN | 12/19/2026 10:56:53 | Sponsorship: Past Sponsorship |
 | 54 (Good) | [Hardware Test Engineer I / II](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) | BAE Systems | Saint Inigoes, MD | 12/19/2026 11:53:35 | U.S. citizenship language is present; Sponsorship: No |
-| 95 (Strong) | [ASIC Physical Design Engineer — New Graduate (MS/PhD)](https://jobright.ai/jobs/info/6b26a4278adab3bec560e50d) | Alpaca Research | Cambridge, MA | 12/05/2026 15:34:39 | Sponsorship: Past Sponsorship |
