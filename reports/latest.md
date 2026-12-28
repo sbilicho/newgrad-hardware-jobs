@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-27 23:20:46Z UTC
+Updated: 2026-12-28 03:06:24Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b31a35e4eb7c84abddabf9c) | Oceaneering | Houston, TX | 12/28/2026 00:32:21 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c9c556152b40925c27) | BAE Systems | Cedar Rapids, IA | 12/27/2026 17:47:10 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
 | 40 (Possible) | [Antenna and Microwave Engineer I - Onsite](https://jobright.ai/jobs/info/6abe1f918ff3fb9b3bc72ce8) | Raytheon | Tewksbury, MA | 12/27/2026 07:55:54 | Security clearance language is present; Sponsorship: No |
 | 37 (Possible) | [Electrical Engineer I, Cement Plant](https://jobright.ai/jobs/info/6b20c6a65db7d5b78193d709) | Amrize | Ravena, NY | 12/27/2026 10:31:04 | Sponsorship: Past Sponsorship |
 | 34 (Possible) | [New College Grad - ENG, HIG HBM PSE Design Validation](https://jobright.ai/jobs/info/6b30d5d5253dbcd7bb0244db) | Micron Technology | Boise, ID | 12/27/2026 09:09:41 | Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-27 23:20:46Z UTC
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b27c2c98c05d77f4126be3b) | Smiths Group plc | Pasadena, TX | 12/20/2026 11:58:01 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Hardware Test Engineer](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) | Anton Paar | Ashland, VA | 12/20/2026 06:28:53 | Sponsorship: Not Sure |
 | 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 55 (Good) | [Electronics Test Engineer I](https://jobright.ai/jobs/info/6b26d3756b78cb638370a884) | Micro Control Company | Arden Hills, MN | 12/19/2026 10:56:53 | Sponsorship: Past Sponsorship |
-| 54 (Good) | [Hardware Test Engineer I / II](https://jobright.ai/jobs/info/6b01f18b505c87ccb3a2e35b) | BAE Systems | Saint Inigoes, MD | 12/19/2026 11:53:35 | U.S. citizenship language is present; Sponsorship: No |
