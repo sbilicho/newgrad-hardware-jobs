@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-28 03:06:24Z UTC
+Updated: 2026-12-28 11:17:55Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 54 (Good) | [Systems Integration/Test Engineer Asc - E1](https://jobright.ai/jobs/info/6b2c53ceb9c5ea21ace0cef6) | Lockheed Martin | Grand Prairie, TX | 12/27/2026 22:26:48 | Sponsorship: No |
 | 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b31a35e4eb7c84abddabf9c) | Oceaneering | Houston, TX | 12/28/2026 00:32:21 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c9c556152b40925c27) | BAE Systems | Cedar Rapids, IA | 12/27/2026 17:47:10 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
 | 40 (Possible) | [Antenna and Microwave Engineer I - Onsite](https://jobright.ai/jobs/info/6abe1f918ff3fb9b3bc72ce8) | Raytheon | Tewksbury, MA | 12/27/2026 07:55:54 | Security clearance language is present; Sponsorship: No |
@@ -103,4 +104,3 @@ Updated: 2026-12-28 03:06:24Z UTC
 | 32 (Possible) | [Controls Engineer I (Nights)](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) | Baxter International Inc. | Marion, NC | 12/20/2026 08:16:39 | Sponsorship: No |
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b27c2c98c05d77f4126be3b) | Smiths Group plc | Pasadena, TX | 12/20/2026 11:58:01 | Sponsorship: Past Sponsorship |
 | 55 (Good) | [Hardware Test Engineer](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) | Anton Paar | Ashland, VA | 12/20/2026 06:28:53 | Sponsorship: Not Sure |
-| 36 (Possible) | [Embedded Software Engineer - Entry Level](https://jobright.ai/jobs/info/6adb3bd25dc7953215a31ca1) | General Dynamics Mission Systems | Salt Lake City, UT | 10/22/2026 15:24:46 | Security clearance language is present; Sponsorship: Past Sponsorship |
