@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-28 11:17:55Z UTC
+Updated: 2026-12-28 21:37:32Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c12e69ff207dfbf5b9) | BAE Systems | Cedar Rapids, IA | 12/28/2026 01:47:08 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
+| 42 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b3295012b2cc6cccfe7d004) | Emerald Engineering, Inc. | Tampa, FL | 12/28/2026 18:55:40 | Sponsorship: Past Sponsorship |
+| 31 (Possible) | [Associate Engineer, Defect Reduction & Yield Enhancement](https://jobright.ai/jobs/info/6b107e7e0e58d1ef57a432e0) | Analog Devices | Camas, WA | 12/28/2026 18:01:01 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I, Integration & Test - New Grad (R5136)](https://jobright.ai/jobs/info/6afa63c548f3528e5a73104e) | Shield | Seattle, WA | 12/28/2026 11:39:40 | Security clearance language is present; Sponsorship: Past Sponsorship |
+| 89 (Strong) | [ASIC Design Engineer Graduate (Video Silicon IP) - 2027 Start](https://jobright.ai/jobs/info/6b32752ba1c613142a3b67fa) | ByteDance | San Jose, CA | 12/28/2026 14:41:47 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Electronics Engineer/ Optics Engineer (Job ID:4765)](https://jobright.ai/jobs/info/6b32b0ef76ff64cd1eb517a8) | Valkyrie Enterprises | White Sands, NM | 12/28/2026 10:56:47 | Sponsorship: No |
+| 45 (Possible) | [Qualification Test Engineer](https://jobright.ai/jobs/info/6b0dd068f91499900ee59a62) | BAE Systems | Endicott, NY | 12/28/2026 12:03:19 | Sponsorship: No |
 | 54 (Good) | [Systems Integration/Test Engineer Asc - E1](https://jobright.ai/jobs/info/6b2c53ceb9c5ea21ace0cef6) | Lockheed Martin | Grand Prairie, TX | 12/27/2026 22:26:48 | Sponsorship: No |
 | 44 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b31a35e4eb7c84abddabf9c) | Oceaneering | Houston, TX | 12/28/2026 00:32:21 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c9c556152b40925c27) | BAE Systems | Cedar Rapids, IA | 12/27/2026 17:47:10 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
@@ -97,10 +104,3 @@ Updated: 2026-12-28 11:17:55Z UTC
 | 45 (Possible) | [Electrical Engineer I-IV (Tactical Navigation Systems)](https://jobright.ai/jobs/info/6aa3ecde8275e3a21175df79) | SEACORP | Norfolk, VA | 12/21/2026 00:05:53 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Test Engineer I](https://jobright.ai/jobs/info/6b27c5fc095adb918528c06f) | Ducommun Incorporated | Carson, CA | 12/20/2026 16:33:41 | Sponsorship: Not Sure |
 | 51 (Good) | [Electrical Engineer](https://jobright.ai/jobs/info/6aa49e1c1d92e2d05d11581c) | MACOM | Lowell, MA | 12/20/2026 14:15:02 | Sponsorship: Not Sure |
-| 50 (Good) | [Test Engineer 1](https://jobright.ai/jobs/info/6b2858e1b389ac6326ac958f) | MACOM | Morgan Hill, CA | 12/20/2026 14:16:01 | Sponsorship: Not Sure |
-| 61 (Good) | [Product Engineer](https://jobright.ai/jobs/info/6b281a89b389ac6326ac8ea1) | MACOM | Lowell, MA | 12/20/2026 14:27:05 | Sponsorship: No |
-| 47 (Possible) | [RTL Power Optimization Engineer – New College Grad 2026](https://jobright.ai/jobs/info/6b1c5420ca2a1f46a59442b6) | NVIDIA | Santa Clara, CA | 12/20/2026 17:23:06 | Sponsorship: Past Sponsorship |
-| 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b28045eb389ac6326ac8af8) | Dice | San Jose, CA | 11/14/2026 16:37:20 | Sponsorship: Past Sponsorship |
-| 32 (Possible) | [Controls Engineer I (Nights)](https://jobright.ai/jobs/info/6ab2996c326574570a001a96) | Baxter International Inc. | Marion, NC | 12/20/2026 08:16:39 | Sponsorship: No |
-| 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b27c2c98c05d77f4126be3b) | Smiths Group plc | Pasadena, TX | 12/20/2026 11:58:01 | Sponsorship: Past Sponsorship |
-| 55 (Good) | [Hardware Test Engineer](https://jobright.ai/jobs/info/6b27e6258c05d77f4126ca15) | Anton Paar | Ashland, VA | 12/20/2026 06:28:53 | Sponsorship: Not Sure |
