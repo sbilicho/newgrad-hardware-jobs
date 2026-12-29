@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-29 04:01:17Z UTC
+Updated: 2026-12-29 12:24:19Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 58 (Good) | [Photonics Test and Characterization Engineer](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) | PsiQuantum | Milpitas, CA | 12/29/2026 03:24:44 | Sponsorship: Not Sure |
+| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid)](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) | BAE Systems | Hudson, NH | 12/29/2026 07:55:21 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Process Controls Engineer - Entry-Level I](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) | ACE Technologies, LLC | Richmond, VA | 12/28/2026 18:44:52 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b32b05f241a73c892d4cad7) | PCB Piezotronics, Inc. | Cincinnati, OH | 12/28/2026 23:49:13 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c12e69ff207dfbf5b9) | BAE Systems | Cedar Rapids, IA | 12/28/2026 01:47:08 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-29 04:01:17Z UTC
 | 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b12868cceef8eadd2d751bd) | Micron Technology | San Jose, CA | 12/07/2026 10:02:44 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [Electrical Engineer - RC Systems](https://jobright.ai/jobs/info/6b05c35d2835ccc63ff54a5c) | Horizon Hobby | Champaign, IL | 12/21/2026 10:16:17 | Sponsorship: Not Sure |
 | 54 (Good) | [Test Engineer II - Digital Module](https://jobright.ai/jobs/info/6b039b846300701fae1ae14c) | BAE Systems | Fort Wayne, IN | 12/20/2026 18:21:32 | Sponsorship: No |
-| 48 (Possible) | [Robotics Controls Engineer](https://jobright.ai/jobs/info/6b28899f8adab3bec56121cd) | Symbotic | Wilmington, MA | 12/20/2026 21:50:03 | Sponsorship: Not Sure |
-| 45 (Possible) | [Electrical Engineer I-IV (Tactical Navigation Systems)](https://jobright.ai/jobs/info/6aa3ecde8275e3a21175df79) | SEACORP | Norfolk, VA | 12/21/2026 00:05:53 | Sponsorship: Past Sponsorship |
