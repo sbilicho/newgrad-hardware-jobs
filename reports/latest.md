@@ -1,9 +1,22 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-29 12:24:19Z UTC
+Updated: 2026-12-29 20:18:29Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b33e8018c97ce6de2977001) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
+| 44 (Possible) | [Senior Electrical Engineer I - Responsible Engineer](https://jobright.ai/jobs/info/6b33dcd5266ae79a6dd80f00) | Rocket Lab | Long Beach, CA | 12/29/2026 16:16:21 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 48 (Possible) | [Senior Electrical Engineer I - Sustaining Engineer](https://jobright.ai/jobs/info/6b33dcd4cf95b79b8de63b08) | Rocket Lab | Long Beach, CA | 12/29/2026 16:16:20 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b33de57266ae79a6dd80f8d) | Delkor Systems | Saint Paul, MN | 12/29/2026 16:42:59 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Electrical Engineer 1 (Entry-Level) - Nuclear (January 2027)](https://jobright.ai/jobs/info/6b33e2128c97ce6de2976d16) | Sargent & Lundy | Farmington Hills, MI | 12/29/2026 16:38:42 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Electrical Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027)](https://jobright.ai/jobs/info/6b33e17f8a2fac6e2201b96d) | Sargent & Lundy | Casper, WY | 12/29/2026 16:36:15 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [Electrical Engineer 1 (Entry-Level) - Energy & Industrial (Summer 2027)](https://jobright.ai/jobs/info/6b33e2097705faf5cbe8b99a) | Sargent & Lundy | Englewood, CO | 12/29/2026 16:38:33 | Sponsorship: Past Sponsorship |
+| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b33e8be7705faf5cbe8bd32) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [Application Engineer](https://jobright.ai/jobs/info/6b3400428c97ce6de2977a4a) | Lester Sales Company | Indianapolis, IN | 12/29/2026 18:47:30 | Sponsorship: Past Sponsorship |
+| 52 (Good) | [CPU IP Design Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b33e14a266ae79a6dd810ad) | GlobalFoundries | Santa Clara, CA | 12/29/2026 06:00:00 | Sponsorship: Past Sponsorship |
+| 54 (Good) | [Product Test Engineer](https://jobright.ai/jobs/info/6b0f0257bfbd3c7230fb53bd) | BAE Systems | Fort Wayne, IN | 12/29/2026 10:42:38 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Mechanical Development & Test Engineer I](https://jobright.ai/jobs/info/6b340588266ae79a6dd8206b) | Rocket Lab | Long Beach, CA | 12/29/2026 11:10:00 | Sponsorship: Not Sure |
+| 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b218bee232bf49fe2e73211) | BAE Systems | Cedar Rapids, IA | 12/29/2026 11:11:47 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: No |
 | 58 (Good) | [Photonics Test and Characterization Engineer](https://jobright.ai/jobs/info/6afb3e647d1820d918c280d6) | PsiQuantum | Milpitas, CA | 12/29/2026 03:24:44 | Sponsorship: Not Sure |
 | 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Mechanical/RF (Hybrid)](https://jobright.ai/jobs/info/6b20f0ef4ae9a950287bee28) | BAE Systems | Hudson, NH | 12/29/2026 07:55:21 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Process Controls Engineer - Entry-Level I](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) | ACE Technologies, LLC | Richmond, VA | 12/28/2026 18:44:52 | Sponsorship: Past Sponsorship |
@@ -91,16 +104,3 @@ Updated: 2026-12-29 12:24:19Z UTC
 | 40 (Possible) | [Systems Engineer I - Processing, Guidance, and Controls Engineer](https://jobright.ai/jobs/info/6b29939c8adab3bec5616f03) | RTX | Tucson, AZ | 12/21/2026 21:19:21 | Security clearance language is present; Sponsorship: No |
 | 73 (Strong) | [CPU Server Physical Design Engineer](https://jobright.ai/jobs/info/6b29e6b114df4cb6e63d4a5f) | Qualcomm | Santa Clara, CA | 12/21/2026 21:38:59 | Sponsorship: Not Sure |
 | 41 (Possible) | [Entry Level Radio Frequency/Electrical Engineer](https://jobright.ai/jobs/info/6b29836bb389ac6326acdd9f) | Amentum | Dahlgren, VA | 12/21/2026 23:05:17 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ecdf1b008128d0cd3dea) | BAE Systems | New Hampshire State | 12/21/2026 20:56:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 53 (Good) | [Electrical Design Engineer (Entry Level)](https://jobright.ai/jobs/info/6af1d70d8cbcfef4a59d5dcb) | Space Kinetic Corp. | El Segundo, CA | 12/21/2026 20:14:56 | Sponsorship: Past Sponsorship |
-| 62 (Good) | [Electrical Test Engineer I](https://jobright.ai/jobs/info/6b2999b114df4cb6e63d284b) | Amca | El Segundo, CA | 12/21/2026 16:20:54 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer Level I](https://jobright.ai/jobs/info/6b2955b814df4cb6e63cff3e) | Worley | Charleston, WV | 12/21/2026 10:35:12 | Sponsorship: Past Sponsorship |
-| 58 (Good) | [Electrical Integration and Test Engineer I](https://jobright.ai/jobs/info/6b29698f095adb91852913e0) | Voyager Technologies | Pittsburgh, PA | 12/21/2026 18:01:51 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 91 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16e74ee00bdd2555939688) | BAE Systems | Nashua, NH | 12/21/2026 17:31:15 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ed0ea0ce988b34cf8112) | BAE Systems | Nashua, NH | 12/21/2026 17:47:13 | Sponsorship: Past Sponsorship |
-| 76 (Strong) | [New Product Development Test Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6ac8cf69d4a5a0370740f5e0) | GlobalFoundries | Richardson, TX | 12/21/2026 18:44:24 | Sponsorship: Past Sponsorship |
-| 32 (Possible) | [Device Compact Modeling Engineer (2027 New College Graduate)](https://jobright.ai/jobs/info/6b29373414df4cb6e63cf0d1) | GlobalFoundries | Malta, NY | 12/21/2026 16:44:56 | Sponsorship: Past Sponsorship |
-| 89 (Strong) | [Entry Level FPGA Design Engineer](https://jobright.ai/jobs/info/6b16ed08e00bdd2555939959) | BAE Systems | Nashua, NH | 12/21/2026 18:01:33 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 84 (Strong) | [New College Grad - NAND Custom Test Circuit Design Engineer](https://jobright.ai/jobs/info/6b12868cceef8eadd2d751bd) | Micron Technology | San Jose, CA | 12/07/2026 10:02:44 | Sponsorship: Past Sponsorship |
-| 45 (Possible) | [Electrical Engineer - RC Systems](https://jobright.ai/jobs/info/6b05c35d2835ccc63ff54a5c) | Horizon Hobby | Champaign, IL | 12/21/2026 10:16:17 | Sponsorship: Not Sure |
-| 54 (Good) | [Test Engineer II - Digital Module](https://jobright.ai/jobs/info/6b039b846300701fae1ae14c) | BAE Systems | Fort Wayne, IN | 12/20/2026 18:21:32 | Sponsorship: No |
