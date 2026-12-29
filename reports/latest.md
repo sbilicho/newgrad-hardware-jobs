@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-28 21:37:32Z UTC
+Updated: 2026-12-29 04:01:17Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 41 (Possible) | [Process Controls Engineer - Entry-Level I](https://jobright.ai/jobs/info/6b201d3ea3e8a71b2c7de8b6) | ACE Technologies, LLC | Richmond, VA | 12/28/2026 18:44:52 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b32b05f241a73c892d4cad7) | PCB Piezotronics, Inc. | Cincinnati, OH | 12/28/2026 23:49:13 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6b1f42c12e69ff207dfbf5b9) | BAE Systems | Cedar Rapids, IA | 12/28/2026 01:47:08 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 42 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b3295012b2cc6cccfe7d004) | Emerald Engineering, Inc. | Tampa, FL | 12/28/2026 18:55:40 | Sponsorship: Past Sponsorship |
 | 31 (Possible) | [Associate Engineer, Defect Reduction & Yield Enhancement](https://jobright.ai/jobs/info/6b107e7e0e58d1ef57a432e0) | Analog Devices | Camas, WA | 12/28/2026 18:01:01 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-28 21:37:32Z UTC
 | 54 (Good) | [Test Engineer II - Digital Module](https://jobright.ai/jobs/info/6b039b846300701fae1ae14c) | BAE Systems | Fort Wayne, IN | 12/20/2026 18:21:32 | Sponsorship: No |
 | 48 (Possible) | [Robotics Controls Engineer](https://jobright.ai/jobs/info/6b28899f8adab3bec56121cd) | Symbotic | Wilmington, MA | 12/20/2026 21:50:03 | Sponsorship: Not Sure |
 | 45 (Possible) | [Electrical Engineer I-IV (Tactical Navigation Systems)](https://jobright.ai/jobs/info/6aa3ecde8275e3a21175df79) | SEACORP | Norfolk, VA | 12/21/2026 00:05:53 | Sponsorship: Past Sponsorship |
-| 51 (Good) | [Test Engineer I](https://jobright.ai/jobs/info/6b27c5fc095adb918528c06f) | Ducommun Incorporated | Carson, CA | 12/20/2026 16:33:41 | Sponsorship: Not Sure |
-| 51 (Good) | [Electrical Engineer](https://jobright.ai/jobs/info/6aa49e1c1d92e2d05d11581c) | MACOM | Lowell, MA | 12/20/2026 14:15:02 | Sponsorship: Not Sure |
