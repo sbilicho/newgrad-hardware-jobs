@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-30 08:24:59Z UTC
+Updated: 2026-12-30 16:26:57Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Electrical Controls Engineer I](https://jobright.ai/jobs/info/6b352f9d4c09c305ccd916e5) | Lake Superior Consulting | Duluth, MN | 12/30/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 63 (Good) | [Analog Circuit Design Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094) | Intel | US, California, Santa Clara; US, Massachusetts, Beaver Brook; US, Oregon, Hillsboro; US, Texas, Austin | 12/29/2026 00:00:00 |  |
 | 37 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6ad781ab950ef68d51840b09) | BAE Systems | Cedar Rapids, IA | 12/29/2026 18:46:19 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry Level Electrical Engineer - Federal](https://jobright.ai/jobs/info/6b347b687705faf5cbe8e6c0) | Jacobs | Irvine, CA | 12/29/2026 06:00:00 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-30 08:24:59Z UTC
 | 81 (Strong) | [FPGA Engineer (New Grad Summer 2027)](https://jobright.ai/jobs/info/6b29a9428adab3bec56178b2) | Dice | Hawthorne, CA | 12/21/2026 22:33:38 | Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Engineer I - Electrical Design](https://jobright.ai/jobs/info/6b2a9bed2c400b47be4a1908) | BAE Systems | Westminster, CO | 12/22/2026 15:49:01 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1820f7f28a70c90949573b) | BAE Systems | Saint Inigoes, MD | 12/22/2026 15:49:02 | Sponsorship: Past Sponsorship |
-| 52 (Good) | [Application Engineer Grid Code Compliance and Testing](https://jobright.ai/jobs/info/6b0dd4c0c5b0bc482623ef22) | GE Vernova | United States | 12/22/2026 06:27:55 | Sponsorship: No |
