@@ -1,9 +1,14 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-30 01:26:02Z UTC
+Updated: 2026-12-30 08:24:59Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 63 (Good) | [Analog Circuit Design Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094) | Intel | US, California, Santa Clara; US, Massachusetts, Beaver Brook; US, Oregon, Hillsboro; US, Texas, Austin | 12/29/2026 00:00:00 |  |
+| 37 (Possible) | [Electrical Engineer (Hybrid)](https://jobright.ai/jobs/info/6ad781ab950ef68d51840b09) | BAE Systems | Cedar Rapids, IA | 12/29/2026 18:46:19 | U.S. citizenship language is present; Security clearance language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer - Federal](https://jobright.ai/jobs/info/6b347b687705faf5cbe8e6c0) | Jacobs | Irvine, CA | 12/29/2026 06:00:00 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Senior Electrical Engineer I](https://jobright.ai/jobs/info/6b349fdc15592f2f616f6ade) | SGM Inc. | Glenwood Springs, CO | 12/29/2026 13:06:43 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Supervising Electrical Engineer  I - II](https://jobright.ai/jobs/info/6a3c1bd5d261407de97fc5cd) | Syska Hennessy Group | Dallas, TX | 12/30/2026 01:35:10 | Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b33dccfcf95b79b8de63b03) | Rocket Lab | Phoenix, AZ | 12/29/2026 20:14:10 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry Level Electrical Engineer - Federal](https://jobright.ai/jobs/info/6b3433f229124bfbce9bd4c9) | Jacobs | Irvine, CA | 12/29/2026 22:28:02 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b33e8018c97ce6de2977001) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
@@ -99,8 +104,3 @@ Updated: 2026-12-30 01:26:02Z UTC
 | 49 (Possible) | [Engineer I - Electrical Design](https://jobright.ai/jobs/info/6b2a9bed2c400b47be4a1908) | BAE Systems | Westminster, CO | 12/22/2026 15:49:01 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b1820f7f28a70c90949573b) | BAE Systems | Saint Inigoes, MD | 12/22/2026 15:49:02 | Sponsorship: Past Sponsorship |
 | 52 (Good) | [Application Engineer Grid Code Compliance and Testing](https://jobright.ai/jobs/info/6b0dd4c0c5b0bc482623ef22) | GE Vernova | United States | 12/22/2026 06:27:55 | Sponsorship: No |
-| 40 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182246b018f2dbc216af50) | BAE Systems | St. Mary's County, MD, United States | 12/22/2026 07:41:11 | U.S. citizenship language is present; Sponsorship: No |
-| 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8b08adab3bec5619015) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8c18c05d77f41274c7e) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [R&D Associate Electrical Test Engineer - 2nd shift](https://jobright.ai/jobs/info/6b29d1438adab3bec5618ea1) | ABB | Bloomfield, CT | 12/21/2026 20:25:54 | Sponsorship: Not Sure |
-| 40 (Possible) | [Systems Engineer I - Processing, Guidance, and Controls Engineer](https://jobright.ai/jobs/info/6b29939c8adab3bec5616f03) | RTX | Tucson, AZ | 12/21/2026 21:19:21 | Security clearance language is present; Sponsorship: No |
