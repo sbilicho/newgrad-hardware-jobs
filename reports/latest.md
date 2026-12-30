@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-29 20:18:29Z UTC
+Updated: 2026-12-30 01:26:02Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 48 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b33dccfcf95b79b8de63b03) | Rocket Lab | Phoenix, AZ | 12/29/2026 20:14:10 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer - Federal](https://jobright.ai/jobs/info/6b3433f229124bfbce9bd4c9) | Jacobs | Irvine, CA | 12/29/2026 22:28:02 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b33e8018c97ce6de2977001) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Senior Electrical Engineer I - Responsible Engineer](https://jobright.ai/jobs/info/6b33dcd5266ae79a6dd80f00) | Rocket Lab | Long Beach, CA | 12/29/2026 16:16:21 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 48 (Possible) | [Senior Electrical Engineer I - Sustaining Engineer](https://jobright.ai/jobs/info/6b33dcd4cf95b79b8de63b08) | Rocket Lab | Long Beach, CA | 12/29/2026 16:16:20 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2026-12-29 20:18:29Z UTC
 | 87 (Strong) | [Physical Design Engineer](https://jobright.ai/jobs/info/6b29d8c18c05d77f41274c7e) | Broadcom | San Jose, CA | 12/21/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [R&D Associate Electrical Test Engineer - 2nd shift](https://jobright.ai/jobs/info/6b29d1438adab3bec5618ea1) | ABB | Bloomfield, CT | 12/21/2026 20:25:54 | Sponsorship: Not Sure |
 | 40 (Possible) | [Systems Engineer I - Processing, Guidance, and Controls Engineer](https://jobright.ai/jobs/info/6b29939c8adab3bec5616f03) | RTX | Tucson, AZ | 12/21/2026 21:19:21 | Security clearance language is present; Sponsorship: No |
-| 73 (Strong) | [CPU Server Physical Design Engineer](https://jobright.ai/jobs/info/6b29e6b114df4cb6e63d4a5f) | Qualcomm | Santa Clara, CA | 12/21/2026 21:38:59 | Sponsorship: Not Sure |
-| 41 (Possible) | [Entry Level Radio Frequency/Electrical Engineer](https://jobright.ai/jobs/info/6b29836bb389ac6326acdd9f) | Amentum | Dahlgren, VA | 12/21/2026 23:05:17 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
