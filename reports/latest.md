@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-30 22:22:38Z UTC
+Updated: 2026-12-31 02:57:07Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b35b79b23c9935090aedffd) | SGF Global | Plantation, FL | 12/30/2026 08:01:53 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b353e85d57a28677af86f8a) | Xcel Energy | Monticello, MN | 12/30/2026 17:25:25 | Sponsorship: Past Sponsorship |
+| 45 (Possible) | [Junior Instrument & Controls Engineer-Semiconductor](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) | Jacobs | Portland, OR | 12/31/2026 00:10:55 | Sponsorship: Past Sponsorship |
+| 60 (Good) | [High Speed SerDes Validation Engineer - New College Grad 2026](https://jobright.ai/jobs/info/6b1d29f7be37db81c2bc9db1) | NVIDIA | Santa Clara, CA | 12/30/2026 18:37:43 | Sponsorship: Past Sponsorship |
 | 32 (Possible) | [Controls Engineer I](https://jobright.ai/jobs/info/6b3554a723c9935090aec469) | Hallam-ICS | Mansfield, MA | 12/30/2026 10:59:51 | Sponsorship: Not Sure |
 | 37 (Possible) | [Electrical Controls Engineer I](https://jobright.ai/jobs/info/6b352f9d4c09c305ccd916e5) | Lake Superior Consulting | Duluth, MN | 12/30/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 63 (Good) | [Analog Circuit Design Engineer](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Santa-Clara/Analog-Circuit-Design-Engineer_JR0290094) | Intel | US, California, Santa Clara; US, Massachusetts, Beaver Brook; US, Oregon, Hillsboro; US, Texas, Austin | 12/29/2026 00:00:00 |  |
@@ -100,7 +104,3 @@ Updated: 2026-12-30 22:22:38Z UTC
 | 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2aba9b0ca95bbbff87cd02) | Whitman, Requardt and Associates, LLP | Fairfax, VA | 12/22/2026 17:59:55 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2abab30f76006e96e0c0eb) | Whitman, Requardt and Associates, LLP | Baltimore, MD | 12/22/2026 18:00:19 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18475b2577beec1bc152fd) | BAE Systems | Hudson, NH | 12/22/2026 18:42:06 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 48 (Possible) | [Electrical Engineer, Amazon Leo Optical Inter-Satellite Link](https://jobright.ai/jobs/info/6b2ad98382ee6486b0b53d8b) | Amazon | Redmond, WA | 12/22/2026 12:11:47 | Sponsorship: No |
-| 40 (Possible) | [C5ISR Electrical Engineer I](https://jobright.ai/jobs/info/6b18656ccba916cb1a636e9a) | BAE Systems | St. Mary's County, Maryland, United States | 12/22/2026 12:19:39 | Sponsorship: No |
-| 81 (Strong) | [FPGA Engineer (New Grad Summer 2027)](https://jobright.ai/jobs/info/6b29a9428adab3bec56178b2) | Dice | Hawthorne, CA | 12/21/2026 22:33:38 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Engineer I - Electrical Design](https://jobright.ai/jobs/info/6b2a9bed2c400b47be4a1908) | BAE Systems | Westminster, CO | 12/22/2026 15:49:01 | Sponsorship: Past Sponsorship |
