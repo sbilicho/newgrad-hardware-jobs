@@ -1,9 +1,13 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-31 10:28:56Z UTC
+Updated: 2026-12-31 18:08:34Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 47 (Possible) | [Test Engineer I](https://jobright.ai/jobs/info/6b3551a0d57a28677af876fa) | Plexus Corp. | Buffalo Grove, IL | 12/31/2026 08:12:33 | Sponsorship: Not Sure |
+| 58 (Good) | [Development Test Engineer (Starshield)](https://jobright.ai/jobs/info/6b29beec14df4cb6e63d3e6c) | SpaceX | Hawthorne, CA | 12/31/2026 08:41:16 | Sponsorship: Not Sure |
+| 60 (Good) | [Memory Circuit Design Engineer](https://jobright.ai/jobs/info/6afd05cb2ac165125e4cea91) | Microsoft | Raleigh, NC | 12/31/2026 08:47:08 | Sponsorship: Not Sure |
+| 40 (Possible) | [Junior Electrical Engineer](https://jobright.ai/jobs/info/6aa9cfdf6d0edc2d91b0bb2e) | Salas O'Brien | Bethesda, MD; Merritt Island, FL | 12/31/2026 08:52:29 | Sponsorship: No |
 | 59 (Good) | [System Validation Engineer: Level 1](https://jobright.ai/jobs/info/6b35e091d57a28677af897b0) | Quanta Manufacturing Nashville | Fremont, CA | 12/31/2026 04:56:49 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b35b79b23c9935090aedffd) | SGF Global | Plantation, FL | 12/30/2026 08:01:53 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b353e85d57a28677af86f8a) | Xcel Energy | Monticello, MN | 12/30/2026 17:25:25 | Sponsorship: Past Sponsorship |
@@ -100,7 +104,3 @@ Updated: 2026-12-31 10:28:56Z UTC
 | 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b1841582577beec1bc150c0) | BAE Systems | Manchester, NH | 12/22/2026 17:56:35 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Senior Electrical Engineer I - Responsible Engineer](https://jobright.ai/jobs/info/6b2ac27b2c400b47be4a2cd6) | Rocket Lab | Long Beach, CA | 12/22/2026 18:33:31 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b2acefa90afa188b0bce4fe) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6ae0cdc6de23f466ec8b88ff) | BAE Systems | Manchester, NH | 12/22/2026 18:30:40 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b0da125621caf01dbd9cd73) | Jacobs | Philadelphia, PA | 12/21/2026 15:06:27 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2aba9b0ca95bbbff87cd02) | Whitman, Requardt and Associates, LLP | Fairfax, VA | 12/22/2026 17:59:55 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2abab30f76006e96e0c0eb) | Whitman, Requardt and Associates, LLP | Baltimore, MD | 12/22/2026 18:00:19 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
