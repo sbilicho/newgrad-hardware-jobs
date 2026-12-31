@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-31 02:57:07Z UTC
+Updated: 2026-12-31 10:28:56Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 59 (Good) | [System Validation Engineer: Level 1](https://jobright.ai/jobs/info/6b35e091d57a28677af897b0) | Quanta Manufacturing Nashville | Fremont, CA | 12/31/2026 04:56:49 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b35b79b23c9935090aedffd) | SGF Global | Plantation, FL | 12/30/2026 08:01:53 | Sponsorship: Past Sponsorship |
 | 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b353e85d57a28677af86f8a) | Xcel Energy | Monticello, MN | 12/30/2026 17:25:25 | Sponsorship: Past Sponsorship |
 | 45 (Possible) | [Junior Instrument & Controls Engineer-Semiconductor](https://jobright.ai/jobs/info/6b359d8f54de026ba79fc956) | Jacobs | Portland, OR | 12/31/2026 00:10:55 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-31 02:57:07Z UTC
 | 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b0da125621caf01dbd9cd73) | Jacobs | Philadelphia, PA | 12/21/2026 15:06:27 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2aba9b0ca95bbbff87cd02) | Whitman, Requardt and Associates, LLP | Fairfax, VA | 12/22/2026 17:59:55 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Entry Level](https://jobright.ai/jobs/info/6b2abab30f76006e96e0c0eb) | Whitman, Requardt and Associates, LLP | Baltimore, MD | 12/22/2026 18:00:19 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18475b2577beec1bc152fd) | BAE Systems | Hudson, NH | 12/22/2026 18:42:06 | Security clearance language is present; Sponsorship: Past Sponsorship |
