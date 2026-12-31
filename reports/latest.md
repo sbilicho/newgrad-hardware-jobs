@@ -1,9 +1,16 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-31 18:08:34Z UTC
+Updated: 2026-12-31 23:37:40Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Computer/Electrical Engineer I](https://jobright.ai/jobs/info/6b36b34158d1f681241536f3) | TSC | Bloomington, IN | 12/31/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 84 (Strong) | [ASICS Design Verification Engineer- (Multiple Levels)](https://careers.qualcomm.com/careers/job/446722993858?domain=qualcomm.com) | Qualcomm | San Diego, California, United States of America | 12/29/2026 00:00:00 |  |
+| 89 (Strong) | [Silicon Digital Design Engineer, PhD, Early Career, 2027 Start](https://jobright.ai/jobs/info/6b3666792b2a00ec06fcc3b0) | Google | Sunnyvale, CA | 12/31/2026 06:00:00 | Sponsorship: Past Sponsorship |
+| 41 (Possible) | [Semiconductor Design Engineer](https://jobright.ai/jobs/info/6b1b59161cfd1407e7fe25f8) | Micron Technology | Folsom, CA | 12/31/2026 09:15:57 | Sponsorship: Past Sponsorship |
+| 49 (Possible) | [Electrical Design Engineer](https://jobright.ai/jobs/info/6b1a2b1ab93830dd54935d3a) | Kenworth Truck Co. | Kirkland, WA | 12/31/2026 10:18:29 | Sponsorship: No |
+| 51 (Good) | [Integration & Test Engineer (Composites Test)](https://jobright.ai/jobs/info/6b36ad204d43cd23618ceefa) | SpaceX | Hawthorne, CA | 12/31/2026 11:29:36 | Sponsorship: Not Sure |
+| 85 (Strong) | [ASIC Verification Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b1b712e62673928271be02a) | NVIDIA | Santa Clara, CA | 12/31/2026 17:06:16 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Test Engineer I](https://jobright.ai/jobs/info/6b3551a0d57a28677af876fa) | Plexus Corp. | Buffalo Grove, IL | 12/31/2026 08:12:33 | Sponsorship: Not Sure |
 | 58 (Good) | [Development Test Engineer (Starshield)](https://jobright.ai/jobs/info/6b29beec14df4cb6e63d3e6c) | SpaceX | Hawthorne, CA | 12/31/2026 08:41:16 | Sponsorship: Not Sure |
 | 60 (Good) | [Memory Circuit Design Engineer](https://jobright.ai/jobs/info/6afd05cb2ac165125e4cea91) | Microsoft | Raleigh, NC | 12/31/2026 08:47:08 | Sponsorship: Not Sure |
@@ -97,10 +104,3 @@ Updated: 2026-12-31 18:08:34Z UTC
 | 47 (Possible) | [Entry Level Electrical Engineer/Test Engineer](https://jobright.ai/jobs/info/6b2af9672c400b47be4a4b15) | INA Solution | Milpitas, CA | 12/22/2026 22:27:51 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2b046e2c400b47be4a5036) | Infosoft, Inc. | Draper, UT | 12/22/2026 23:14:54 | Sponsorship: Past Sponsorship |
 | 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b2ad2bffa9450e2fd07c199) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I/II and Sr. - Monticello, MN](https://jobright.ai/jobs/info/6b2ae47a82ee6486b0b543b8) | Xcel Energy | Monticello, MN | 12/22/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 48 (Possible) | [Senior Electrical Engineer I - Sustaining Engineer](https://jobright.ai/jobs/info/6b2abc71fa9450e2fd07b6aa) | Rocket Lab | Long Beach, CA | 12/22/2026 18:13:11 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 60 (Good) | [Electrical Engineer I, Walchem Controllers & Sensors](https://jobright.ai/jobs/info/6b2ab57b0ca95bbbff87c9ff) | Iwaki America Inc. | Holliston, MA | 12/22/2026 17:38:03 | Sponsorship: Past Sponsorship |
-| 41 (Possible) | [Electrical Engineer I](https://jobright.ai/jobs/info/6b0f05e07e6652edfa94df6d) | ARCO a Family of Construction Companies | Chicago, IL | 12/22/2026 18:15:12 | Sponsorship: Past Sponsorship |
-| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b1841582577beec1bc150c0) | BAE Systems | Manchester, NH | 12/22/2026 17:56:35 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Senior Electrical Engineer I - Responsible Engineer](https://jobright.ai/jobs/info/6b2ac27b2c400b47be4a2cd6) | Rocket Lab | Long Beach, CA | 12/22/2026 18:33:31 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 62 (Good) | [Embedded Software Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b2acefa90afa188b0bce4fe) | C&S Group | United States | 11/19/2026 10:28:37 | Sponsorship: Past Sponsorship |
