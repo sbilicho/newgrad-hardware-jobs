@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2027-01-01 04:03:23Z UTC
+Updated: 2027-01-01 12:42:21Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b2c4fbf7906d2159fe4a79c) | Eaton | Manhattan, KS | 01/01/2027 01:55:58 | Sponsorship: No |
+| 47 (Possible) | [Test Engineer - Switchgear](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) | Rehlko | Kohler, WI | 01/01/2027 02:23:08 | Sponsorship: Not Sure |
 | 49 (Possible) | [Maritime EW Reliability Engineer I](https://jobright.ai/jobs/info/6b370a1958d1f68124154799) | DEL REY Systems & Technology, Inc. | Bedford, IN | 12/31/2026 18:06:17 | Sponsorship: Not Sure |
 | 37 (Possible) | [Computer/Electrical Engineer I](https://jobright.ai/jobs/info/6b36b34158d1f681241536f3) | TSC | Bloomington, IN | 12/31/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 84 (Strong) | [ASICS Design Verification Engineer- (Multiple Levels)](https://careers.qualcomm.com/careers/job/446722993858?domain=qualcomm.com) | Qualcomm | San Diego, California, United States of America | 12/29/2026 00:00:00 |  |
@@ -102,5 +104,3 @@ Updated: 2027-01-01 04:03:23Z UTC
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182116b018f2dbc216aed4) | BAE Systems | Saint Inigoes, MD | 12/22/2026 17:54:40 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [C5ISR Electrical Engineer I](https://jobright.ai/jobs/info/6b18793dcba916cb1a637d29) | BAE Systems | St. Mary's County, Maryland | 12/22/2026 22:25:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [ELECTRICAL ENGINEER I - CO](https://jobright.ai/jobs/info/6b2b15df0ca95bbbff87fa29) | City Light & Power, Inc. | Denver, CO | 12/23/2026 00:29:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Entry Level Electrical Engineer/Test Engineer](https://jobright.ai/jobs/info/6b2af9672c400b47be4a4b15) | INA Solution | Milpitas, CA | 12/22/2026 22:27:51 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2b046e2c400b47be4a5036) | Infosoft, Inc. | Draper, UT | 12/22/2026 23:14:54 | Sponsorship: Past Sponsorship |
