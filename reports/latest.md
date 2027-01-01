@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2026-12-31 23:37:40Z UTC
+Updated: 2027-01-01 04:03:23Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 49 (Possible) | [Maritime EW Reliability Engineer I](https://jobright.ai/jobs/info/6b370a1958d1f68124154799) | DEL REY Systems & Technology, Inc. | Bedford, IN | 12/31/2026 18:06:17 | Sponsorship: Not Sure |
 | 37 (Possible) | [Computer/Electrical Engineer I](https://jobright.ai/jobs/info/6b36b34158d1f681241536f3) | TSC | Bloomington, IN | 12/31/2026 00:00:00 | Sponsorship: Past Sponsorship |
 | 84 (Strong) | [ASICS Design Verification Engineer- (Multiple Levels)](https://careers.qualcomm.com/careers/job/446722993858?domain=qualcomm.com) | Qualcomm | San Diego, California, United States of America | 12/29/2026 00:00:00 |  |
 | 89 (Strong) | [Silicon Digital Design Engineer, PhD, Early Career, 2027 Start](https://jobright.ai/jobs/info/6b3666792b2a00ec06fcc3b0) | Google | Sunnyvale, CA | 12/31/2026 06:00:00 | Sponsorship: Past Sponsorship |
@@ -103,4 +104,3 @@ Updated: 2026-12-31 23:37:40Z UTC
 | 37 (Possible) | [ELECTRICAL ENGINEER I - CO](https://jobright.ai/jobs/info/6b2b15df0ca95bbbff87fa29) | City Light & Power, Inc. | Denver, CO | 12/23/2026 00:29:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Entry Level Electrical Engineer/Test Engineer](https://jobright.ai/jobs/info/6b2af9672c400b47be4a4b15) | INA Solution | Milpitas, CA | 12/22/2026 22:27:51 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [Manufacturing / Validation Engineer](https://jobright.ai/jobs/info/6b2b046e2c400b47be4a5036) | Infosoft, Inc. | Draper, UT | 12/22/2026 23:14:54 | Sponsorship: Past Sponsorship |
-| 72 (Strong) | [FPGA Verification Engineer (Entry Level)](https://jobright.ai/jobs/info/6b2ad2bffa9450e2fd07c199) | C&S Group | United States | 11/19/2026 10:28:40 | Sponsorship: Past Sponsorship |
