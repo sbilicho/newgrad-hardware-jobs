@@ -1,9 +1,10 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2027-01-01 12:42:21Z UTC
+Updated: 2027-01-01 20:34:23Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 51 (Good) | [Associate Electrical Design Product Engineer](https://jobright.ai/jobs/info/6b26b5b76b78cb638370a49c) | Vicor | Newark, NJ | 01/01/2027 09:58:39 | Sponsorship: Not Sure |
 | 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b2c4fbf7906d2159fe4a79c) | Eaton | Manhattan, KS | 01/01/2027 01:55:58 | Sponsorship: No |
 | 47 (Possible) | [Test Engineer - Switchgear](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) | Rehlko | Kohler, WI | 01/01/2027 02:23:08 | Sponsorship: Not Sure |
 | 49 (Possible) | [Maritime EW Reliability Engineer I](https://jobright.ai/jobs/info/6b370a1958d1f68124154799) | DEL REY Systems & Technology, Inc. | Bedford, IN | 12/31/2026 18:06:17 | Sponsorship: Not Sure |
@@ -103,4 +104,3 @@ Updated: 2027-01-01 12:42:21Z UTC
 | 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b2af6c982ee6486b0b54d98) | Tetra Tech | Englewood, CO | 12/22/2026 22:49:35 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182116b018f2dbc216aed4) | BAE Systems | Saint Inigoes, MD | 12/22/2026 17:54:40 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
 | 37 (Possible) | [C5ISR Electrical Engineer I](https://jobright.ai/jobs/info/6b18793dcba916cb1a637d29) | BAE Systems | St. Mary's County, Maryland | 12/22/2026 22:25:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [ELECTRICAL ENGINEER I - CO](https://jobright.ai/jobs/info/6b2b15df0ca95bbbff87fa29) | City Light & Power, Inc. | Denver, CO | 12/23/2026 00:29:19 | Security clearance language is present; Sponsorship: Past Sponsorship |
