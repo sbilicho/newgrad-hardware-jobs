@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2027-01-02 08:35:17Z UTC
+Updated: 2027-01-02 15:50:58Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 51 (Good) | [Electronic Systems Product Engineer](https://jobright.ai/jobs/info/6b382ddb4d43cd23618d2eb5) | Cummins Inc. | Shoreview, MN | 01/01/2027 20:40:00 | Sponsorship: Past Sponsorship |
+| 51 (Good) | [I&C Hardware Engineer - New Grad](https://jobright.ai/jobs/info/6b38d2e36887318a209d5aa3) | Dice | New Stanton, PA | 01/02/2027 10:35:15 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry Level Electrical Engineer - Denver, CO](https://jobright.ai/jobs/info/6b37682ed5e448a481eba3e3) | PAE | Denver, CO | 01/01/2027 11:28:18 | Sponsorship: Past Sponsorship |
 | 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) | Pratt Miller | New Hudson, MI | 01/01/2027 06:00:00 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b36d5e96887318a209d18fc) | Averro | Horseheads, NY | 12/31/2026 19:23:15 | Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2027-01-02 08:35:17Z UTC
 | 46 (Possible) | [Customer Reliability Engineer or Technical Specialist (Entry-Level)](https://jobright.ai/jobs/info/6b2cb7608933287d3733b271) | John Crane | Pasadena, TX | 12/23/2026 14:50:09 | Sponsorship: Past Sponsorship |
 | 94 (Strong) | [Junior Digital IC Design Engineer](https://jobright.ai/jobs/info/6b2c7f8e3e6a59afa76ce375) | Magnolia Electronics Inc | Los Angeles metropolitan area | 12/23/2026 16:11:25 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [I&C Hardware Engineer - New Grad](https://jobright.ai/jobs/info/6b2c44d7c59bb841665fcbf4) | Westinghouse Electric Company | New Stanton, PA | 12/23/2026 06:00:00 | Sponsorship: Past Sponsorship |
-| 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b2bedee7906d2159fe473de) | US Tech Solutions | Tucson, AZ | 12/23/2026 15:51:10 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
