@@ -1,9 +1,11 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2027-01-02 01:39:34Z UTC
+Updated: 2027-01-02 08:35:17Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 37 (Possible) | [Entry Level Electrical Engineer - Denver, CO](https://jobright.ai/jobs/info/6b37682ed5e448a481eba3e3) | PAE | Denver, CO | 01/01/2027 11:28:18 | Sponsorship: Past Sponsorship |
+| 46 (Possible) | [Electronics Engineer - Entry Level](https://jobright.ai/jobs/info/6b37f7914d43cd23618d2714) | Pratt Miller | New Hudson, MI | 01/01/2027 06:00:00 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b36d5e96887318a209d18fc) | Averro | Horseheads, NY | 12/31/2026 19:23:15 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Entry level Hardware Developer - Austin, TX - 2027](https://jobright.ai/jobs/info/6ae3afa4d7424a2a828e1feb) | IBM | Austin, TX | 01/01/2027 15:46:24 | Sponsorship: Past Sponsorship |
 | 40 (Possible) | [2027 Electrical Engineer I (Marine) - New Orleans, LA](https://jobright.ai/jobs/info/6b373c5658d1f68124154dae) | Textron | New Orleans, LA | 01/01/2027 00:00:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
@@ -102,5 +104,3 @@ Updated: 2027-01-02 01:39:34Z UTC
 | 51 (Good) | [I&C Hardware Engineer - New Grad](https://jobright.ai/jobs/info/6b2c44d7c59bb841665fcbf4) | Westinghouse Electric Company | New Stanton, PA | 12/23/2026 06:00:00 | Sponsorship: Past Sponsorship |
 | 44 (Possible) | [Entry Level Electrical Engineer - #26-31316](https://jobright.ai/jobs/info/6b2bedee7906d2159fe473de) | US Tech Solutions | Tucson, AZ | 12/23/2026 15:51:10 | Sponsorship: Past Sponsorship |
 | 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [R&D Engineer I](https://jobright.ai/jobs/info/6b2c26247906d2159fe494f5) | Imperative Care | Campbell, CA | 12/23/2026 11:51:00 | Sponsorship: Not Sure |
-| 44 (Possible) | [ELECTRICAL ENGINEER](https://jobright.ai/jobs/info/6b05d24d2cb8a4d8561c70da) | EPS Corporation | Panama City Beach, FL | 12/22/2026 22:18:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
