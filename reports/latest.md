@@ -1,9 +1,18 @@
 # Full-Time Hardware Job Matches
 
-Updated: 2027-01-01 20:34:23Z UTC
+Updated: 2027-01-02 01:39:34Z UTC
 
 | Score | Role | Company | Location | Posted | Warnings |
 |---:|---|---|---|---|---|
+| 40 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b36d5e96887318a209d18fc) | Averro | Horseheads, NY | 12/31/2026 19:23:15 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry level Hardware Developer - Austin, TX - 2027](https://jobright.ai/jobs/info/6ae3afa4d7424a2a828e1feb) | IBM | Austin, TX | 01/01/2027 15:46:24 | Sponsorship: Past Sponsorship |
+| 40 (Possible) | [2027 Electrical Engineer I (Marine) - New Orleans, LA](https://jobright.ai/jobs/info/6b373c5658d1f68124154dae) | Textron | New Orleans, LA | 01/01/2027 00:00:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
+| 40 (Possible) | [2027 Electrical Engineer I (Marine) - New Orleans, LA](https://jobright.ai/jobs/info/6b373d77d5e448a481eb9f3e) | Textron Aviation | New Orleans, LA | 01/01/2027 00:00:00 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer - Spokane, WA](https://jobright.ai/jobs/info/6b3768196887318a209d2c66) | PAE | Spokane, WA | 01/01/2027 11:28:39 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer](https://jobright.ai/jobs/info/6b372c60dc2f7ffbf87da0b9) | Alliance Engineers & Project Consultants, LLC | Beaumont, TX | 01/01/2027 04:32:32 | Sponsorship: Past Sponsorship |
+| 37 (Possible) | [Entry Level Electrical Engineer - Boston, MA](https://jobright.ai/jobs/info/6b3768256887318a209d2c6b) | PAE | Boston, MA | 01/01/2027 12:18:30 | Sponsorship: Past Sponsorship |
+| 75 (Strong) | [New College Grad - Engineer, Advanced Packaging Development - Design Enablement & Layout](https://jobright.ai/jobs/info/6b1185692334ce8f253be9e4) | Micron Technology | Boise, ID | 12/23/2026 00:00:00 | Sponsorship: Past Sponsorship |
+| 50 (Good) | [Assembly, Test, and Validation Engineer](https://jobright.ai/jobs/info/6b367ce858d1f68124152983) | Belcan | Middletown, CT | 12/31/2026 16:03:52 | Sponsorship: Past Sponsorship |
 | 51 (Good) | [Associate Electrical Design Product Engineer](https://jobright.ai/jobs/info/6b26b5b76b78cb638370a49c) | Vicor | Newark, NJ | 01/01/2027 09:58:39 | Sponsorship: Not Sure |
 | 44 (Possible) | [Electrical Engineer](https://jobright.ai/jobs/info/6b2c4fbf7906d2159fe4a79c) | Eaton | Manhattan, KS | 01/01/2027 01:55:58 | Sponsorship: No |
 | 47 (Possible) | [Test Engineer - Switchgear](https://jobright.ai/jobs/info/6afe3b2a0324c008a17e59ea) | Rehlko | Kohler, WI | 01/01/2027 02:23:08 | Sponsorship: Not Sure |
@@ -95,12 +104,3 @@ Updated: 2027-01-01 20:34:23Z UTC
 | 37 (Possible) | [Electrical Engineer - Power Systems - Entry Level](https://jobright.ai/jobs/info/6b2c3368b9c5ea21ace0c0ba) | Moffatt & Nichol | Long Beach, CA | 12/23/2026 20:47:36 | Sponsorship: Past Sponsorship |
 | 47 (Possible) | [R&D Engineer I](https://jobright.ai/jobs/info/6b2c26247906d2159fe494f5) | Imperative Care | Campbell, CA | 12/23/2026 11:51:00 | Sponsorship: Not Sure |
 | 44 (Possible) | [ELECTRICAL ENGINEER](https://jobright.ai/jobs/info/6b05d24d2cb8a4d8561c70da) | EPS Corporation | Panama City Beach, FL | 12/22/2026 22:18:53 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Electrical Engineer - Entry Level (Billings, MT)](https://jobright.ai/jobs/info/6b2af6d72c400b47be4a4914) | Tetra Tech | Englewood, CO | 12/23/2026 00:03:35 | Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Substation Electrical Engineer (Entry-level)](https://jobright.ai/jobs/info/6b2b9e70b9c5ea21ace08683) | M&S Engineering | Spring Branch, TX | 12/23/2026 10:12:00 | Sponsorship: Past Sponsorship |
-| 58 (Good) | [Entry Level Radiation Test Engineer](https://jobright.ai/jobs/info/6b2bd42f8933287d373359ac) | Amentum | Crane, IN | 12/23/2026 00:00:00 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 56 (Good) | [Field Application Engineer](https://jobright.ai/jobs/info/6b1b6937c431073053256504) | Foxconn Interconnect Technology (FIT) | Irvine, CA | 12/23/2026 02:07:54 | Sponsorship: Past Sponsorship |
-| 47 (Possible) | [Associate Test Engineer](https://jobright.ai/jobs/info/6b186ef86e492f1d10aa97e1) | KLA | Milpitas, CA | 12/22/2026 20:55:59 | Sponsorship: Not Sure |
-| 49 (Possible) | [Entry Level Hardware Engineer - Electrical/Power/Firmware/RF (Hybrid)](https://jobright.ai/jobs/info/6b18439fcba916cb1a63551b) | BAE Systems | Nashua, NH | 12/22/2026 18:31:32 | Security clearance language is present; Sponsorship: Past Sponsorship |
-| 43 (Possible) | [Electrical Engineer - Entry Level (Englewood, CO)](https://jobright.ai/jobs/info/6b2af6c982ee6486b0b54d98) | Tetra Tech | Englewood, CO | 12/22/2026 22:49:35 | Sponsorship: Past Sponsorship |
-| 37 (Possible) | [Communication Systems Electrical Engineer (Entry Level)](https://jobright.ai/jobs/info/6b182116b018f2dbc216aed4) | BAE Systems | Saint Inigoes, MD | 12/22/2026 17:54:40 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
-| 37 (Possible) | [C5ISR Electrical Engineer I](https://jobright.ai/jobs/info/6b18793dcba916cb1a637d29) | BAE Systems | St. Mary's County, Maryland | 12/22/2026 22:25:04 | U.S. citizenship language is present; Sponsorship: Past Sponsorship |
